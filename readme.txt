@@ -1,39 +1,95 @@
 === Essential Blocks for Gutenberg ===
-Contributors: re_enter_rupok
+Contributors: wpdevteam, re_enter_rupok, asif2bd, alam789
 Tags: gutenberg, blocks, editor, gutenberg blocks, visual editor, page builder
 Requires at least: 4.0
-Tested up to: 5.0
-Stable tag: 1.0.0
+Tested up to: 5.1
+Stable tag: 1.1.0
 License: GPLv3
 License URI: https://opensource.org/licenses/GPL-3.0
 
-The Ultimate Blocks Library for WordPress Gutenberg editor.
+The Essential Blocks Library for WordPress Gutenberg Editor.
 
 == Description ==
 
-The Ultimate Blocks Library for WordPress Gutenberg editor from the developer of [Essential Addons for Elementor](https://wordpress.org/plugins/essential-addons-for-elementor-lite/). Add powers to your page and post builder using our easy-to-use blocks those were designed to make your next WordPress page and posts design easier and prettier than ever before.
-
-Note that it's still very new as like the Gutenberg editor. So be kind while playing and let us know for further improvements. We will be adding new blocks regularly as we do for the Elementor version.
-
-### Available Blocks
+[Essential Blocks](https://essential-blocks.com/) Library for WordPress Gutenberg editor comes from the developer of most popular elements library [Essential Addons for Elementor](https://wordpress.org/plugins/essential-addons-for-elementor-lite/). 
 
 
-- Info Box
-- Flip Box
-- Testimonials
-- Team Members
-- Social Icons
-- Accordion
-- Countdown 
+Add powers to your page and post builder using our easy-to-use blocks those were designed to make your next WordPress page and posts design easier and prettier than ever before.
 
-More elements and demos coming soon...
+
+Enhance your Gutenberg experience with 14 creative blocks (More coming soon). Add powers to your WordPress editor using our easy-to-use blocks which are designed to make your next WordPress page or posts design easier and prettier than ever before.
+
+
+### Completely Customizable
+
+Each block comes with a bunch of options to control every possible thing. You can design your blocks with endless customization options without any single lines of code.
+
+### Light Weight & Instant Loading
+
+No extra resources or messy codes to slow down your website. Optimized for super fast loading and instant Live editing.
+
+### Blocks Control Option
+
+Enable and disable individual blocks to make your page loading faster and smoother. You can deactivate unnecessary blocks to keep the site lite.
+
+### Expert Support
+
+We have extra-ordinary support team ready to help you. Ask your questions in the support forum, we will get back to you immediately.
+
+
+## 14 FREE BLOCKS AND COUNTING
+
+We have designed 14 of the most useful blocks to improve how you use Gutenberg editior and allow you to climb the top of your design capabilities.
+
+- Accordion - Add beautiful accordions in your pages, posts, and anywhere.  
+- Button - Quickly add modern buttons with hover effect in your post or page
+- Call To Action - Design call-to-action buttons before a blink
+- Countdown - Include a countdown time to boost your click-through rates
+- Flipbox - Use animated Flip Boxes to highlight any content inside your page in a great way
+- Infobox - Design beautiful info box from predefined styles
+- Notice - Inform your users with specific Notice information and let them stay well aware about what's imprtant
+- Pricing Table - Create Pricing Tables within minutes that converts
+- Social - Let them share your content with different social media platforms.
+- Team Member - Feature your team members with few clicks
+- Testimonial - Showcase what others said about your brand & Increase Your Credibility
+- Progress Bar - Display how far the specific task or still is in the process
+- Interctive Promo - Showcase your content heading in an amazing way
+- Image Comparison - Let your viewers compare between two images 
+
+More blocks and demos coming soon (weekly update) …
+
+### SUPPORT & DOCUMENTATION
+- If you have any more questions, visit our support on the [Plugin’s Forum](https://wordpress.org/support/plugin/essential-blocks/).
+- For more information about features, FAQs and documentation, check out our website at [Essential Blocks for Gutenberg](https://essential-blocks.com/).
+- Documentation is coming soon
+
+### LIKED ESSENTIAL BLOCKS?
+Join our [Facebook Group](https://www.facebook.com/groups/432798227512253/).
+Or rate us on [WordPress](https://wordpress.org/support/plugin/essential-blocks/reviews/?rate=5#new-post)
+
 
 == Changelog ==
 
-= 1.0.0 =
+= 1.1.0 - 08/04/2019 =
+
+- 7 New Blocks: Button , Call to Action, Image Comparison, Interactive Promo, Notice, Pricing Table and Progress Bar
+- Enhancement: Accordion, Infobox, Flipbox, Team Member, Testimonial, Social and Countdown
+- Enhancement: Options Panel added with Modular Controls and Community Links
+- Enhancement: Infobox: Added Background Image, Button Style, Border, Shadow and Spacing.
+- Flipbox: Added Alignment Toolbar, Gradient Color and Icon.
+- Enhancement: Default Style Improved
+- Enhancement: Updated to Font Awesome 5.8.1
+- Enhancement: Icon Picker Added
+- Enhancement: Unit Controller ( px/em/% ) Added
+- Enhancement: Dimensions Controller Added
+- Enhancement: Separated Frontend Files
+- Enhancement: Refactored Plugin Structure for improved performance
+
+
+= 1.0.0 - 09/12/2018 =
 
 Initial stable realese
 
 
 == Upgrade Notice ==
-
+Must Upgrade. 5.1 compatible
