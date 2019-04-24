@@ -5,7 +5,7 @@
  * Description: The Ultimate Blocks Library for WordPress Gutenberg editor.
  * Author: WPDeveloper
  * Author URI: https://wpdeveloper.net
- * Version: 1.1.0
+ * Version: 1.1.1
  * License: GPL2+
  * License URI: http://www.gnu.org/licenses/gpl-2.0.txt
  * Text Domain: essential-blocks
@@ -35,4 +35,4 @@ require_once ESSENTIAL_BLOCKS_DIR_PATH . 'admin/includes/essential-admin.php';
 require_once ESSENTIAL_BLOCKS_DIR_PATH . 'src/init.php';
 
 // Initialize The Plugin
-new EssentialAdmin( 'essensial-blocks', '1.1.0' );
+new EssentialAdmin( 'essensial-blocks', '1.1.1' );

@@ -82,6 +82,14 @@ function essential_blocks_cgb_block_assets()
     );
 
     wp_enqueue_script(
+        'essential-blocks-wrapper-frontend',
+        plugins_url("/src/frontend/wrapper-frontend.js", dirname(__FILE__)),
+        array(),
+        '',
+        true
+    );
+
+    wp_enqueue_script(
         'essential-blocks-twenty-move',
         plugins_url("/src/assets/js/jquery.event.move.js", dirname(__FILE__)),
         array("wp-editor"),

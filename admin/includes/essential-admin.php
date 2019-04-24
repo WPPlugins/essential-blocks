@@ -162,6 +162,11 @@ class EssentialAdmin {
                 'value' => 'image_comparison',
                 'visibility' => 'true',
             ],
+            [
+                'label' => 'Wrapper',
+                'value' => 'wrapper',
+                'visibility' => 'true',
+            ],
         ];
 
         $pro_blocks = apply_filters( 'essential_pro_blocks', []);

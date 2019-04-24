@@ -3,7 +3,7 @@ Contributors: wpdevteam, re_enter_rupok, asif2bd, alam789
 Tags: gutenberg, blocks, editor, gutenberg blocks, visual editor, page builder
 Requires at least: 4.0
 Tested up to: 5.1
-Stable tag: 1.1.0
+Stable tag: 1.1.1
 License: GPLv3
 License URI: https://opensource.org/licenses/GPL-3.0
 
@@ -37,7 +37,7 @@ Enable and disable individual blocks to make your page loading faster and smooth
 We have extra-ordinary support team ready to help you. Ask your questions in the support forum, we will get back to you immediately.
 
 
-## 14 FREE BLOCKS AND COUNTING
+## 15 FREE BLOCKS AND COUNTING
 
 We have designed 14 of the most useful blocks to improve how you use Gutenberg editior and allow you to climb the top of your design capabilities.
 
@@ -55,6 +55,7 @@ We have designed 14 of the most useful blocks to improve how you use Gutenberg e
 - Progress Bar - Display how far the specific task or still is in the process
 - Interctive Promo - Showcase your content heading in an amazing way
 - Image Comparison - Let your viewers compare between two images 
+- Block Wrapper - Place any block within the wrapper and style the wrapper
 
 More blocks and demos coming soon (weekly update) …
 
@@ -69,6 +70,9 @@ Or rate us on [WordPress](https://wordpress.org/support/plugin/essential-blocks/
 
 
 == Changelog ==
+
+= 1.1.1 - 24/04/2019 =
+- New Block : Block Wrapper
 
 = 1.1.0 - 08/04/2019 =
 
