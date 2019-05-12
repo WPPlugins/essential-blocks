@@ -384,8 +384,10 @@ export default class Edit extends Component {
 				justifyContent:
 					iconPosition === "right" ? "space-between" : titleAlignment,
 				backgroundImage:
-					titleBackgroundType === "gradient" && titleBackgroundGradient
+					titleBackgroundType === "gradient"
 						? titleBackgroundGradient
+						: titleBackgroundType === "fill"
+						? undefined
 						: "transparent",
 				borderWidth: `${tabBorderWidth || 0}${tabBorderUnit}`,
 				borderColor:
@@ -460,7 +462,7 @@ export default class Edit extends Component {
 							className="eb-accordion-title-wrapper"
 							style={{
 								...titleStyles.titleWrapper,
-								background:
+								backgroundColor:
 									backgroundType === "fill"
 										? this.getTitleBackground(index)
 										: "transparent"

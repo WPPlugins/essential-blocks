@@ -9,21 +9,62 @@
  * Webpack is compiling as the input file.
  */
 
-import "./blocks/accordion/index.js";
-import "./blocks/button/index.js";
-import "./blocks/call-to-action/index.js";
-import "./blocks/countdown/index.js";
-import "./blocks/flipbox/index.js";
-import "./blocks/infobox/index.js";
-import "./blocks/interactive-promo/index.js";
-import "./blocks/notice/index.js";
-import "./blocks/pricing-table/index.js";
-import "./blocks/progress-bar/index.js";
-import "./blocks/social/index.js";
-import "./blocks/team-member/index.js";
-import "./blocks/testimonial/index.js";
-import "./blocks/image-comparison/index.js";
-import "./blocks/wrapper/index.js";
+const {
+  registerBlockType,
+  unstable__bootstrapServerSideBlockDefinitions
+} = wp.blocks;
+
+import * as accordion from "./blocks/accordion";
+import * as button from "./blocks/button";
+import * as callToAction from "./blocks/call-to-action";
+import * as countdown from "./blocks/countdown";
+import * as flipbox from "./blocks/flipbox";
+import * as infobox from "./blocks/infobox";
+import * as interactivePromo from "./blocks/interactive-promo";
+import * as notice from "./blocks/notice";
+import * as pricingTable from "./blocks/pricing-table";
+import * as progressBar from "./blocks/progress-bar";
+import * as social from "./blocks/social";
+import * as teamMember from "./blocks/team-member";
+import * as testimonial from "./blocks/testimonial";
+import * as imageComparison from "./blocks/image-comparison";
+import * as wrapper from "./blocks/wrapper";
+// import * as column from "./blocks/row/column";
+// import * as row from "./blocks/row";
+
+export function registerBlocks() {
+  return [
+    accordion,
+    button,
+    callToAction,
+    countdown,
+    flipbox,
+    infobox,
+    interactivePromo,
+    notice,
+    pricingTable,
+    progressBar,
+    social,
+    teamMember,
+    testimonial,
+    imageComparison,
+    wrapper,
+    // column,
+    // row
+  ].forEach(block => {
+    if (!block) {
+      return;
+    }
+
+    const { name, settings, metadata } = block;
+
+    if (metadata) {
+      unstable__bootstrapServerSideBlockDefinitions({ [name]: metadata });
+    }
+    registerBlockType(name, settings);
+  });
+}
+registerBlocks();
 
 // Add/ Update Category Icon
 import "./util/update-category-icon";

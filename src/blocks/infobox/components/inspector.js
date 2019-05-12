@@ -159,7 +159,8 @@ class Inspector extends Component {
 			radiusUnit,
 			headerPaddingUnit,
 			iconPaddingUnit,
-			borderWidthUnit
+			borderWidthUnit,
+			buttonPaddingUnit
 		} = attributes;
 
 		// Change flex order based on icon position
@@ -370,7 +371,7 @@ class Inspector extends Component {
 						initialOpen={false}
 						colorSettings={[
 							{
-								value: backgroundColor || "#d7d7d7",
+								value: backgroundColor,
 								onChange: newColor =>
 									setAttributes({ backgroundColor: newColor }),
 								label: __("Background Color")
@@ -636,6 +637,18 @@ class Inspector extends Component {
 
 					{showButton && (
 						<PanelBody title={__("Button Padding")} initialOpen={false}>
+							<UnitControl
+								selectedUnit={buttonPaddingUnit}
+								unitTypes={[
+									{ label: "px", value: "px" },
+									{ label: "em", value: "em" },
+									{ label: "%", value: "%" }
+								]}
+								onClick={buttonPaddingUnit =>
+									setAttributes({ buttonPaddingUnit })
+								}
+							/>
+
 							<DimentionsControl
 								label={__("Button Padding")}
 								top={buttonPaddingTop}

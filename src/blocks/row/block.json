@@ -1,0 +1,149 @@
+{
+  "name": "essential-blocks/block-row",
+  "category": "essential-blocks",
+  "attributes": {
+    "columns": {
+      "type": "number",
+      "default": 1
+    },
+    "layout": {
+      "type": "string"
+    },
+    "columnGutter": {
+      "type": "number"
+    },
+    "backgroundType": {
+      "type": "string",
+      "default": "fill"
+    },
+    "backgroundColor": {
+      "type": "string"
+    },
+    "backgroundGradient": {
+      "type": "string"
+    },
+    "imageURL": {
+      "type": "string"
+    },
+    "imageID": {
+      "type": "number"
+    },
+    "ImageSize": {
+      "type": "string"
+    },
+    "imageRepeat": {
+      "type": "string"
+    },
+    "imagePosition": {
+      "type": "string"
+    },
+    "imageAttachment": {
+      "type": "string"
+    },
+    "overlayType": {
+      "type": "string",
+      "default": "fill"
+    },
+    "opacity": {
+      "type": "number"
+    },
+    "overlayColor": {
+      "type": "string"
+    },
+    "overlayGradient": {
+      "type": "string"
+    },
+    "overlayImageSize": {
+      "type": "string"
+    },
+    "overlayImagePosition": {
+      "type": "string"
+    },
+    "overlayImageRepeat": {
+      "type": "string"
+    },
+    "overlayImageAttachment": {
+      "type": "string"
+    },
+    "videoURL": {
+      "type": "string"
+    },
+    "dividerType": {
+      "type": "string"
+    },
+    "topDividerColor": {
+      "type": "string"
+    },
+    "topDividerHeight": {
+      "type": "string"
+    },
+    "topDividerWidth": {
+      "type": "string"
+    },
+    "bottomDividerColor": {
+      "type": "string"
+    },
+    "bottomDivierHeight": {
+      "type": "string"
+    },
+    "bottomDivierWidth": {
+      "type": "string"
+    },
+    "borderColor": {
+      "type": "string"
+    },
+    "borderWidth": {
+      "type": "number"
+    },
+    "borderType": {
+      "type": "string"
+    },
+    "marginUnit": {
+      "type": "string",
+      "default": "px"
+    },
+    "marginTop": {
+      "type": "number"
+    },
+    "marginRight": {
+      "type": "number"
+    },
+    "marginBottom": {
+      "type": "number"
+    },
+    "marginLeft": {
+      "type": "number"
+    },
+    "paddingUnit": {
+      "type": "string",
+      "default": "px"
+    },
+    "paddingTop": {
+      "type": "number"
+    },
+    "paddingRight": {
+      "type": "number"
+    },
+    "paddingBottom": {
+      "type": "number"
+    },
+    "paddingLeft": {
+      "type": "number"
+    },
+    "shadowColor": {
+      "type": "string"
+    },
+    "hOffset": {
+      "type": "number"
+    },
+    "vOffest": {
+      "type": "number"
+    },
+    "blur": {
+      "type": "number"
+    },
+    "spread": {
+      "type": "number"
+    }
+  }
+}

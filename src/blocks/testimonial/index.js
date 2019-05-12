@@ -2,27 +2,28 @@
  * WordPress dependencies
  */
 const { __ } = wp.i18n;
-const { registerBlockType } = wp.blocks;
 const { enabled_blocks } = EssentialBlocks;
 
 /**
  * Internal dependencies
  */
 import { TestimonialIcon } from "../../util/icons";
-import { blockAttributes } from "./attributes";
 import Edit from "./component/edit";
 import Save from "./component/save";
+import metadata from "./block.json";
 import "./style.scss";
 
-registerBlockType("gutenberg-essential/block-testimonial", {
+const { name } = metadata;
+
+export { metadata, name };
+
+export const settings = {
   title: __("EB Testimonial"),
   icon: TestimonialIcon,
   keywords: [__("testimonial"), __("about"), __("quote")],
-  category: "essential-blocks",
-  attributes: blockAttributes,
   edit: Edit,
   save: Save,
   supports: {
     inserter: enabled_blocks.includes("testimonial")
   }
-});
+};

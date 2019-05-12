@@ -13,6 +13,10 @@ if (!defined('ABSPATH')) {
     exit;
 }
 
+// Load Blocks
+require_once __DIR__ . '/blocks/notice/index.php';
+require_once __DIR__ . '/blocks/button/index.php';
+
 /**
  * Enqueue Gutenberg block assets for both frontend + backend.
  *
