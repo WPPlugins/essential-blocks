@@ -9,6 +9,8 @@
  * Webpack is compiling as the input file.
  */
 
+import "./util/custom-attributes";
+
 const {
   registerBlockType,
   unstable__bootstrapServerSideBlockDefinitions
@@ -29,8 +31,13 @@ import * as teamMember from "./blocks/team-member";
 import * as testimonial from "./blocks/testimonial";
 import * as imageComparison from "./blocks/image-comparison";
 import * as wrapper from "./blocks/wrapper";
-// import * as column from "./blocks/row/column";
-// import * as row from "./blocks/row";
+import * as column from "./blocks/row/column";
+import * as row from "./blocks/row";
+import * as instagramFeed from "./blocks/instagram-feed";
+import * as imageGallery from "./blocks/image-gallery";
+import * as heading from "./blocks/heading";
+import * as dualButton from "./blocks/dual-button";
+// import * as test from "./blocks/test"
 
 export function registerBlocks() {
   return [
@@ -49,8 +56,13 @@ export function registerBlocks() {
     testimonial,
     imageComparison,
     wrapper,
-    // column,
-    // row
+    column,
+    row,
+    instagramFeed,
+    imageGallery,
+    heading,
+    dualButton
+    // test
   ].forEach(block => {
     if (!block) {
       return;
@@ -68,3 +80,6 @@ registerBlocks();
 
 // Add/ Update Category Icon
 import "./util/update-category-icon";
+
+// Add export block icon
+// import "./util/add-export-icon";

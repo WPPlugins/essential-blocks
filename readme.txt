@@ -3,7 +3,7 @@ Contributors: wpdevteam, re_enter_rupok, asif2bd, alam789
 Tags: gutenberg, blocks, editor, gutenberg blocks, visual editor, page builder
 Requires at least: 4.0
 Tested up to: 5.2
-Stable tag: 1.1.2
+Stable tag: 1.2.0
 License: GPLv3
 License URI: https://opensource.org/licenses/GPL-3.0
 
@@ -37,9 +37,9 @@ Enable and disable individual blocks to make your page loading faster and smooth
 We have extra-ordinary support team ready to help you. Ask your questions in the support forum, we will get back to you immediately.
 
 
-## 14 FREE BLOCKS AND COUNTING
+## 20+ FREE BLOCKS AND COUNTING
 
-We have designed 14 of the most useful blocks to improve how you use Gutenberg editior and allow you to climb the top of your design capabilities.
+We have designed 20+ of the most useful blocks to improve how you use Gutenberg editior and allow you to climb the top of your design capabilities.
 
 - Accordion - Add beautiful accordions in your pages, posts, and anywhere.  
 - Button - Quickly add modern buttons with hover effect in your post or page
@@ -55,6 +55,12 @@ We have designed 14 of the most useful blocks to improve how you use Gutenberg e
 - Progress Bar - Display how far the specific task or still is in the process
 - Interctive Promo - Showcase your content heading in an amazing way
 - Image Comparison - Let your viewers compare between two images 
+- Block Wrapper - Place any block within the wrapper and style the wrapper
+- Row - And container row with multiple columns options with predefined templates
+- Instagram Feed - Display your Instagram Feed beautifully
+- Image Gallery - Show your image gallery with beautiful grid and lightbox
+- Heading - Advanced Heading block with lots of customization options
+- Dual Button - Show dual button with nice text or icon separator.
 
 More blocks and demos coming soon (weekly update) …
 
@@ -70,13 +76,23 @@ Or rate us on [WordPress](https://wordpress.org/support/plugin/essential-blocks/
 
 == Changelog ==
 
+= 1.2.0 – 17/09/2019
+
+- Added : Row Element
+- Added : Instagram Feed
+- Added : Image Gallery
+- Added : Heading 
+- Added : Dual Button
+- Improved : All blocks default styles
+- Improved : Refractored the plugin structure for better performance
+- Lots of minor bugfix and improvements
+
 = 1.1.2 – 09/05/2019
 
 - Block meta data added
 - Few minor bugfix and improvements
 
-= 1.1.1 – 24/04/2019
-
+= 1.1.1 - 24/04/2019 =
 - New Block : Block Wrapper
 
 = 1.1.0 - 08/04/2019 =
@@ -101,4 +117,4 @@ Initial stable realese
 
 
 == Upgrade Notice ==
-Must Upgrade. 5.1 compatible
+

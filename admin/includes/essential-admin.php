@@ -8,16 +8,27 @@ class EssentialAdmin {
 
     private $plugin_name;
     private $plugin_version;
+    private $default_blocks;
+    private $previous_version;
 
     public function __construct($name, $version) {
 
         $this->plugin_name = $name;
         $this->plugin_version = $version;
+        $this->previous_version = '0.0.1';
+        $this->default_blocks =  $this->get_default_blocks();
         add_action('admin_menu', array($this, 'add_menu_page'));
         add_action('admin_enqueue_scripts', array($this, 'enqueue_styles'));
         add_action('admin_enqueue_scripts', array($this, 'enqueue_scripts'));
         add_action('wp_ajax_save_eb_admin_options', [$this, 'eb_save_blocks']);
+        add_action('upgrader_process_complete', [$this, 'update_blocks']);
         register_activation_hook(ESSENTIAL_BLOCKS_FILE, array($this, 'activate'));
+    }
+
+    public function update_blocks(){
+        if( version_compare( $this->plugin_version, $this->previous_version, '>' ) ) {
+            update_option( 'essential_all_blocks', $this->default_blocks );
+        }
     }
 
     public function add_menu_page() {
@@ -70,7 +81,10 @@ class EssentialAdmin {
 
         wp_localize_script('essential-blocks-js', 'EssentialBlocks', array(
             'nonce' => $this->disabling_nonce(),
+            'ajax_url' => admin_url('admin-ajax.php'),
+            'export_nonce'  => wp_create_nonce('eb-template-export-nonce-action'),
             'enabled_blocks' => $this->enabled_blocks(),
+            'current_page_id' => get_the_ID()
         ));
     }
 
@@ -90,7 +104,7 @@ class EssentialAdmin {
         return $enabled_blocks;
     }
 
-    public function activate() {
+    public function get_default_blocks(){
         $default_blocks = [
             [
                 'label' => 'Accordion',
@@ -167,13 +181,39 @@ class EssentialAdmin {
                 'value' => 'wrapper',
                 'visibility' => 'true',
             ],
+            [
+                'label' => 'Row',
+                'value' => 'row',
+                'visibility' => 'true',
+            ],
+            [
+                'label' => 'Instagram Feed',
+                'value' => 'instagram_feed',
+                'visibility' => 'true',
+            ],
+            [
+                'label' => 'EB Image Gallery',
+                'value' => 'image_gallery',
+                'visibility' => 'true',
+            ],
+            [
+                'label' => 'EB Heading',
+                'value' => 'heading',
+                'visibility' => 'true',
+            ],
+            [
+                'label' => 'EB Dual Button',
+                'value' => 'dual_button',
+                'visibility' => 'true',
+            ]
         ];
-
         $pro_blocks = apply_filters( 'essential_pro_blocks', []);
-
         $merged_blocks = array_merge( $default_blocks, $pro_blocks );
+        return $merged_blocks;
+    }
 
-        update_option( 'essential_all_blocks', $merged_blocks );
+    public function activate() {
+        update_option( 'essential_all_blocks', $this->default_blocks ); 
     }
 
     public function eb_save_blocks() {

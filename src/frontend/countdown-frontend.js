@@ -36,10 +36,10 @@ document.addEventListener("DOMContentLoaded", function() {
       );
 
       // Change inner html
-      daysNode[0].innerHTML = days;
-      hoursNode[0].innerHTML = hours;
-      minutesNode[0].innerHTML = minutes;
-      secondsNode[0].innerHTML = seconds;
+      daysNode[0].innerHTML = days || 0;
+      hoursNode[0].innerHTML = hours || 0;
+      minutesNode[0].innerHTML = minutes || 0;
+      secondsNode[0].innerHTML = seconds || 0;
     };
 
     var interval = setInterval(function() {
