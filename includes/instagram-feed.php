@@ -146,6 +146,10 @@ function eb_instagram_register_block()
                 'type' => 'boolean',
                 'default' => true,
             ),
+            'preview' => array(
+                'type' => 'boolean',
+                'default' => false,
+            ),
         ),
     )
     );

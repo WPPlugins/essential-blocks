@@ -2,8 +2,8 @@
 Contributors: wpdevteam, re_enter_rupok, asif2bd, alam789
 Tags: gutenberg, blocks, editor, gutenberg blocks, visual editor, page builder
 Requires at least: 4.0
-Tested up to: 5.2
-Stable tag: 1.2.0
+Tested up to: 5.3
+Stable tag: 1.3.0
 License: GPLv3
 License URI: https://opensource.org/licenses/GPL-3.0
 
@@ -37,9 +37,9 @@ Enable and disable individual blocks to make your page loading faster and smooth
 We have extra-ordinary support team ready to help you. Ask your questions in the support forum, we will get back to you immediately.
 
 
-## 20+ FREE BLOCKS AND COUNTING
+## 22+ FREE BLOCKS AND COUNTING
 
-We have designed 20+ of the most useful blocks to improve how you use Gutenberg editior and allow you to climb the top of your design capabilities.
+We have designed 22+ of the most useful blocks to improve how you use Gutenberg editior and allow you to climb the top of your design capabilities.
 
 - Accordion - Add beautiful accordions in your pages, posts, and anywhere.  
 - Button - Quickly add modern buttons with hover effect in your post or page
@@ -61,11 +61,13 @@ We have designed 20+ of the most useful blocks to improve how you use Gutenberg 
 - Image Gallery - Show your image gallery with beautiful grid and lightbox
 - Heading - Advanced Heading block with lots of customization options
 - Dual Button - Show dual button with nice text or icon separator.
+- Parallax Slider - Create a fancy slider to showcase your team or any image gallery.
+- Typed Text -  Design your page using Typed text with an eye-catching typing effect.
 
-More blocks and demos coming soon (weekly update) …
+More blocks and demos coming soon (weekly update)
 
 ### SUPPORT & DOCUMENTATION
-- If you have any more questions, visit our support on the [Plugin’s Forum](https://wordpress.org/support/plugin/essential-blocks/).
+- If you have any more questions, visit our support on the [Plugin's Forum](https://wordpress.org/support/plugin/essential-blocks/).
 - For more information about features, FAQs and documentation, check out our website at [Essential Blocks for Gutenberg](https://essential-blocks.com/).
 - Documentation is coming soon
 
@@ -76,7 +78,14 @@ Or rate us on [WordPress](https://wordpress.org/support/plugin/essential-blocks/
 
 == Changelog ==
 
-= 1.2.0 – 17/09/2019
+= 1.3.0 - 23/03/2020
+
+- Added : Parallax Slider Element
+- Added : Block Preview for all blocks
+- Improvement : Replaced all deprecated methods
+- Lots of minor bugfix and improvements
+
+= 1.2.0 - 17/09/2019
 
 - Added : Row Element
 - Added : Instagram Feed
@@ -87,7 +96,7 @@ Or rate us on [WordPress](https://wordpress.org/support/plugin/essential-blocks/
 - Improved : Refractored the plugin structure for better performance
 - Lots of minor bugfix and improvements
 
-= 1.1.2 – 09/05/2019
+= 1.1.2 - 09/05/2019
 
 - Block meta data added
 - Few minor bugfix and improvements

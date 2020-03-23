@@ -83,7 +83,7 @@ function essential_blocks_cgb_block_assets()
     wp_enqueue_script(
         'essential-blocks-twenty-move',
         plugins_url("/src/assets/js/jquery.event.move.js", dirname(__FILE__)),
-        array("wp-editor"),
+        array("wp-editor","jquery"),
         true
     );
 
@@ -104,6 +104,13 @@ function essential_blocks_cgb_block_assets()
     wp_enqueue_script(
         'essential-blocks-slick',
         plugins_url("/src/assets/js/slick.min.js", dirname(__FILE__)),
+        array("wp-editor"),
+        true
+    );
+
+    wp_enqueue_script(
+        'essential-blocks-typedjs',
+        plugins_url("/src/assets/js/typed.min.js", dirname(__FILE__)),
         array("wp-editor"),
         true
     );
@@ -173,6 +180,20 @@ function essential_blocks_cgb_block_assets()
     );
 
     wp_enqueue_script(
+        'essential-blocks-slider-frontend',
+        plugins_url("src/frontend/slider-frontend.js", dirname(__FILE__)),
+        array("wp-editor"),
+        true
+    );
+
+    wp_enqueue_script(
+        'essential-blocks-typed-frontend',
+        plugins_url("src/frontend/typed-frontend.js", dirname(__FILE__)),
+        array("wp-editor"),
+        true
+    );
+
+    wp_enqueue_script(
         'essential-blocks-call-to-action-frontend',
         plugins_url("src/frontend/call-to-action-frontend.js", dirname(__FILE__)),
         array("wp-editor"),
@@ -182,6 +203,12 @@ function essential_blocks_cgb_block_assets()
     wp_enqueue_script(
         'essential-blocks-dual-button-frontend',
         plugins_url("src/frontend/dual-button-frontend.js", dirname(__FILE__)),
+        array("wp-editor"),
+        true
+    );
+    wp_enqueue_script(
+        'essential-blocks-parallax-slider-frontend',
+        plugins_url("src/frontend/parallax-frontend.js", dirname(__FILE__)),
         array("wp-editor"),
         true
     );

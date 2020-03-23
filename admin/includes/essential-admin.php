@@ -20,6 +20,8 @@ class EssentialAdmin {
         add_action('admin_menu', array($this, 'add_menu_page'));
         add_action('admin_enqueue_scripts', array($this, 'enqueue_styles'));
         add_action('admin_enqueue_scripts', array($this, 'enqueue_scripts'));
+        add_action('wp_enqueue_scripts', array($this, 'enqueue_styles'));
+        add_action('wp_enqueue_scripts', array($this, 'enqueue_scripts'));
         add_action('wp_ajax_save_eb_admin_options', [$this, 'eb_save_blocks']);
         add_action('upgrader_process_complete', [$this, 'update_blocks']);
         register_activation_hook(ESSENTIAL_BLOCKS_FILE, array($this, 'activate'));
@@ -204,6 +206,16 @@ class EssentialAdmin {
             [
                 'label' => 'EB Dual Button',
                 'value' => 'dual_button',
+                'visibility' => 'true',
+            ],
+            [
+                'label' => 'EB Parallax Slider',
+                'value' => 'parallax_slider',
+                'visibility' => 'true',
+            ],
+            [
+                'label' => 'EB Typed',
+                'value' => 'typed',
                 'visibility' => 'true',
             ]
         ];
