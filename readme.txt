@@ -2,8 +2,8 @@
 Contributors: wpdevteam, re_enter_rupok, asif2bd, alam789
 Tags: gutenberg, blocks, editor, gutenberg blocks, visual editor, page builder
 Requires at least: 4.0
-Tested up to: 5.3
-Stable tag: 1.3.0
+Tested up to: 5.4
+Stable tag: 1.3.1
 License: GPLv3
 License URI: https://opensource.org/licenses/GPL-3.0
 
@@ -77,6 +77,13 @@ Or rate us on [WordPress](https://wordpress.org/support/plugin/essential-blocks/
 
 
 == Changelog ==
+
+= 1.3.1 - 02/04/2020
+
+- Fixed : Dual button connector display issue
+- Fixed : Social icon display when selected
+- Improvement : Change acordion height on window resize
+- Improvement : Responsiveness for all blocks
 
 = 1.3.0 - 23/03/2020
 
