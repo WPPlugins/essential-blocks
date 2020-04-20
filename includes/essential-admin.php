@@ -192,11 +192,6 @@ class EssentialAdmin {
                 'value' => 'wrapper',
                 'visibility' => 'true',
             ],
-            'row' => [
-                'label' => __( 'Row', 'essential-blocks' ),
-                'value' => 'row',
-                'visibility' => 'true',
-            ],
             'instagram_feed' => [
                 'label' => __( 'Instagram Feed', 'essential-blocks' ),
                 'value' => 'instagram_feed',

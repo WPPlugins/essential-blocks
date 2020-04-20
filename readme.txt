@@ -3,7 +3,7 @@ Contributors: wpdevteam, re_enter_rupok, asif2bd, alam789, priyomukul
 Tags: gutenberg, blocks, editor, gutenberg blocks, visual editor, page builder
 Requires at least: 4.0
 Tested up to: 5.4
-Stable tag: 2.0.0
+Stable tag: 2.0.1
 License: GPLv3
 License URI: https://opensource.org/licenses/GPL-3.0
 
@@ -77,7 +77,12 @@ Or rate us on [WordPress](https://wordpress.org/support/plugin/essential-blocks/
 
 == Changelog ==
 
-= 2.0.0 - 20/04/2020
+= 2.0.1 - 20/04/2020
+
+- Added : Missing text-domain for all blocks
+- Fixed : Conflicting stylesheet for admin
+
+= 2.0.0 - 19/04/2020
 
 - Total revamp of the plugin with CLI
 
