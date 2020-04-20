@@ -1,9 +1,9 @@
 === Essential Blocks for Gutenberg ===
-Contributors: wpdevteam, re_enter_rupok, asif2bd, alam789
+Contributors: wpdevteam, re_enter_rupok, asif2bd, alam789, priyomukul
 Tags: gutenberg, blocks, editor, gutenberg blocks, visual editor, page builder
 Requires at least: 4.0
 Tested up to: 5.4
-Stable tag: 1.3.1
+Stable tag: 2.0.0
 License: GPLv3
 License URI: https://opensource.org/licenses/GPL-3.0
 
@@ -37,7 +37,7 @@ Enable and disable individual blocks to make your page loading faster and smooth
 We have extra-ordinary support team ready to help you. Ask your questions in the support forum, we will get back to you immediately.
 
 
-## 22+ FREE BLOCKS AND COUNTING
+## 21+ FREE BLOCKS AND COUNTING
 
 We have designed 22+ of the most useful blocks to improve how you use Gutenberg editior and allow you to climb the top of your design capabilities.
 
@@ -56,13 +56,12 @@ We have designed 22+ of the most useful blocks to improve how you use Gutenberg 
 - Interctive Promo - Showcase your content heading in an amazing way
 - Image Comparison - Let your viewers compare between two images 
 - Block Wrapper - Place any block within the wrapper and style the wrapper
-- Row - And container row with multiple columns options with predefined templates
 - Instagram Feed - Display your Instagram Feed beautifully
 - Image Gallery - Show your image gallery with beautiful grid and lightbox
 - Heading - Advanced Heading block with lots of customization options
 - Dual Button - Show dual button with nice text or icon separator.
 - Parallax Slider - Create a fancy slider to showcase your team or any image gallery.
-- Typed Text -  Design your page using Typed text with an eye-catching typing effect.
+- Typing Text -  Design your page using Typing text with an eye-catching typing effect.
 
 More blocks and demos coming soon (weekly update)
 
@@ -77,6 +76,10 @@ Or rate us on [WordPress](https://wordpress.org/support/plugin/essential-blocks/
 
 
 == Changelog ==
+
+= 2.0.0 - 20/04/2020
+
+- Total revamp of the plugin with CLI
 
 = 1.3.1 - 02/04/2020
 

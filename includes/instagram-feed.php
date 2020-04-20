@@ -41,123 +41,6 @@ function eb_sorter($data, $using, $way)
     return $new_data_array;
 }
 
-function eb_instagram_register_block()
-{
-
-    if (!function_exists('register_block_type')) {
-        return;
-    }
-
-    register_block_type('essential-blocks/block-instagram-feed', array(
-        'render_callback' => 'eb_instagram_render_callback',
-        'attributes' => array(
-            'token' => array(
-                'type' => 'string',
-                'default' => '',
-            ),
-            'columns' => array(
-                'type' => 'number',
-                'default' => '4',
-            ),
-            'numberOfImages' => array(
-                'type' => 'number',
-                'default' => 4,
-            ),
-            'imageSpace' => array(
-                'type' => 'number',
-                'default' => 0,
-            ),
-            'displayProfile' => array(
-                'type' => 'boolean',
-                'default' => false,
-            ),
-            'displayLike' => array(
-                'type' => 'boolean',
-                'default' => true,
-            ),
-            'displayComment' => array(
-                'type' => 'boolean',
-                'default' => true,
-            ),
-            'backgroundColor' => array(
-                'type' => 'string',
-                'default' => 'transparent',
-            ),
-            'backgroundColor' => array(
-                'type' => 'string',
-                'default' => 'transparent',
-            ),
-            'hoverColor' => array(
-                'type' => 'string',
-                'default' => '#7967ff',
-            ),
-            'hoverOpacity' => array(
-                'type' => 'number',
-                'default' => 0.5,
-            ),
-            'likeColor' => array(
-                'type' => 'string',
-                'default' => '#ffffff',
-            ),
-            'commentColor' => array(
-                'type' => 'string',
-                'default' => '#ffffff',
-            ),
-            'sortBy' => array(
-                'type' => 'string',
-                'default' => 'most_recent',
-            ),
-            'nameColor' => array(
-                'type' => 'string',
-                'default' => '#000000',
-            ),
-            'detailsColor' => array(
-                'type' => 'string',
-                'default' => '#000000',
-            ),
-            'nameFontSize' => array(
-                'type' => 'number',
-                'default' => 36,
-            ),
-            'nameSizeUnit' => array(
-                'type' => 'string',
-                'default' => 'px',
-            ),
-            'detailsFontSize' => array(
-                'type' => 'number',
-                'default' => 18,
-            ),
-            'detailsSizeUnit' => array(
-                'type' => 'string',
-                'default' => 'px',
-            ),
-            'borderRadius' => array(
-                'type' => 'number',
-                'default' => 0,
-            ),
-            'selectedStyle' => array(
-                'type' => 'string',
-                'default' => 'basic',
-            ),
-            'fontFamily' => array(
-                'type' => 'string',
-            ),
-            'displayDate' => array(
-                'type' => 'boolean',
-                'default' => true,
-            ),
-            'preview' => array(
-                'type' => 'boolean',
-                'default' => false,
-            ),
-        ),
-    )
-    );
-
-}
-
-add_action('init', 'eb_instagram_register_block');
-
 function eb_instagram_fetch_data($url)
 {
     $request = wp_remote_get($url);
@@ -271,6 +154,11 @@ function eb_instagram_render_callback(array $attributes)
     } else {
         $result = eb_instagram_get_from_cache($suffix);
     }
+
+    if( empty( $result ) || ! isset( $result->data ) ) {
+        return;
+    }
+
     $thumbs = $result->data;
     $profile = '';
     $profileContainer = '';
