@@ -65,9 +65,17 @@ function essential_blocks_cgb_block_assets () {
     );
 
     wp_enqueue_script(
+        'essential-blocks-image-loaded',
+        plugins_url("assets/js/images-loaded.min.js", dirname(__FILE__)),
+        array("wp-editor","jquery"),
+        true
+    );
+
+    wp_enqueue_script(
         'essential-blocks-twenty-twenty',
         plugins_url("assets/js/jquery.twentytwenty.js", dirname(__FILE__)),
-        array("wp-editor"),
+        array("wp-editor","jquery"),
+        true,
         true
     );
 

@@ -2,7 +2,7 @@
 
 function block_categories($categories, $post)
 {
-    if ($post->post_type === 'post' || $post->post_type === 'page') {
+    if ($post->post_type === 'post' || $post->post_type === 'page' || $post->post_type === 'wp_block') {
         $categories = array_merge($categories, [
             [
                 'slug' => 'essential-blocks',

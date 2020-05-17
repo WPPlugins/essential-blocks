@@ -10,32 +10,48 @@ export default class Checkbox extends Component {
 		super(props);
 		this.state = {
 			blocks: {},
-			enabledBlocks: {}
+			enabledBlocks: {},
 		};
 	}
 
 	componentDidMount() {
 		let blocks = all_blocks;
-		if (Object.keys( blocks ).length) {
-			let enabledBlocks = {...this.state.enabledBlocks };
+		if (Object.keys(blocks).length) {
+			let enabledBlocks = { ...this.state.enabledBlocks };
 
-			Object.keys( blocks ).map(block => {
-				if( blocks[ block ].visibility === "true" ) {
-					enabledBlocks[ blocks[ block ].value ] = block;
-				};
+			Object.keys(blocks).map((block) => {
+				if (blocks[block].visibility === "true") {
+					enabledBlocks[blocks[block].value] = block;
+				}
 			});
 
 			this.setState({ blocks, enabledBlocks });
 		}
 	}
 
-	onChange = (checked, blockName) => {
-		let blocks = {...this.state.blocks };
+	onEnableAllClick = () => {
+		let blocks = { ...this.state.blocks };
 
-		Object.keys( blocks ).map(
-			block =>
-				blocks[ block ].value === blockName &&
-				(blocks[ block ].visibility = String(checked))
+		Object.keys(blocks).map((block) => (blocks[block].visibility = "true"));
+		this.setState({ blocks });
+	};
+
+	onDisableAllClick = () => {
+		let blocks = { ...this.state.blocks };
+
+		Object.keys(blocks).map(
+			(block) => (blocks[block].visibility = "false")
+		);
+		this.setState({ blocks });
+	};
+
+	onChange = (checked, blockName) => {
+		let blocks = { ...this.state.blocks };
+
+		Object.keys(blocks).map(
+			(block) =>
+				blocks[block].value === blockName &&
+				(blocks[block].visibility = String(checked))
 		);
 
 		this.setState({ blocks });
@@ -45,19 +61,37 @@ export default class Checkbox extends Component {
 		const { blocks } = this.state;
 
 		return [
+			<div className="eb-admin-global-control">
+				<div
+					className="eb-admin-button eb-admin-button-enable"
+					onClick={() => this.onEnableAllClick()}
+				>
+					Enable All
+				</div>
+				<div
+					className="eb-admin-button eb-admin-button-disable"
+					onClick={() => this.onDisableAllClick()}
+				>
+					Disable All
+				</div>
+			</div>,
+
 			<div className="eb-admin-checkboxes-wrapper">
-				{Object.keys( blocks ).map((block, index) => (
+				{Object.keys(blocks).map((block, index) => (
 					<div key={index} className="eb-admin-checkbox">
 						<label
-							htmlFor={blocks[ block ].value}
+							htmlFor={blocks[block].value}
 							className="eb-admin-checkbox-label"
 						>
-							{blocks[ block ].label}
+							{blocks[block].label}
 							<Switch
-								onChange={checked =>
-									this.onChange(checked, blocks[ block ].value)
+								checked={blocks[block].visibility == "true"}
+								onChange={(checked) =>
+									this.onChange(checked, blocks[block].value)
 								}
-								defaultChecked={blocks[ block ].visibility == "true"}
+								defaultChecked={
+									blocks[block].visibility == "true"
+								}
 								disabled={false}
 								checkedChildren="ON"
 								unCheckedChildren="OFF"
@@ -66,7 +100,7 @@ export default class Checkbox extends Component {
 					</div>
 				))}
 			</div>,
-			<SaveButton />
+			<SaveButton />,
 		];
 	}
 }

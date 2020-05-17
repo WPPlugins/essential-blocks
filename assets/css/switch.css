@@ -139,3 +139,29 @@
             transform: scale(1);
   }
 }
+
+
+/* Global enable disable button styles */
+.eb-admin-global-control {
+  display: flex;
+}
+
+.eb-admin-button {
+  border: 0px solid;
+  color: #fff;
+  padding: 13px 25px;
+  border-radius: 3px;
+  font-size: 14px;
+  letter-spacing: 1px;
+  margin: 0 3px;
+  cursor: pointer;
+  transition: 300ms;
+}
+
+.eb-admin-button-enable {
+  background:#0099cc;
+}
+
+.eb-admin-button-disable {
+  background: #dc4444;
+}

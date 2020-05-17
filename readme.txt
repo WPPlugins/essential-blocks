@@ -3,7 +3,7 @@ Contributors: wpdevteam, re_enter_rupok, asif2bd, alam789, priyomukul
 Tags: gutenberg, blocks, editor, gutenberg blocks, visual editor, page builder
 Requires at least: 4.0
 Tested up to: 5.4
-Stable tag: 2.0.1
+Stable tag: 2.0.2
 License: GPLv3
 License URI: https://opensource.org/licenses/GPL-3.0
 
@@ -76,6 +76,13 @@ Or rate us on [WordPress](https://wordpress.org/support/plugin/essential-blocks/
 
 
 == Changelog ==
+
+= 2.0.2 - 18/05/2020
+
+- Fixed : Parallax Slider console error
+- Added : Global enable/disable block buttons
+- Fixed : Category display issue in re-usable block section
+- Fixed : Image Comparison loading issue
 
 = 2.0.1 - 20/04/2020
 
