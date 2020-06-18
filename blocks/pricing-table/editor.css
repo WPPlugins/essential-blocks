@@ -17,3 +17,7 @@
 	display: flex !important;
 	justify-content: center;
 }
+
+.eb-pricebox-price p {
+	margin: 0;
+}

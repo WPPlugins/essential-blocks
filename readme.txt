@@ -3,7 +3,7 @@ Contributors: wpdevteam, re_enter_rupok, asif2bd, alam789, priyomukul
 Tags: gutenberg, blocks, editor, gutenberg blocks, visual editor, page builder
 Requires at least: 4.0
 Tested up to: 5.4
-Stable tag: 2.0.2
+Stable tag: 2.1.0
 License: GPLv3
 License URI: https://opensource.org/licenses/GPL-3.0
 
@@ -13,12 +13,9 @@ The Essential Blocks Library for WordPress Gutenberg Editor.
 
 [Essential Blocks](https://essential-blocks.com/) Library for WordPress Gutenberg editor comes from the developer of most popular elements library [Essential Addons for Elementor](https://wordpress.org/plugins/essential-addons-for-elementor-lite/). 
 
-
 Add powers to your page and post builder using our easy-to-use blocks those were designed to make your next WordPress page and posts design easier and prettier than ever before.
 
-
 Enhance your Gutenberg experience with 14 creative blocks (More coming soon). Add powers to your WordPress editor using our easy-to-use blocks which are designed to make your next WordPress page or posts design easier and prettier than ever before.
-
 
 ### Completely Customizable
 
@@ -36,8 +33,7 @@ Enable and disable individual blocks to make your page loading faster and smooth
 
 We have extra-ordinary support team ready to help you. Ask your questions in the support forum, we will get back to you immediately.
 
-
-## 21+ FREE BLOCKS AND COUNTING
+## 22+ FREE BLOCKS AND COUNTING
 
 We have designed 22+ of the most useful blocks to improve how you use Gutenberg editior and allow you to climb the top of your design capabilities.
 
@@ -61,7 +57,8 @@ We have designed 22+ of the most useful blocks to improve how you use Gutenberg 
 - Heading - Advanced Heading block with lots of customization options
 - Dual Button - Show dual button with nice text or icon separator.
 - Parallax Slider - Create a fancy slider to showcase your team or any image gallery.
-- Typing Text -  Design your page using Typing text with an eye-catching typing effect.
+- Typing Text - Design your page using Typing text with an eye-catching typing effect.
+- Image Slider - Create amazing slider within your Gutenberg Editor.
 
 More blocks and demos coming soon (weekly update)
 
@@ -74,8 +71,19 @@ More blocks and demos coming soon (weekly update)
 Join our [Facebook Group](https://www.facebook.com/groups/432798227512253/).
 Or rate us on [WordPress](https://wordpress.org/support/plugin/essential-blocks/reviews/?rate=5#new-post)
 
-
 == Changelog ==
+
+= 2.1.0 - 18/06/2020
+
+- New: Image Slider block
+- Fixed: Parallax Slider font change crash issue
+- Fixed: Team member image height/width change crash issue
+- Fixed: Infobox number change crash issue
+- Fixed: Dual Button link change crash issue
+- Fixed: Countdown border color change crash issue
+- Fixed: Instagram Feed frontend display issue
+- Fixed: Image Comparison handle bar dissapear issue
+- Fixed: Image Gallery masonry layout crash issue
 
 = 2.0.2 - 18/05/2020
 
@@ -140,7 +148,6 @@ Or rate us on [WordPress](https://wordpress.org/support/plugin/essential-blocks/
 - Enhancement: Dimensions Controller Added
 - Enhancement: Separated Frontend Files
 - Enhancement: Refactored Plugin Structure for improved performance
-
 
 = 1.0.0 - 09/12/2018 =
 

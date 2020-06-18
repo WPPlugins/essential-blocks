@@ -221,6 +221,11 @@ class EssentialAdmin {
                 'label' => __( 'Typing Text', 'essential-blocks' ),
                 'value' => 'typing_text',
                 'visibility' => 'true',
+            ],
+            'slider' => [
+                'label' => __( 'Slider', 'essential-blocks' ),
+                'value' => 'slider',
+                'visibility' => 'true',
             ]
         ];
 

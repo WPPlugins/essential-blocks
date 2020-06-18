@@ -2,5 +2,5 @@
 
 .eb-unit-control-btn-group{margin:0px 0px -20px 0px;text-align:right;display:block}.eb-unit-control-btn{color:black;background:transparent !important;outline:none !important;box-shadow:none !important;border:none !important;text-shadow:none !important}.eb-unit-active{color:#0084bc !important;font-weight:bold}
 
-.eb-button{transition:all 0.3s ease-in-out;cursor:pointer}.eb-button-wrapper{display:flex;flex-direction:column}.eb-button-link{color:gray;display:flex;align-items:center;justify-content:center}
+.eb-button{transition:all 0.3s ease-in-out;cursor:pointer}.eb-button-wrapper{display:flex;flex-direction:column}.eb-button-link{color:gray;display:flex;align-items:center;justify-content:center}.eb-button-link{line-height:inherit}
 

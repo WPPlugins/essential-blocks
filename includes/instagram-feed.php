@@ -70,7 +70,7 @@ function eb_instagram_get_from_cache($suffix = '')
 /**
  * Server side rendering functions
  */
-function eb_instagram_render_callback(array $attributes)
+function essential_blocks_instagram_render_callback(array $attributes)
 {
     $attributes = wp_parse_args(
         $attributes,

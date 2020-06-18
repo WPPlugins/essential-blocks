@@ -101,6 +101,13 @@ function essential_blocks_cgb_block_assets () {
         true
     );
 
+    wp_enqueue_script(
+        'essential-blocks-slickjs',
+        plugins_url("assets/js/slick.min.js", dirname(__FILE__)),
+        array( "jquery","wp-editor"),
+        true
+    );
+
      /* Frontend scripts */
     wp_enqueue_script(
         'essential-blocks-accordion-frontend',
@@ -203,6 +210,13 @@ function essential_blocks_cgb_block_assets () {
         'essential-blocks-category-icon',
         plugins_url("util/update-category-icon/index.js", dirname(__FILE__)),
         array(),
+        true
+    );
+
+    wp_enqueue_script(
+        'essential-blocks-slider-frontend',
+        plugins_url("blocks/slider/frontend.js", dirname(__FILE__)),
+        array( "jquery","wp-editor"),
         true
     );
 }

@@ -97,6 +97,9 @@ class EssentialBlocks {
         if( $this-> is_block_enabled('wrapper') ) {
             require_once ESSENTIAL_BLOCKS_DIR_PATH . '/blocks/wrapper.php';
         }
+        if( $this-> is_block_enabled('slider') ) {
+            require_once ESSENTIAL_BLOCKS_DIR_PATH . '/blocks/slider.php';
+        }
 
         require_once ESSENTIAL_BLOCKS_DIR_PATH . '/includes/category.php';
         require_once ESSENTIAL_BLOCKS_DIR_PATH . '/includes/frontend-loader.php';

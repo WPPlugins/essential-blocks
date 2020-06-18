@@ -53,7 +53,7 @@ function instagram_feed_block_init() {
 			'editor_script' => 'instagram-feed-block-editor',
 			'editor_style'  => 'instagram-feed-block-editor',
 			'style'         => 'instagram-feed-block',
-            'render_callback' => 'essential-blocks_instagram_render_callback',
+            'render_callback' => 'essential_blocks_instagram_render_callback',
             'attributes' => array(
                 'token' => array(
                     'type' => 'string',
