@@ -47,6 +47,14 @@ function pricing_table_block_init() {
 		filemtime( "$dir/$style_css" )
 	);
 
+  $frontend_js = 'pricing-table/frontend.js';
+  wp_enqueue_script(
+    'essential-blocks-pricing-table-frontend',
+    plugins_url($frontend_js, __FILE__),
+    array( "jquery","wp-editor"),
+    true
+  );
+
 	register_block_type( 'essential-blocks/pricing-table', array(
 		'editor_script' => 'pricing-table-block-editor',
 		'editor_style'  => 'pricing-table-block-editor',

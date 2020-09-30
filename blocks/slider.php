@@ -47,6 +47,14 @@ function slider_block_init() {
 		filemtime( "$dir/$style_css" )
 	);
 
+  $frontend_js = 'slider/frontend.js';
+  wp_enqueue_script(
+    'essential-blocks-slider-frontend',
+    plugins_url( $frontend_js, __FILE__),
+    array( "jquery","wp-editor"),
+    true
+  );
+
 	register_block_type( 'essential-blocks/slider', array(
 		'editor_script' => 'slider-block-editor',
 		'editor_style'  => 'slider-block-editor',

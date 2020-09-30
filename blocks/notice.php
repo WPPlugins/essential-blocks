@@ -47,6 +47,15 @@ function notice_block_init() {
 		filemtime( "$dir/$style_css" )
 	);
 
+  $frontend_js = 'notice/frontend.js';
+  wp_enqueue_script(
+    'essential-blocks-notice-frontend',
+    plugins_url($frontend_js, __FILE__),
+    array("jquery","wp-editor"),
+    true
+  );
+
+
 	register_block_type( 'essential-blocks/notice', array(
 		'editor_script' => 'notice-block-editor',
 		'editor_style'  => 'notice-block-editor',

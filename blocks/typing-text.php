@@ -47,6 +47,14 @@ function typing_text_block_init() {
 		filemtime( "$dir/$style_css" )
 	);
 
+  $frontend_js = 'typing-text/frontend.js';
+  wp_enqueue_script(
+    'essential-blocks-typing-text-frontend',
+    plugins_url($frontend_js, __FILE__),
+    array( "jquery","wp-editor"),
+    true
+  );
+
 	register_block_type( 'essential-blocks/typing-text', array(
 		'editor_script' => 'typing-text-block-editor',
 		'editor_style'  => 'typing-text-block-editor',

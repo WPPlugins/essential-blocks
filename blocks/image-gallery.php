@@ -47,6 +47,15 @@ function image_gallery_block_init() {
 		filemtime( "$dir/$style_css" )
 	);
 
+  $frontend_js = 'image-gallery/frontend.js';
+  wp_enqueue_script(
+    'essential-blocks-image-gallery-frontend',
+    plugins_url($frontend_js, __FILE__),
+    array( "jquery","wp-editor" ),
+    true
+  );
+
+
 	register_block_type( 'essential-blocks/image-gallery', array(
 		'editor_script' => 'image-gallery-block-editor',
 		'editor_style'  => 'image-gallery-block-editor',

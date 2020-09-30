@@ -47,6 +47,14 @@ function countdown_block_init() {
 		filemtime( "$dir/$style_css" )
 	);
 
+  $frontend_js = 'countdown/frontend.js';
+  wp_enqueue_script(
+    'essential-blocks-countdown-frontend',
+    plugins_url($frontend_js, __FILE__),
+    array( "jquery","wp-editor"),
+    true
+  );
+
 	register_block_type( 'essential-blocks/countdown', array(
 		'editor_script' => 'countdown-block-editor',
 		'editor_style'  => 'countdown-block-editor',

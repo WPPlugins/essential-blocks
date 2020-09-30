@@ -101,6 +101,10 @@ class EssentialBlocks {
             require_once ESSENTIAL_BLOCKS_DIR_PATH . '/blocks/slider.php';
         }
 
+        if( $this-> is_block_enabled('toggle_content') ) {
+            require_once ESSENTIAL_BLOCKS_DIR_PATH . '/blocks/toggle-content.php';
+        }
+
         require_once ESSENTIAL_BLOCKS_DIR_PATH . '/includes/category.php';
         require_once ESSENTIAL_BLOCKS_DIR_PATH . '/includes/frontend-loader.php';
         require_once ESSENTIAL_BLOCKS_DIR_PATH . '/includes/font-loader.php';

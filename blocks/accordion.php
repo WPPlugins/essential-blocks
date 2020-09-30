@@ -47,6 +47,14 @@ function accordion_block_init() {
 		filemtime( "$dir/$style_css" )
 	);
 
+  $frontend_js = 'accordion/frontend.js';
+  wp_enqueue_script(
+    'essential-blocks-accordion-frontend',
+    plugins_url($frontend_js, __FILE__),
+    array( "jquery","wp-editor"),
+    true
+  );
+
 	register_block_type( 'essential-blocks/accordion', array(
 		'editor_script' => 'accordion-block-editor',
 		'editor_style'  => 'accordion-block-editor',

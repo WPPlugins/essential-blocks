@@ -47,6 +47,15 @@ function wrapper_block_init() {
 		filemtime( "$dir/$style_css" )
 	);
 
+  $frontend_js = 'wrapper/frontend.js';
+  wp_enqueue_script(
+    'essential-blocks-wrapper-frontend',
+    plugins_url($frontend_js, __FILE__),
+    array( "jquery","wp-editor"),
+    true
+  );
+
+
 	register_block_type( 'essential-blocks/wrapper', array(
 		'editor_script' => 'wrapper-block-editor',
 		'editor_style'  => 'wrapper-block-editor',

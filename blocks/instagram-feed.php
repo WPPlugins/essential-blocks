@@ -47,6 +47,14 @@ function instagram_feed_block_init() {
 		filemtime( "$dir/$style_css" )
 	);
 
+  $frontend_js = 'instagram-feed/frontend.js';
+  wp_enqueue_script(
+    'essential-blocks-instagram-feed-frontend',
+    plugins_url($frontend_js, __FILE__),
+    array( "jquery","wp-editor"),
+    true
+  );
+
 	register_block_type(
         'essential-blocks/instagram-feed', 
         array(
@@ -55,105 +63,42 @@ function instagram_feed_block_init() {
 			'style'         => 'instagram-feed-block',
             'render_callback' => 'essential_blocks_instagram_render_callback',
             'attributes' => array(
-                'token' => array(
-                    'type' => 'string',
-                    'default' => '',
-                ),
-                'columns' => array(
-                    'type' => 'number',
-                    'default' => '4',
-                ),
-                'numberOfImages' => array(
-                    'type' => 'number',
-                    'default' => 4,
-                ),
-                'imageSpace' => array(
-                    'type' => 'number',
-                    'default' => 0,
-                ),
-                'displayProfile' => array(
-                    'type' => 'boolean',
-                    'default' => false,
-                ),
-                'displayLike' => array(
-                    'type' => 'boolean',
-                    'default' => true,
-                ),
-                'displayComment' => array(
-                    'type' => 'boolean',
-                    'default' => true,
-                ),
-                'backgroundColor' => array(
-                    'type' => 'string',
-                    'default' => 'transparent',
-                ),
-                'backgroundColor' => array(
-                    'type' => 'string',
-                    'default' => 'transparent',
-                ),
-                'hoverColor' => array(
-                    'type' => 'string',
-                    'default' => '#7967ff',
-                ),
-                'hoverOpacity' => array(
-                    'type' => 'number',
-                    'default' => 0.5,
-                ),
-                'likeColor' => array(
-                    'type' => 'string',
-                    'default' => '#ffffff',
-                ),
-                'commentColor' => array(
-                    'type' => 'string',
-                    'default' => '#ffffff',
-                ),
-                'sortBy' => array(
-                    'type' => 'string',
-                    'default' => 'most_recent',
-                ),
-                'nameColor' => array(
-                    'type' => 'string',
-                    'default' => '#000000',
-                ),
-                'detailsColor' => array(
-                    'type' => 'string',
-                    'default' => '#000000',
-                ),
-                'nameFontSize' => array(
-                    'type' => 'number',
-                    'default' => 36,
-                ),
-                'nameSizeUnit' => array(
-                    'type' => 'string',
-                    'default' => 'px',
-                ),
-                'detailsFontSize' => array(
-                    'type' => 'number',
-                    'default' => 18,
-                ),
-                'detailsSizeUnit' => array(
-                    'type' => 'string',
-                    'default' => 'px',
-                ),
-                'borderRadius' => array(
-                    'type' => 'number',
-                    'default' => 0,
-                ),
-                'selectedStyle' => array(
-                    'type' => 'string',
-                    'default' => 'basic',
-                ),
-                'fontFamily' => array(
-                    'type' => 'string',
-                ),
-                'displayDate' => array(
-                    'type' => 'boolean',
-                    'default' => true,
-                ),
-                'preview' => array(
-                    'type' => 'boolean',
-                    'default' => false,
-                ),
+              'token' => array(
+                'type' => 'string',
+                'default' => '',
+              ),
+              'columns' => array(
+                'type' => 'number',
+                'default' => "4",
+              ),
+              'numberOfImages' => array(
+                'type' => 'number',
+                'default' => 4,
+              ),
+              'gridGap' => array(
+                'type' => 'number',
+                'default' => 0,
+              ),
+              'thumbs' => array(
+                'type' => 'array',
+                'default' => [],
+              ),
+              'backgroundColor' => array(
+                'type' => 'string',
+                'default' => 'transparent',
+              ),
+              'borderRadius' => array(
+                'type' => 'number',
+                'default' => 0,
+              ),
+              'hasEqualImages' => array(
+                'type' => 'boolean',
+                'default' => false,
+              ),
+              'showCaptions' => array(
+                'type' => 'boolean',
+                'default' => false,
+              ),
             ),
         )
     );

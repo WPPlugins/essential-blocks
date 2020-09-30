@@ -47,6 +47,15 @@ function parallax_slider_block_init() {
 		filemtime( "$dir/$style_css" )
 	);
 
+  $frontend_js = 'parallax-slider/frontend.js';
+  wp_enqueue_script(
+    'essential-blocks-parallax-slider-frontend',
+    plugins_url($frontend_js, __FILE__),
+    array( "jquery","wp-editor"),
+    true
+  );
+
+
 	register_block_type( 'essential-blocks/parallax-slider', array(
 		'editor_script' => 'parallax-slider-block-editor',
 		'editor_style'  => 'parallax-slider-block-editor',

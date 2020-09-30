@@ -137,9 +137,29 @@ class EssentialAdmin {
                 'value' => 'countdown',
                 'visibility' => 'true',
             ],
+            'dual_button' => [
+                'label' => __( 'Dual Button', 'essential-blocks' ),
+                'value' => 'dual_button',
+                'visibility' => 'true',
+            ],
             'flipbox' => [
                 'label' => __( 'Flipbox', 'essential-blocks' ),
                 'value' => 'flipbox',
+                'visibility' => 'true',
+            ],
+            'heading' => [
+                'label' => __( 'Heading', 'essential-blocks' ),
+                'value' => 'heading',
+                'visibility' => 'true',
+            ],
+            'image_comparison' => [
+                'label' => __( 'Image Comparison', 'essential-blocks' ),
+                'value' => 'image_comparison',
+                'visibility' => 'true',
+            ],
+            'image_gallery' => [
+                'label' => __( 'Image Gallery', 'essential-blocks' ),
+                'value' => 'image_gallery',
                 'visibility' => 'true',
             ],
             'infobox' => [
@@ -147,14 +167,39 @@ class EssentialAdmin {
                 'value' => 'infobox',
                 'visibility' => 'true',
             ],
+            'instagram_feed' => [
+                'label' => __( 'Instagram Feed', 'essential-blocks' ),
+                'value' => 'instagram_feed',
+                'visibility' => 'true',
+            ],
+            'interactive_promo' => [
+                'label' => __( 'Interactive Promo', 'essential-blocks' ),
+                'value' => 'interactive_promo',
+                'visibility' => 'true',
+            ],
             'notice' => [
                 'label' => __( 'Notice', 'essential-blocks' ),
                 'value' => 'notice',
                 'visibility' => 'true',
             ],
+            'parallax_slider' => [
+                'label' => __( 'Parallax Slider', 'essential-blocks' ),
+                'value' => 'parallax_slider',
+                'visibility' => 'true',
+            ],
             'pricing_table' => [
                 'label' => __( 'Pricing Table', 'essential-blocks' ),
                 'value' => 'pricing_table',
+                'visibility' => 'true',
+            ],
+            'progress_bar' => [
+                'label' => __( 'Progress Bar', 'essential-blocks' ),
+                'value' => 'progress_bar',
+                'visibility' => 'true',
+            ],
+            'slider' => [
+                'label' => __( 'Slider', 'essential-blocks' ),
+                'value' => 'slider',
                 'visibility' => 'true',
             ],
             'social' => [
@@ -172,49 +217,9 @@ class EssentialAdmin {
                 'value' => 'testimonial',
                 'visibility' => 'true',
             ],
-            'progress_bar' => [
-                'label' => __( 'Progress Bar', 'essential-blocks' ),
-                'value' => 'progress_bar',
-                'visibility' => 'true',
-            ],
-            'interactive_promo' => [
-                'label' => __( 'Interactive Promo', 'essential-blocks' ),
-                'value' => 'interactive_promo',
-                'visibility' => 'true',
-            ],
-            'image_comparison' => [
-                'label' => __( 'Image Comparison', 'essential-blocks' ),
-                'value' => 'image_comparison',
-                'visibility' => 'true',
-            ],
-            'wrapper' => [
-                'label' => __( 'Wrapper', 'essential-blocks' ),
-                'value' => 'wrapper',
-                'visibility' => 'true',
-            ],
-            'instagram_feed' => [
-                'label' => __( 'Instagram Feed', 'essential-blocks' ),
-                'value' => 'instagram_feed',
-                'visibility' => 'true',
-            ],
-            'image_gallery' => [
-                'label' => __( 'Image Gallery', 'essential-blocks' ),
-                'value' => 'image_gallery',
-                'visibility' => 'true',
-            ],
-            'heading' => [
-                'label' => __( 'Heading', 'essential-blocks' ),
-                'value' => 'heading',
-                'visibility' => 'true',
-            ],
-            'dual_button' => [
-                'label' => __( 'Dual Button', 'essential-blocks' ),
-                'value' => 'dual_button',
-                'visibility' => 'true',
-            ],
-            'parallax_slider' => [
-                'label' => __( 'Parallax Slider', 'essential-blocks' ),
-                'value' => 'parallax_slider',
+            'toggle_content' => [
+                'label' => __( 'Toggle Content', 'essential-blocks' ),
+                'value' => 'toggle_content',
                 'visibility' => 'true',
             ],
             'typing_text' => [
@@ -222,11 +227,11 @@ class EssentialAdmin {
                 'value' => 'typing_text',
                 'visibility' => 'true',
             ],
-            'slider' => [
-                'label' => __( 'Slider', 'essential-blocks' ),
-                'value' => 'slider',
+            'wrapper' => [
+                'label' => __( 'Wrapper', 'essential-blocks' ),
+                'value' => 'wrapper',
                 'visibility' => 'true',
-            ]
+            ],
         ];
 
         $pro_blocks = apply_filters( 'essential_pro_blocks', []);

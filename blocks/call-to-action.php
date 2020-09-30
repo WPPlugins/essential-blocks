@@ -47,6 +47,21 @@ function call_to_action_block_init() {
 		filemtime( "$dir/$style_css" )
 	);
 
+    wp_enqueue_script(
+        'essential-blocks-button-frontend',
+        plugins_url("blocks/button/frontend.js", dirname(__FILE__)),
+        array( "jquery","wp-editor"),
+        true
+    );
+
+  $frontend_js = 'call-to-action/frontend.js';
+  wp_enqueue_script(
+    'essential-blocks-cta-frontend',
+    plugins_url($frontend_js, __FILE__),
+    array( "jquery","wp-editor"),
+    true
+  );
+
 	register_block_type( 'essential-blocks/call-to-action', array(
 		'editor_script' => 'call-to-action-block-editor',
 		'editor_style'  => 'call-to-action-block-editor',

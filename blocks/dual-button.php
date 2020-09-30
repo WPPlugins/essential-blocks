@@ -47,6 +47,15 @@ function dual_button_block_init() {
 		filemtime( "$dir/$style_css" )
 	);
 
+  $frontend_js = 'dual-button/frontend.js';
+  wp_enqueue_script(
+    'essential-blocks-dual-button-frontend',
+    plugins_url($frontend_js, __FILE__),
+    array( "jquery","wp-editor"),
+    true
+  );
+
+
 	register_block_type( 'essential-blocks/dual-button', array(
 		'editor_script' => 'dual-button-block-editor',
 		'editor_style'  => 'dual-button-block-editor',

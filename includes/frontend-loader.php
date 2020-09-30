@@ -15,6 +15,12 @@ function essential_blocks_cgb_block_assets () {
     );
 
     wp_enqueue_style(
+        'fontpicker-material-theme',
+        plugins_url('assets/css/fonticonpicker.material-theme.react.css', dirname(__FILE__)),
+        array()
+    );
+
+    wp_enqueue_style(
         'fontawesome-frontend-css',
         plugins_url('assets/css/font-awesome5.css', dirname(__FILE__)),
         array()
@@ -109,95 +115,6 @@ function essential_blocks_cgb_block_assets () {
     );
 
      /* Frontend scripts */
-    wp_enqueue_script(
-        'essential-blocks-accordion-frontend',
-        plugins_url("blocks/accordion/frontend.js", dirname(__FILE__)),
-        array( "jquery","wp-editor"),
-        true
-    );
-
-    wp_enqueue_script(
-        'essential-blocks-button-frontend',
-        plugins_url("blocks/button/frontend.js", dirname(__FILE__)),
-        array( "jquery","wp-editor"),
-        true
-    );
-    wp_enqueue_script(
-        'essential-blocks-cta-frontend',
-        plugins_url("blocks/call-to-action/frontend.js", dirname(__FILE__)),
-        array( "jquery","wp-editor"),
-        true
-    );
-
-    wp_enqueue_script(
-        'essential-blocks-countdown-frontend',
-        plugins_url("blocks/countdown/frontend.js", dirname(__FILE__)),
-        array( "jquery","wp-editor"),
-        true
-    );
-
-    wp_enqueue_script(
-        'essential-blocks-dual-button-frontend',
-        plugins_url("blocks/dual-button/frontend.js", dirname(__FILE__)),
-        array( "jquery","wp-editor"),
-        true
-    );
-
-    wp_enqueue_script(
-        'essential-blocks-image-comparison-frontend',
-        plugins_url("blocks/image-comparison/frontend.js", dirname(__FILE__)),
-        array( "jquery","wp-editor"),
-        true
-    );
-
-    wp_enqueue_script(
-        'essential-blocks-image-gallery-frontend',
-        plugins_url("blocks/image-gallery/frontend.js", dirname(__FILE__)),
-        array( "jquery","wp-editor" ),
-        true
-    );
-
-    wp_enqueue_script(
-        'essential-blocks-instagram-feed-frontend',
-        plugins_url("blocks/instagram-feed/frontend.js", dirname(__FILE__)),
-        array( "jquery","wp-editor"),
-        true
-    );
-
-    wp_enqueue_script(
-        'essential-blocks-notice-frontend',
-        plugins_url("blocks/notice/frontend.js", dirname(__FILE__)),
-        array("jquery","wp-editor"),
-        true
-    );
-
-    wp_enqueue_script(
-        'essential-blocks-parallax-slider-frontend',
-        plugins_url("blocks/parallax-slider/frontend.js", dirname(__FILE__)),
-        array("wp-editor"),
-        true
-    );
-
-    wp_enqueue_script(
-        'essential-blocks-pricing-table-frontend',
-        plugins_url("blocks/pricing-table/frontend.js", dirname(__FILE__)),
-        array( "jquery","wp-editor"),
-        true
-    );
-
-    wp_enqueue_script(
-        'essential-blocks-typing-text-frontend',
-        plugins_url("blocks/typing-text/frontend.js", dirname(__FILE__)),
-        array( "jquery","wp-editor"),
-        true
-    );
-    
-    wp_enqueue_script(
-        'essential-blocks-wrapper-frontend',
-        plugins_url("blocks/wrapper/frontend.js", dirname(__FILE__)),
-        array( "jquery","wp-editor"),
-        true
-    );
 
     wp_enqueue_script(
         'essential-blocks-inject-eb',
@@ -210,13 +127,6 @@ function essential_blocks_cgb_block_assets () {
         'essential-blocks-category-icon',
         plugins_url("util/update-category-icon/index.js", dirname(__FILE__)),
         array(),
-        true
-    );
-
-    wp_enqueue_script(
-        'essential-blocks-slider-frontend',
-        plugins_url("blocks/slider/frontend.js", dirname(__FILE__)),
-        array( "jquery","wp-editor"),
         true
     );
 }
