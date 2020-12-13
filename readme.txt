@@ -3,7 +3,7 @@ Contributors: wpdevteam, re_enter_rupok, asif2bd, alam789, priyomukul
 Tags: gutenberg, blocks, editor, gutenberg blocks, visual editor, page builder
 Requires at least: 4.0
 Tested up to: 5.5
-Stable tag: 2.2.0
+Stable tag: 2.2.1
 License: GPLv3
 License URI: https://opensource.org/licenses/GPL-3.0
 
