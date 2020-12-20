@@ -114,15 +114,6 @@ function essential_blocks_cgb_block_assets () {
         true
     );
 
-     /* Frontend scripts */
-
-    wp_enqueue_script(
-        'essential-blocks-inject-eb',
-        plugins_url("util/custom-attribute/index.js", dirname(__FILE__)),
-        array(),
-        true
-    );
-
     wp_enqueue_script(
         'essential-blocks-category-icon',
         plugins_url("util/update-category-icon/index.js", dirname(__FILE__)),

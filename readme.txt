@@ -2,8 +2,8 @@
 Contributors: wpdevteam, re_enter_rupok, asif2bd, alam789, priyomukul
 Tags: gutenberg, blocks, editor, gutenberg blocks, visual editor, page builder
 Requires at least: 4.0
-Tested up to: 5.5
-Stable tag: 2.2.1
+Tested up to: 5.6
+Stable tag: 2.2.2
 License: GPLv3
 License URI: https://opensource.org/licenses/GPL-3.0
 
@@ -78,6 +78,13 @@ Or rate us on [WordPress](https://wordpress.org/support/plugin/essential-blocks/
 
 
 == Changelog ==
+= 2.2.2 - 19/12/2020
+
+- Fixed: Invalid parameter attributes issue
+
+= 2.2.1 - 13/12/2020
+
+- Fixed: Toggle content checkbox related issue
 
 = 2.2.0 - 30/09/2020
 
