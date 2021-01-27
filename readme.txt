@@ -3,7 +3,7 @@ Contributors: wpdevteam, re_enter_rupok, asif2bd, alam789, priyomukul
 Tags: gutenberg, blocks, editor, gutenberg blocks, visual editor, page builder
 Requires at least: 4.0
 Tested up to: 5.6
-Stable tag: 2.2.2
+Stable tag: 2.3.0
 License: GPLv3
 License URI: https://opensource.org/licenses/GPL-3.0
 
@@ -85,6 +85,14 @@ Or rate us on [WordPress](https://wordpress.org/support/plugin/essential-blocks/
 = 2.2.1 - 13/12/2020
 
 - Fixed: Toggle content checkbox related issue
+
+= 2.3.0 - 27/01/2021
+
+- Revamped: UI Controls with new designs
+- Fixed: EB Accordion | Title alignment not working
+- Fixed: EB Testimonial & Call to Action | text wrapping not working
+- Fixed: EB Info Box | Shows duplicate copies when it was linked
+- Few minor bug fix and improvements
 
 = 2.2.0 - 30/09/2020
 

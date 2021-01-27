@@ -1,9 +1,19 @@
-/**
- * The following styles get applied inside the editor only.
- *
- * Replace them with your own styles or remove the file completely.
- */
-
 .wp-block-eb-typed {
 	border: 1px dotted #f00;
+}
+
+.eb-sortable-typing-list {
+	margin-bottom: 0px !important;
+}
+
+.eb-sortable-typing-list li:last-child {
+	margin-bottom: 0px;
+}
+
+.eb-sortable-typing-list li:last-child > span {
+	margin-bottom: 0px;
+}
+
+.eb-typed-add-button {
+	margin-left: 5px;
 }

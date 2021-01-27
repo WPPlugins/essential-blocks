@@ -12,3 +12,7 @@
 	display: flex !important;
 	justify-content: center;
 }
+
+.eb-panel-control .eb-accordion-add-button {
+  justify-content: flex-start;
+}

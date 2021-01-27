@@ -45,7 +45,7 @@
 	content: "\F106";
 }
 .fipicon-angle-down:before {
-	content: "\F107";
+	content: "\002B";
 }
 .rfipbtn,
 .rfipdropdown {
@@ -118,18 +118,21 @@
 	transition: background 0.25s, -webkit-box-shadow 0.25s;
 	transition: background 0.25s, box-shadow 0.25s;
 	transition: background 0.25s, box-shadow 0.25s, -webkit-box-shadow 0.25s;
+	border-top-right-radius: 6px;
+	border-bottom-right-radius: 6px;
 }
 .rfipbtn__button i {
-	font-size: 32px;
+	height: 100%;
+	font-size: 26px;
 	-webkit-transition: -webkit-transform 0.25s;
 	transition: -webkit-transform 0.25s;
 	transition: transform 0.25s;
 	transition: transform 0.25s, -webkit-transform 0.25s;
 }
-.rfipbtn__button--open i {
-	-webkit-transform: rotate(-180deg);
-	transform: rotate(-180deg);
-}
+/* .rfipbtn__button--open i { */
+/* 	-webkit-transform: rotate(-180deg); */
+/* 	transform: rotate(-180deg); */
+/* } */
 .rfipbtn__current {
 	display: -webkit-box;
 	display: -ms-flexbox;
