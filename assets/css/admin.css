@@ -1,6 +1,6 @@
 /**
  *=============================================================
- * Essential Addons Elementor Admin Settings Page Styles
+ * Essential Blocks Elementor Admin Settings Page Styles
  *=============================================================
  */
 
@@ -380,18 +380,18 @@ textarea.eb-form-control {
 	font-weight: bold;
 }
 
-.essential-addons-community-link {
+.essential-blocks-community-link {
 	background-color: #475a96;
 	margin: 15px 0;
 	display: inline-block;
 	border-radius: 3px;
 }
 
-.essential-addons-community-link:hover {
+.essential-blocks-community-link:hover {
 	background-color: #3351b2;
 }
 
-.essential-addons-community-link a {
+.essential-blocks-community-link a {
 	color: #fff;
 	text-decoration: none;
 	padding: 15px 20px;
@@ -440,7 +440,7 @@ textarea.eb-form-control {
 }
 .eb-license-container
 	.eb-license-input
-	#essential-addons-elementor-license-key {
+	#essential-blocks-elementor-license-key {
 	width: 100%;
 	height: 50px;
 	margin: 0;
@@ -454,7 +454,7 @@ textarea.eb-form-control {
 }
 .eb-license-container
 	.eb-license-input
-	#essential-addons-elementor-license-key:disabled {
+	#essential-blocks-elementor-license-key:disabled {
 	border-color: rgba(20, 216, 161, 0.25);
 	color: rgba(20, 216, 161, 0.5);
 	font-size: 17px;
@@ -724,3 +724,480 @@ textarea.eb-form-control {
 .eb-admin-checkbox input:disabled {
 	opacity: 0;
 }
+
+.eb-resButtons {
+	display: flex;
+	justify-content: space-between;
+	padding: 5px 0;
+	margin-bottom: 10px;
+	gap: 5px;
+}
+
+button.eb-res-btn {
+	background: #6c40f733;
+	border: 1px solid #6c40f733;
+	border-radius: 3px;
+	padding: 5px 0;
+	flex: 1;
+	color: #6c40f7;
+	font-weight: 600;
+	letter-spacing: 0.2px;
+	cursor: pointer;
+	transition: 0.3s;
+}
+
+button.eb-res-btn:hover,
+button.eb-res-btn.active {
+	box-shadow: #6c40f799 0px 0px 5px 0px;
+}
+
+button.eb-res-btn.active {
+	background: #6c40f7;
+	border: 1px solid #6c40f7;
+	color: #fff;
+}
+
+button.eb-res-btn:focus {
+	outline: none;
+}
+
+.edit-post-visual-editor.editor-styles-wrapper {
+	margin: auto;
+	width: 100%;
+}
+
+.eb-typography-component-panel {
+	min-width: 220px;
+	padding: 1rem;
+}
+
+/* 
+   fix of this issue (https://prnt.sc/111gq2g) start
+  */
+
+/* #editor .interface-complementary-area .components-panel__header {
+	z-index: 2;
+} */
+
+.eb-panel-control .components-button-group:not(.eb-unit-control-btn-group) {
+	position: relative;
+	z-index: 0;
+}
+
+/* 
+fix of this issue (https://prnt.sc/111gq2g) end
+*/
+
+/* 
+  * making the edit page respond to the responsive width
+  */
+.editor-styles-wrapper {
+	margin: auto;
+	transition: 0.5s;
+}
+
+body.eb-res-option-desktop .editor-styles-wrapper {
+	max-width: 100%;
+}
+
+body.eb-res-option-tab .editor-styles-wrapper {
+	max-width: 768px;
+}
+
+body.eb-res-option-mobile .editor-styles-wrapper {
+	max-width: 480px;
+}
+
+.typoResButton {
+	cursor: pointer;
+	font-size: 14px;
+	line-height: 23px;
+	width: 16px;
+	position: relative;
+	z-index: 999999;
+}
+
+.typoResButton.active {
+	color: #6c40f7;
+}
+
+.wrap_res {
+	position: relative;
+}
+
+.resIcons {
+	position: absolute;
+	left: 80px;
+}
+
+.eb-typography-component-panel .wrap_res.forFontSize .resIcons {
+	left: 70px;
+}
+
+.eb-typography-component-panel .wrap_res.forLetterSpacing .resIcons {
+	left: 100px;
+}
+
+.eb-typography-component-panel .wrap_res.forLineHeight .resIcons {
+	left: 83px;
+}
+
+.eb-panel-control
+	.components-panel__body
+	.components-input-control__container
+	select.components-select-control__input {
+	line-height: 2em;
+}
+
+.withResWrapperInDimension .dimention-label {
+	display: inline-block;
+	margin-right: 5px;
+}
+
+.eb-panel-control .eb-color-undo .dashicon {
+	margin: 0;
+}
+
+.eb-background-control-inspector-panel-img-btn {
+	height: 100px;
+	width: 100%;
+	background-color: #e3e3e3;
+}
+
+.eb-panel-control .components-button {
+	text-transform: capitalize;
+}
+
+/* infobox image upload button styles start */
+.eb-infobox-image-wrapper button.eb-infobox-img-btn.components-button {
+	height: 150px;
+	width: 150px;
+	background: #e3e3e3;
+}
+/* infobox image upload button styles end */
+
+/* 
+unit (px,em,%) anchors not grabbing on hover fix start
+*/
+
+.eb-panel-control
+	.components-button-group.eb-unit-control-btn-group
+	.components-button {
+	position: relative;
+	z-index: 1111;
+}
+
+/* 
+unit (px,em,%) anchors not grabbing on hover fix end
+*/
+
+/* 
+fixing typography control showing smaller width  start
+*/
+
+.eb-panel-control {
+	min-width: 220px;
+}
+
+/* 
+fixing typography control showing smaller width  end
+*/
+
+/* 
+color-control submodules css start
+*/
+.eb-color-base > div {
+	display: flex;
+	justify-content: space-between;
+	align-items: center;
+}
+
+.eb-color-base .components-base-control__label {
+	flex: 10;
+	margin-right: 0px !important; /* There was no other way */
+}
+
+.eb-color-base .components-dropdown {
+	flex: 1;
+}
+
+.eb-color-ball {
+	background-image: linear-gradient(45deg, #ddd 25%, transparent 0),
+		linear-gradient(-45deg, #ddd 25%, transparent 0),
+		linear-gradient(45deg, transparent 75%, #ddd 0),
+		linear-gradient(-45deg, transparent 75%, #ddd 0);
+	background-size: 10px 10px;
+	background-position: 0 0, 0 5px, 5px -5px, -5px 0;
+	border-radius: 50%;
+}
+
+.eb-color-undo {
+	flex: 1;
+	color: gray;
+}
+
+.eb-color-undo :focus,
+.eb-color-undo :hover {
+	box-shadow: none;
+}
+
+/* 
+color-control submodules css end
+*/
+
+/* 
+dimensions-control submodules css start
+*/
+.input-wrapper {
+	width: 25%;
+	display: flex;
+	flex-direction: column;
+}
+
+.linked-btn {
+	width: 40px;
+	height: 30px;
+	border-radius: 5px;
+	margin-left: 8px;
+	padding-left: 12px;
+}
+
+.dimention-container {
+	display: flex;
+	flex-direction: column;
+	margin-bottom: 1em;
+}
+
+.dimention-label {
+	margin-bottom: 4px;
+	margin-right: 100px;
+}
+
+.dimentions-input-label {
+	font-size: 0.75em;
+	text-align: center;
+}
+
+.input-container {
+	display: flex;
+	flex-direction: row;
+	justify-content: space-between;
+}
+.input-container .input-wrapper:first-child input {
+	border-width: 1px;
+	border-radius: 4px 0px 0px 4px;
+}
+.input-container .input-wrapper input {
+	min-height: 24px;
+	height: 24px;
+	margin: 0;
+	padding: 0;
+	text-align: center;
+	border-width: 1px 1px 1px 0px;
+	border-color: #8d96a0;
+	border-style: solid;
+	border-radius: 0;
+	width: 100%;
+}
+.input-container .input-wrapper:nth-child(5) input {
+	border-radius: 0px 4px 4px 0px;
+}
+.input-container .input-wrapper button {
+	margin-left: 0px;
+	border-radius: 0px 4px 4px 0px;
+	border: 1px solid #8d96a0;
+	border-left: none;
+}
+/* 
+dimensions-control submodules css end
+*/
+
+/* 
+image-avatar submodule's css start
+*/
+
+.image-avatar {
+	height: 200px;
+	width: 100%;
+	background-size: cover;
+	background-repeat: no-repeat;
+	margin-bottom: 8px;
+	padding: 2px;
+}
+
+.image-avatar-delete {
+	background-color: blue;
+}
+.image-avatar-delete:hover {
+	background-color: red;
+}
+
+/* 
+image-avatar submodule's css end
+*/
+
+/* 
+social-profiles css start
+*/
+.profile-wrapper {
+	display: flex;
+	justify-content: space-between;
+	margin-top: 10px;
+	margin-bottom: 10px;
+	border: 1px solid;
+	line-height: 2.5em;
+}
+
+.profile-icon-container {
+	font-size: 14px;
+	padding-right: 10px;
+	padding-left: 10px;
+	cursor: pointer;
+	width: 90%;
+	flex: 10;
+}
+
+.selected-profile-icon {
+	margin-left: 5px;
+}
+
+.link-form-wrapper {
+	margin-top: 10px;
+}
+
+.social-link-input {
+	margin-bottom: 10px;
+}
+
+.profile-icon-wrapper {
+	height: 1em;
+	width: 1em;
+	padding: 1em;
+	text-align: center;
+	display: flex;
+	align-items: center;
+	justify-content: center;
+	text-decoration: none;
+}
+
+.drag-helper {
+	z-index: 100;
+	list-style: none;
+}
+
+.profile-wrapper .drag-handle {
+	flex: 2 1 0% !important;
+	background: darkgrey;
+	border-right: 1px solid;
+	cursor: move;
+	color: #ffffff;
+	align-items: center;
+	display: flex !important;
+	justify-content: center;
+}
+
+.eb-social-delete-icon:hover {
+	cursor: pointer;
+}
+/* 
+social-profiles css end
+*/
+
+/* 
+toggle-button submodule's css start
+*/
+
+.eb-switch-control {
+	display: flex;
+	border: 1px solid #ededed;
+	padding: 2px;
+	border-radius: 30px;
+	position: relative;
+	font-family: sans-serif;
+	text-align: center;
+	margin-bottom: 8px;
+	margin-top: 8px;
+}
+.eb-switch-control input {
+	visibility: hidden;
+	position: absolute;
+	padding: 10px;
+}
+.eb-switch-control input:checked + label {
+	color: #fff;
+}
+.eb-switch-control .individual:checked ~ span,
+.eb-switch-control .business:checked ~ span {
+	color: white;
+}
+.eb-switch-control .individual:checked ~ .slideBg {
+	transform: translateX(100%);
+}
+.eb-switch-control .business:checked ~ .slideBg {
+	transform: translateX(0);
+}
+.eb-switch-control label {
+	display: block;
+	padding: 4px;
+	width: 50%;
+	z-index: 1;
+}
+
+.slideBg {
+	position: absolute;
+	background-color: #551ef7;
+	color: white;
+	border-radius: 30px;
+	height: 100%;
+	width: 50%;
+	top: 0;
+	left: 0;
+	transition: transform 0.3s ease;
+}
+
+/* 
+toggle-button submodule's css end
+*/
+/* 
+typography-control submodule's css start
+*/
+
+.eb-typography-wrapper {
+	padding: 15px;
+}
+
+.components-eb-typography-dropdown {
+	padding: 0 !important;
+}
+
+/* 
+typography-control submodule's css end
+*/
+
+/* 
+unit-control submodule's css start
+*/
+
+.eb-unit-control-btn-group {
+	margin: 0px 0px -20px 0px;
+	text-align: right;
+	display: block;
+}
+
+.eb-unit-control-btn {
+	color: black;
+	background: transparent !important;
+	outline: none !important;
+	box-shadow: none !important;
+	border: none !important;
+	text-shadow: none !important;
+}
+
+.eb-unit-active {
+	color: #6c40f7 !important;
+	font-weight: bold;
+}
+
+/* 
+unit-control submodule's css end
+*/

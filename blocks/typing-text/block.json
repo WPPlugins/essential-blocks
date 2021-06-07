@@ -1,0 +1,9 @@
+{
+  "name": "essential-blocks/typing-text",
+  "category": "essential-blocks",
+  "title": "Typing Text",
+  "textAlign": {
+    "type": "string",
+    "default": "left"
+  }
+}

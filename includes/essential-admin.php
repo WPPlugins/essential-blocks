@@ -17,8 +17,8 @@ class EssentialAdmin {
         add_action('admin_menu', array($this, 'add_menu_page'));
         add_action('admin_enqueue_scripts', array($this, 'enqueue_styles'));
         add_action('admin_enqueue_scripts', array($this, 'enqueue_scripts'));
-        add_action('wp_enqueue_scripts', array($this, 'enqueue_styles'));
-        add_action('wp_enqueue_scripts', array($this, 'enqueue_scripts'));
+        //add_action('wp_enqueue_scripts', array($this, 'enqueue_styles'));
+        //add_action('wp_enqueue_scripts', array($this, 'enqueue_scripts'));
         add_action('wp_ajax_save_eb_admin_options', [$this, 'eb_save_blocks']);
         register_activation_hook(ESSENTIAL_BLOCKS_FILE, array($this, 'activate'));
     }
@@ -40,8 +40,8 @@ class EssentialAdmin {
 
     public function add_menu_page() {
         add_menu_page(
-            __('Essential Blocks', 'essential-blocks'), __('Essential Blocks', 'essential-blocks'),
-            'delete_user', 'essential-blocks', array($this, 'menu_page_display'), ESSENTIAL_BLOCKS_ADMIN_URL . 'assets/images/eb-icon.svg', 100
+            __('Essential Blocks', 'eb'), __('Essential Blocks', 'eb'),
+            'delete_user', 'essential-blocks', array($this, 'menu_page_display'), ESSENTIAL_BLOCKS_ADMIN_URL . 'assets/images/eb-icon-21x21.svg', 100
         );
     }
 
@@ -66,6 +66,7 @@ class EssentialAdmin {
             array(), $this->plugin_version, 'all'
         );
     }
+
     public function enqueue_scripts($hook) {
         if ($hook === 'toplevel_page_essential-blocks') {
             wp_enqueue_script(
@@ -118,118 +119,123 @@ class EssentialAdmin {
     public static function get_default_blocks(){
         $default_blocks = [
             'accordion' => [
-                'label' => __( 'Accordion', 'essential-blocks' ),
+                'label' => __( 'Accordion', 'eb' ),
                 'value' => 'accordion',
                 'visibility' => 'true',
             ],
             'button' => [
-                'label' => __( 'Button', 'essential-blocks' ),
+                'label' => __( 'Button', 'eb' ),
                 'value' => 'button',
                 'visibility' => 'true',
             ],
             'call_to_action' => [
-                'label' => __( 'Call To Action', 'essential-blocks' ),
+                'label' => __( 'Call To Action', 'eb' ),
                 'value' => 'call_to_action',
                 'visibility' => 'true',
             ],
             'countdown' => [
-                'label' => __( 'Countdown', 'essential-blocks' ),
+                'label' => __( 'Countdown', 'eb' ),
                 'value' => 'countdown',
                 'visibility' => 'true',
             ],
             'dual_button' => [
-                'label' => __( 'Dual Button', 'essential-blocks' ),
+                'label' => __( 'Dual Button', 'eb' ),
                 'value' => 'dual_button',
                 'visibility' => 'true',
             ],
             'flipbox' => [
-                'label' => __( 'Flipbox', 'essential-blocks' ),
+                'label' => __( 'Flipbox', 'eb' ),
                 'value' => 'flipbox',
                 'visibility' => 'true',
             ],
             'heading' => [
-                'label' => __( 'Heading', 'essential-blocks' ),
+                'label' => __( 'Heading', 'eb' ),
                 'value' => 'heading',
                 'visibility' => 'true',
             ],
             'image_comparison' => [
-                'label' => __( 'Image Comparison', 'essential-blocks' ),
+                'label' => __( 'Image Comparison', 'eb' ),
                 'value' => 'image_comparison',
                 'visibility' => 'true',
             ],
             'image_gallery' => [
-                'label' => __( 'Image Gallery', 'essential-blocks' ),
+                'label' => __( 'Image Gallery', 'eb' ),
                 'value' => 'image_gallery',
                 'visibility' => 'true',
             ],
             'infobox' => [
-                'label' => __( 'Infobox', 'essential-blocks' ),
+                'label' => __( 'Infobox', 'eb' ),
                 'value' => 'infobox',
                 'visibility' => 'true',
             ],
             'instagram_feed' => [
-                'label' => __( 'Instagram Feed', 'essential-blocks' ),
+                'label' => __( 'Instagram Feed', 'eb' ),
                 'value' => 'instagram_feed',
                 'visibility' => 'true',
             ],
             'interactive_promo' => [
-                'label' => __( 'Interactive Promo', 'essential-blocks' ),
+                'label' => __( 'Interactive Promo', 'eb' ),
                 'value' => 'interactive_promo',
                 'visibility' => 'true',
             ],
             'notice' => [
-                'label' => __( 'Notice', 'essential-blocks' ),
+                'label' => __( 'Notice', 'eb' ),
                 'value' => 'notice',
                 'visibility' => 'true',
             ],
             'parallax_slider' => [
-                'label' => __( 'Parallax Slider', 'essential-blocks' ),
+                'label' => __( 'Parallax Slider', 'eb' ),
                 'value' => 'parallax_slider',
                 'visibility' => 'true',
             ],
             'pricing_table' => [
-                'label' => __( 'Pricing Table', 'essential-blocks' ),
+                'label' => __( 'Pricing Table', 'eb' ),
                 'value' => 'pricing_table',
                 'visibility' => 'true',
             ],
             'progress_bar' => [
-                'label' => __( 'Progress Bar', 'essential-blocks' ),
+                'label' => __( 'Progress Bar', 'eb' ),
                 'value' => 'progress_bar',
                 'visibility' => 'true',
             ],
             'slider' => [
-                'label' => __( 'Slider', 'essential-blocks' ),
+                'label' => __( 'Slider', 'eb' ),
                 'value' => 'slider',
                 'visibility' => 'true',
             ],
             'social' => [
-                'label' => __( 'Social', 'essential-blocks' ),
+                'label' => __( 'Social', 'eb' ),
                 'value' => 'social',
                 'visibility' => 'true',
             ],
             'team_member' => [
-                'label' => __( 'Team Member', 'essential-blocks' ),
+                'label' => __( 'Team Member', 'eb' ),
                 'value' => 'team_member',
                 'visibility' => 'true',
             ],
             'testimonial' => [
-                'label' => __( 'Testimonial', 'essential-blocks' ),
+                'label' => __( 'Testimonial', 'eb' ),
                 'value' => 'testimonial',
                 'visibility' => 'true',
             ],
             'toggle_content' => [
-                'label' => __( 'Toggle Content', 'essential-blocks' ),
+                'label' => __( 'Toggle Content', 'eb' ),
                 'value' => 'toggle_content',
                 'visibility' => 'true',
             ],
             'typing_text' => [
-                'label' => __( 'Typing Text', 'essential-blocks' ),
+                'label' => __( 'Typing Text', 'eb' ),
                 'value' => 'typing_text',
                 'visibility' => 'true',
             ],
             'wrapper' => [
-                'label' => __( 'Wrapper', 'essential-blocks' ),
+                'label' => __( 'Wrapper', 'eb' ),
                 'value' => 'wrapper',
+                'visibility' => 'true',
+            ],
+            'number_counter' => [
+                'label' => __( 'Number Counter', 'eb' ),
+                'value' => 'number_counter',
                 'visibility' => 'true',
             ],
         ];
@@ -240,7 +246,7 @@ class EssentialAdmin {
     }
 
     public function activate() {
-        update_option( 'essential_all_blocks', $this->default_blocks ); 
+        update_option( 'essential_all_blocks', $this->default_blocks );
     }
 
     public function eb_save_blocks() {

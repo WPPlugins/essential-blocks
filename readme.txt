@@ -1,9 +1,9 @@
 === Essential Blocks for Gutenberg ===
 Contributors: wpdevteam, re_enter_rupok, asif2bd, alam789, priyomukul
 Tags: gutenberg, blocks, editor, gutenberg blocks, visual editor, page builder
-Requires at least: 4.0
-Tested up to: 5.6
-Stable tag: 2.3.0
+Requires at least: 5.6
+Tested up to: 5.7
+Stable tag: 2.4.0
 License: GPLv3
 License URI: https://opensource.org/licenses/GPL-3.0
 
@@ -11,7 +11,7 @@ The Essential Blocks Library for WordPress Gutenberg Editor.
 
 == Description ==
 
-[Essential Blocks](https://essential-blocks.com/) Library for WordPress Gutenberg editor comes from the developer of most popular elements library [Essential Addons for Elementor](https://wordpress.org/plugins/essential-addons-for-elementor-lite/). 
+[Essential Blocks](https://essential-blocks.com/) Library for WordPress Gutenberg editor comes from the developer of most popular elements library [Essential Addons for Elementor](https://wordpress.org/plugins/essential-addons-for-elementor-lite/).
 
 
 Add powers to your page and post builder using our easy-to-use blocks those were designed to make your next WordPress page and posts design easier and prettier than ever before.
@@ -41,7 +41,7 @@ We have extra-ordinary support team ready to help you. Ask your questions in the
 
 We have designed 22+ of the most useful blocks to improve how you use Gutenberg editior and allow you to climb the top of your design capabilities.
 
-- Accordion - Add beautiful accordions in your pages, posts, and anywhere.  
+- Accordion - Add beautiful accordions in your pages, posts, and anywhere.
 - Button - Quickly add modern buttons with hover effect in your post or page
 - Call To Action - Design call-to-action buttons before a blink
 - Countdown - Include a countdown time to boost your click-through rates
@@ -53,8 +53,8 @@ We have designed 22+ of the most useful blocks to improve how you use Gutenberg 
 - Team Member - Feature your team members with few clicks
 - Testimonial - Showcase what others said about your brand & Increase Your Credibility
 - Progress Bar - Display how far the specific task or still is in the process
-- Interctive Promo - Showcase your content heading in an amazing way
-- Image Comparison - Let your viewers compare between two images 
+- Interactive Promo - Showcase your content heading in an amazing way
+- Image Comparison - Let your viewers compare between two images
 - Block Wrapper - Place any block within the wrapper and style the wrapper
 - Instagram Feed - Display your Instagram Feed beautifully
 - Image Gallery - Show your image gallery with beautiful grid and lightbox
@@ -64,6 +64,7 @@ We have designed 22+ of the most useful blocks to improve how you use Gutenberg 
 - Typing Text -  Design your page using Typing text with an eye-catching typing effect.
 - Image Slider -  Create amazing slider within your Gutenberg Editor.
 - Content Toggle -  Switch content or blocks with a beautiful switcher.
+- Counter -  Put spotlight in important statistics to attract visitors.
 
 More blocks and demos coming soon (weekly update)
 
@@ -78,13 +79,13 @@ Or rate us on [WordPress](https://wordpress.org/support/plugin/essential-blocks/
 
 
 == Changelog ==
-= 2.2.2 - 19/12/2020
 
-- Fixed: Invalid parameter attributes issue
+= 2.4.0 - 07/06/2021
 
-= 2.2.1 - 13/12/2020
-
-- Fixed: Toggle content checkbox related issue
+- Added: New Block - Number Counter Block
+- Added: Dynamic css generation for inline css
+- Improved: Notice block, Infobox block, Testimonial block, Typing text block
+- Few minor bug fix and improvements
 
 = 2.3.0 - 27/01/2021
 
@@ -149,7 +150,7 @@ Or rate us on [WordPress](https://wordpress.org/support/plugin/essential-blocks/
 - Added : Row Element
 - Added : Instagram Feed
 - Added : Image Gallery
-- Added : Heading 
+- Added : Heading
 - Added : Dual Button
 - Improved : All blocks default styles
 - Improved : Refractored the plugin structure for better performance
@@ -186,3 +187,4 @@ Initial stable realese
 
 == Upgrade Notice ==
 
+[Major Update] Internal structure and performance improvement, bugfix and new block

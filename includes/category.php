@@ -6,7 +6,7 @@ function block_categories($categories, $post)
         $categories = array_merge($categories, [
             [
                 'slug' => 'essential-blocks',
-                'title' => __('Essential Blocks', 'essential-blocks'),
+                'title' => __('Essential Blocks', 'eb'),
             ],
         ]);
     }

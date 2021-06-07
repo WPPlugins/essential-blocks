@@ -1,4 +1,4 @@
-<?php 
+<?php
 
 function essential_blocks_cgb_block_assets () {
    /* Enqueue styles */
@@ -89,8 +89,8 @@ function essential_blocks_cgb_block_assets () {
         'fslightbox-js',
         plugins_url("assets/js/fslightbox.min.js", dirname(__FILE__)),
         array("wp-editor"),
-        true, 
-        true 
+        true,
+        true
     );
 
     wp_enqueue_script(
@@ -116,7 +116,7 @@ function essential_blocks_cgb_block_assets () {
 
     wp_enqueue_script(
         'essential-blocks-category-icon',
-        plugins_url("util/update-category-icon/index.js", dirname(__FILE__)),
+        plugins_url("lib/update-category-icon/index.js", dirname(__FILE__)),
         array(),
         true
     );
