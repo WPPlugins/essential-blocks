@@ -1,9 +1,9 @@
 === Essential Blocks for Gutenberg ===
-Contributors: wpdevteam, re_enter_rupok, asif2bd, alam789, priyomukul
+Contributors: wpdevteam, re_enter_rupok, asif2bd, rahat89, priyomukul, hztyfoon, fencermonir, jamilbd07
 Tags: gutenberg, blocks, editor, gutenberg blocks, visual editor, page builder
 Requires at least: 5.6
 Tested up to: 5.7
-Stable tag: 2.4.0
+Stable tag: 2.4.1
 License: GPLv3
 License URI: https://opensource.org/licenses/GPL-3.0
 
@@ -80,11 +80,20 @@ Or rate us on [WordPress](https://wordpress.org/support/plugin/essential-blocks/
 
 == Changelog ==
 
+= 2.4.1 - 30-06-2021
+- Fixed: Newly updated blocks (Notice block, Infobox block, Testimonial block, Typing text block, Number Counter Block) not working on safari browser.
+- Improved: Background, Margin-Padding, Border, Border-radius options of inspector panel improved. The linked/Unlinked option don't reset anymore, it stays as used last time.
+- Improved: Responsive Device Preview improved. Now the preview options synced with the wordpress's default preview button.
+- Improved: Dynamic css generation (instead of inline css) & responsive options implemented on flipbox block.
+- Improved: Typing text block, implemented new controls.
+- Fixed: Issue from [WordPres.org](https://wordpress.org/support/topic/flipbox-is-flickering/)
+- Fixed: Issue with global style generate process
+
 = 2.4.0 - 07/06/2021
 
 - Added: New Block - Number Counter Block
 - Added: Dynamic css generation for inline css
-- Improved: Notice block, Infobox block, Testimonial block, Typing text block
+- Improved: Notice block, Infobox block, Testimonial block, Typing text block. Added responsive options for those.
 - Few minor bug fix and improvements
 
 = 2.3.0 - 27/01/2021

@@ -1201,3 +1201,47 @@ unit-control submodule's css start
 /* 
 unit-control submodule's css end
 */
+
+/* responsive-range-control submodule's css start */
+.eb-panel-control .responsiveRangeControllerWrapper .eb-unit-control-btn-group {
+	display: block;
+}
+
+.eb-panel-control
+	.responsiveRangeControllerWrapper
+	.eb-unit-control-btn-group
+	.eb-unit-control-btn {
+	display: inline-block;
+}
+
+.eb-component-wrapper {
+	display: flex;
+}
+.eb-component-wrapper .components-base-control.components-range-control {
+	flex-grow: 1;
+}
+.eb-component-wrapper .eb-range-reset-button {
+	height: 26px;
+	width: 20px;
+	background: transparent;
+	border: none;
+	outline: none;
+	box-shadow: none;
+	padding: 0;
+	margin-left: 2px;
+	cursor: pointer;
+}
+.eb-component-wrapper .eb-range-reset-button .dashicon {
+	font-size: 14px;
+	color: #62626f;
+	width: 20px;
+	display: flex;
+	align-items: center;
+	justify-content: center;
+	transform: scaleX(-1) rotate(90deg);
+}
+.responsive-btn-label {
+	margin-right: 8px;
+}
+
+/* responsive-range-control submodule's css end */

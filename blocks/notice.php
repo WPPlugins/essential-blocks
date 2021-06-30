@@ -44,9 +44,9 @@ function notice_block_init()
 	// $style_css = 'notice/style.css';
 	// wp_register_style(
 	// 	'notice-block',
-	// 	plugins_url( $style_css, __FILE__ ),
+	// 	plugins_url($style_css, __FILE__),
 	// 	array(),
-	// 	filemtime( "$dir/$style_css" )
+	// 	filemtime("$dir/$style_css")
 	// );
 
 	$frontend_js = 'notice/frontend.js';

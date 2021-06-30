@@ -1,0 +1,84 @@
+{
+  "name": "essential-blocks/heading",
+  "category": "essential-blocks",
+  "title": "Heading",
+  "attributes": {
+    "tagName": {
+      "type": "string",
+      "default": "h2"
+    },
+    "content": {
+      "type": "string",
+      "default": "Essential Block Heading"
+    },
+    "topSpace": {
+      "type": "number"
+    },
+    "topSpaceUnit": {
+      "type": "string",
+      "default": "px"
+    },
+    "bottomSpace": {
+      "type": "number"
+    },
+    "bottomSpaceUnit": {
+      "type": "string",
+      "default": "px"
+    },
+    "textColor": {
+      "type": "string"
+    },
+    "fontFamily": {
+      "type": "string"
+    },
+    "fontWeight": {
+      "type": "string"
+    },
+    "textTransform": {
+      "type": "string"
+    },
+    "fontSize": {
+      "type": "number"
+    },
+    "fontSizeUnit": {
+      "type": "string",
+      "default": "px"
+    },
+    "lineHeight": {
+      "type": "number"
+    },
+    "lineHeightUnit": {
+      "type": "string",
+      "default": "px"
+    },
+    "letterSpacing": {
+      "type": "number"
+    },
+    "letterSpacingUnit": {
+      "type": "string",
+      "default": "px"
+    },
+    "align": {
+      "type": "string",
+      "default": "left"
+    },
+    "displaySeperator": {
+      "type": "boolean",
+      "default": false
+    },
+    "seperatorSize": {
+      "type": "number"
+    },
+    "seperatorColor": {
+      "type": "string"
+    },
+    "seperatorStyle": {
+      "type": "string",
+      "default": "solid"
+    },
+    "onTop": {
+      "type": "boolean",
+      "default": false
+    }
+  }
+}
