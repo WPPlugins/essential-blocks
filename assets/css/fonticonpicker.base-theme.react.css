@@ -1,19 +1,19 @@
 /*!
- * 
+ *
  * React FontIconPicker
- * 
+ *
  * React Component to show a picker element to pick font-icons & svg
- * 
+ *
  * @author Swashata Ghosh <swashata@wpquark.com>
  * @version 1.2.0
  * @link https://github.com/fontIconPicker/react-fonticonpicker
  * @license MIT
- * 
+ *
  * Copyright (c) 2018 Swashata Ghosh <swashata@wpquark.com>
- * 
+ *
  * This software is released under the MIT License.
  * https://opensource.org/licenses/MIT
- * 
+ *
  */
 @font-face {
 	font-family: fontIconPicker;
@@ -453,4 +453,3 @@
 	height: 32px;
 	line-height: 32px;
 }
-/*# sourceMappingURL=fonticonpicker.base-theme.react.css.map*/

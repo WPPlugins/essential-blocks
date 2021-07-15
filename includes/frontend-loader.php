@@ -55,11 +55,6 @@ function essential_blocks_cgb_block_assets () {
         plugins_url('assets/css/react-datetime.css', dirname(__FILE__)),
         array()
     );
-    wp_enqueue_style(
-        'essential-blocks-common-styles',
-        plugins_url('assets/css/common.css', dirname(__FILE__)),
-        array()
-    );
 
 
     // Enqueue scripts

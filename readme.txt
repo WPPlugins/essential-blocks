@@ -3,7 +3,7 @@ Contributors: wpdevteam, re_enter_rupok, asif2bd, rahat89, priyomukul, hztyfoon,
 Tags: gutenberg, blocks, editor, gutenberg blocks, visual editor, page builder
 Requires at least: 5.6
 Tested up to: 5.7
-Stable tag: 2.4.1
+Stable tag: 2.4.2
 License: GPLv3
 License URI: https://opensource.org/licenses/GPL-3.0
 
@@ -79,24 +79,33 @@ Or rate us on [WordPress](https://wordpress.org/support/plugin/essential-blocks/
 
 
 == Changelog ==
+= 2.4.2 - 15-07-2021 =
+- Added: New design and convention for controls
+- Added: Fade style for Flipbox
+- Added: New preset for pricing table, Dual button
+- Improved: Dual Button, Pricing table, Typing text, Flipbox updated with new controls
+- Improved: Category register function modified
+- Improved: Modified few css enqueue files and enqueued editor css from admin asset file.
+- Fixed: Browser waring for sourcemaps.
 
-= 2.4.1 - 30-06-2021
+= 2.4.1 - 30-06-2021 =
+
 - Fixed: Newly updated blocks (Notice block, Infobox block, Testimonial block, Typing text block, Number Counter Block) not working on safari browser.
-- Improved: Background, Margin-Padding, Border, Border-radius options of inspector panel improved. The linked/Unlinked option don't reset anymore, it stays as used last time.
-- Improved: Responsive Device Preview improved. Now the preview options synced with the wordpress's default preview button.
+- Improved: Background, Margin-Padding, Border, Border-radius options of inspector panel improved.
+- Improved: Responsive Device Preview improved.
 - Improved: Dynamic css generation (instead of inline css) & responsive options implemented on flipbox block.
 - Improved: Typing text block, implemented new controls.
-- Fixed: Issue from [WordPres.org](https://wordpress.org/support/topic/flipbox-is-flickering/)
+- Fixed: Issue from [Flipbox is flickering](https://wordpress.org/support/topic/flipbox-is-flickering/)
 - Fixed: Issue with global style generate process
 
-= 2.4.0 - 07/06/2021
+= 2.4.0 - 07/06/2021 =
 
 - Added: New Block - Number Counter Block
 - Added: Dynamic css generation for inline css
 - Improved: Notice block, Infobox block, Testimonial block, Typing text block. Added responsive options for those.
 - Few minor bug fix and improvements
 
-= 2.3.0 - 27/01/2021
+= 2.3.0 - 27/01/2021 =
 
 - Revamped: UI Controls with new designs
 - Fixed: EB Accordion | Title alignment not working
@@ -104,7 +113,7 @@ Or rate us on [WordPress](https://wordpress.org/support/plugin/essential-blocks/
 - Fixed: EB Info Box | Shows duplicate copies when it was linked
 - Few minor bug fix and improvements
 
-= 2.2.0 - 30/09/2020
+= 2.2.0 - 30/09/2020 =
 
 - New: Toggle Content block
 - Added: Typography controllers for related blocks
@@ -112,7 +121,7 @@ Or rate us on [WordPress](https://wordpress.org/support/plugin/essential-blocks/
 - Fixed: Instagram Feed issue ( updated API version )
 - Improved: Loading block related frontend js files ( load only when block is enabled )
 
-= 2.1.0 - 18/06/2020
+= 2.1.0 - 18/06/2020 =
 
 - New: Image Slider block
 - Fixed: Parallax Slider font change crash issue
@@ -124,37 +133,37 @@ Or rate us on [WordPress](https://wordpress.org/support/plugin/essential-blocks/
 - Fixed: Image Comparison handle bar dissapear issue
 - Fixed: Image Gallery masonry layout crash issue
 
-= 2.0.2 - 18/05/2020
+= 2.0.2 - 18/05/2020 =
 
 - Fixed : Parallax Slider console error
 - Added : Global enable/disable block buttons
 - Fixed : Category display issue in re-usable block section
 - Fixed : Image Comparison loading issue
 
-= 2.0.1 - 20/04/2020
+= 2.0.1 - 20/04/2020 =
 
 - Added : Missing text-domain for all blocks
 - Fixed : Conflicting stylesheet for admin
 
-= 2.0.0 - 19/04/2020
+= 2.0.0 - 19/04/2020 =
 
 - Total revamp of the plugin with CLI
 
-= 1.3.1 - 02/04/2020
+= 1.3.1 - 02/04/2020 =
 
 - Fixed : Dual button connector display issue
 - Fixed : Social icon display when selected
 - Improvement : Change acordion height on window resize
 - Improvement : Responsiveness for all blocks
 
-= 1.3.0 - 23/03/2020
+= 1.3.0 - 23/03/2020 =
 
 - Added : Parallax Slider Element
 - Added : Block Preview for all blocks
 - Improvement : Replaced all deprecated methods
 - Lots of minor bugfix and improvements
 
-= 1.2.0 - 17/09/2019
+= 1.2.0 - 17/09/2019 =
 
 - Added : Row Element
 - Added : Instagram Feed
@@ -165,7 +174,7 @@ Or rate us on [WordPress](https://wordpress.org/support/plugin/essential-blocks/
 - Improved : Refractored the plugin structure for better performance
 - Lots of minor bugfix and improvements
 
-= 1.1.2 - 09/05/2019
+= 1.1.2 - 09/05/2019 =
 
 - Block meta data added
 - Few minor bugfix and improvements

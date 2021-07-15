@@ -17,8 +17,6 @@ class EssentialAdmin {
         add_action('admin_menu', array($this, 'add_menu_page'));
         add_action('admin_enqueue_scripts', array($this, 'enqueue_styles'));
         add_action('admin_enqueue_scripts', array($this, 'enqueue_scripts'));
-        //add_action('wp_enqueue_scripts', array($this, 'enqueue_styles'));
-        //add_action('wp_enqueue_scripts', array($this, 'enqueue_scripts'));
         add_action('wp_ajax_save_eb_admin_options', [$this, 'eb_save_blocks']);
         register_activation_hook(ESSENTIAL_BLOCKS_FILE, array($this, 'activate'));
     }
@@ -60,11 +58,13 @@ class EssentialAdmin {
             ESSENTIAL_BLOCKS_ADMIN_URL . 'admin/style.css',
             array(), $this->plugin_version, 'all'
         );
-        wp_enqueue_style(
-            $this->plugin_name .'-custom-admin',
-            ESSENTIAL_BLOCKS_ADMIN_URL . 'assets/css/admin-custom.css',
-            array(), $this->plugin_version, 'all'
-        );
+        if ($this->is_edit_page()) {//Only for Add/Edit Pages
+            wp_enqueue_style(
+                $this->plugin_name .'-editor-css',
+                ESSENTIAL_BLOCKS_ADMIN_URL . 'admin/editor-css/style.css',
+                array(), $this->plugin_version, 'all'
+            );
+        }
     }
 
     public function enqueue_scripts($hook) {
@@ -273,5 +273,28 @@ class EssentialAdmin {
 
     public function disabling_nonce() {
         return wp_create_nonce('essential_disabling_nonce');
+    }
+
+    /**
+     * is_edit_page 
+     * function to check if the current page is a post edit page
+     * 
+     * @author Ohad Raz <admin@bainternet.info>
+     * 
+     * @param  string  $new_edit what page to check for accepts new - new post page ,edit - edit post page, null for either
+     * @return boolean
+     */
+    public function is_edit_page($new_edit = null) {
+        global $pagenow;
+        //make sure we are on the backend
+        if (!is_admin()) return false;
+
+        
+        if($new_edit == "edit")
+            return in_array( $pagenow, array( 'post.php',  ) );
+        elseif($new_edit == "new") //check for new post page
+            return in_array( $pagenow, array( 'post-new.php' ) );
+        else //check for either new or edit
+            return in_array( $pagenow, array( 'post.php', 'post-new.php' ) );
     }
 }

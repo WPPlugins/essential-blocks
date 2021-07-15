@@ -37,6 +37,7 @@ let allEntries = {
 	"lib/update-category-icon":
 		"./lib/update-category-icon/update-category-icon.js",
 	"admin/": "./admin/src/index.js",
+	"admin/editor-css/": "./util/backend-css.js",
 };
 
 module.exports = {
