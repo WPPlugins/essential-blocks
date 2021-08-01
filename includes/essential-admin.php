@@ -148,9 +148,9 @@ class EssentialAdmin {
                 'value' => 'flipbox',
                 'visibility' => 'true',
             ],
-            'heading' => [
-                'label' => __( 'Heading', 'eb' ),
-                'value' => 'heading',
+            'advanced_heading' => [
+                'label' => __( 'Advanced Heading', 'eb' ),
+                'value' => 'advanced_heading',
                 'visibility' => 'true',
             ],
             'image_comparison' => [

@@ -2,8 +2,8 @@
 Contributors: wpdevteam, re_enter_rupok, asif2bd, rahat89, priyomukul, hztyfoon, fencermonir, jamilbd07
 Tags: gutenberg, blocks, editor, gutenberg blocks, visual editor, page builder
 Requires at least: 5.6
-Tested up to: 5.7
-Stable tag: 2.4.2
+Tested up to: 5.8
+Stable tag: 2.4.3
 License: GPLv3
 License URI: https://opensource.org/licenses/GPL-3.0
 
@@ -58,7 +58,7 @@ We have designed 22+ of the most useful blocks to improve how you use Gutenberg 
 - Block Wrapper - Place any block within the wrapper and style the wrapper
 - Instagram Feed - Display your Instagram Feed beautifully
 - Image Gallery - Show your image gallery with beautiful grid and lightbox
-- Heading - Advanced Heading block with lots of customization options
+- Advanced Heading - Advanced Heading block with lots of customization options
 - Dual Button - Show dual button with nice text or icon separator.
 - Parallax Slider - Create a fancy slider to showcase your team or any image gallery.
 - Typing Text -  Design your page using Typing text with an eye-catching typing effect.
@@ -79,7 +79,19 @@ Or rate us on [WordPress](https://wordpress.org/support/plugin/essential-blocks/
 
 
 == Changelog ==
-= 2.4.2 - 15-07-2021 =
+
+= 2.4.3 - 01/08/2021 =
+- Added: Dynamic asset generation instead of inline styles, Responsive controls with preview & design presets for Countdown block, Progress bar and Advanced heading block.
+- Added: Advanced and responsive typography option for Progress bar, Countdown and Advanced heading block.
+- Added: Scroll animation, stripe animation, alignment option for every section in Progress bar block.
+- Added: Alignment option for content, subtitle, Icon as separator in Advanced heading.
+- Added: Margin, padding, background and border option for content wrapper in Advanced heading, Countdown and Progress bar block.
+- Improved: Infobox, Notice, Number counter, Countdown, Progress Bar, Advanced heading updated with new inspector panel design and controls.
+- Improved: Font-style option added for typography control.
+- Improved: Some unnecessary css & js enqueues are removed & frontend assets optimised.
+
+
+= 2.4.2 - 15/07/2021 =
 - Added: New design and convention for controls
 - Added: Fade style for Flipbox
 - Added: New preset for pricing table, Dual button
@@ -88,7 +100,7 @@ Or rate us on [WordPress](https://wordpress.org/support/plugin/essential-blocks/
 - Improved: Modified few css enqueue files and enqueued editor css from admin asset file.
 - Fixed: Browser waring for sourcemaps.
 
-= 2.4.1 - 30-06-2021 =
+= 2.4.1 - 30/06/2021 =
 
 - Fixed: Newly updated blocks (Notice block, Infobox block, Testimonial block, Typing text block, Number Counter Block) not working on safari browser.
 - Improved: Background, Margin-Padding, Border, Border-radius options of inspector panel improved.
@@ -205,4 +217,4 @@ Initial stable realese
 
 == Upgrade Notice ==
 
-[Major Update] Internal structure and performance improvement, bugfix and new block
+[Minor Update] Some blocks is improved with new controls and design

@@ -47,10 +47,25 @@ function progress_bar_block_init() {
 		filemtime( "$dir/$style_css" )
 	);
 
+	$progress_bar_js = 'progress-bar/assets/js/progress-bars.js';
+	wp_register_script( 
+		'eb-progress-bar', 
+		plugins_url($progress_bar_js, __FILE__ ),
+		array(),
+		filemtime("$dir/$progress_bar_js"),
+		true
+	);
+
 	register_block_type( 'essential-blocks/progress-bar', array(
 		'editor_script' => 'progress-bar-block-editor',
 		'editor_style'  => 'progress-bar-block-editor',
 		'style'         => 'progress-bar-block',
+		'render_callback' => function( $attribs, $content ) {
+			if( !is_admin() ) {
+			  wp_enqueue_script( 'eb-progress-bar' );
+			}
+		  return $content;
+	  }
 	) );
 }
 add_action( 'init', 'progress_bar_block_init' );

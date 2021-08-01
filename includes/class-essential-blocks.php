@@ -37,7 +37,6 @@ class EssentialBlocks
     }
     private function load_block_dependencies()
     {
-
         if ($this->is_block_enabled('accordion')) {
             require_once ESSENTIAL_BLOCKS_DIR_PATH . '/blocks/accordion.php';
         }
@@ -59,8 +58,8 @@ class EssentialBlocks
         if ($this->is_block_enabled('flipbox')) {
             require_once ESSENTIAL_BLOCKS_DIR_PATH . '/blocks/flipbox.php';
         }
-        if ($this->is_block_enabled('heading')) {
-            require_once ESSENTIAL_BLOCKS_DIR_PATH . '/blocks/heading.php';
+        if ($this->is_block_enabled('advanced_heading')) {
+            require_once ESSENTIAL_BLOCKS_DIR_PATH . '/blocks/advanced-heading.php';
         }
         if ($this->is_block_enabled('image_comparison')) {
             require_once ESSENTIAL_BLOCKS_DIR_PATH . '/blocks/image-comparison.php';

@@ -33,35 +33,24 @@ function notice_block_init()
 		filemtime("$dir/$index_js")
 	);
 
-	// $editor_css = 'notice/editor.css';
-	// wp_register_style(
-	// 	'notice-block-editor',
-	// 	plugins_url( $editor_css, __FILE__ ),
-	// 	array(),
-	// 	filemtime( "$dir/$editor_css" )
-	// );
-
-	// $style_css = 'notice/style.css';
-	// wp_register_style(
-	// 	'notice-block',
-	// 	plugins_url($style_css, __FILE__),
-	// 	array(),
-	// 	filemtime("$dir/$style_css")
-	// );
-
-	$frontend_js = 'notice/frontend.js';
-	wp_enqueue_script(
+	$frontend_js = 'notice/frontend/index.js';
+	wp_register_script(
 		'essential-blocks-notice-frontend',
 		plugins_url($frontend_js, __FILE__),
 		array("jquery", "wp-editor"),
+		filemtime("$dir/$frontend_js"),
 		true
 	);
 
 
 	register_block_type('essential-blocks/notice', array(
 		'editor_script' => 'notice-block-editor',
-		// 'editor_style'  => 'notice-block-editor',
-		// 'style'         => 'notice-block',
+		'render_callback' => function ($attribs, $content) {
+			if (!is_admin()) {
+				wp_enqueue_script('essential-blocks-notice-frontend');
+			}
+			return $content;
+		}
 	));
 }
 add_action('init', 'notice_block_init');

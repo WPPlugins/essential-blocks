@@ -1,7 +1,8 @@
 <?php
 
-function essential_blocks_cgb_block_assets () {
-   /* Enqueue styles */
+function essential_blocks_cgb_block_assets()
+{
+    /* Enqueue styles */
     wp_enqueue_style(
         'essential-blocks-hover-css',
         plugins_url('assets/css/hover-min.css', dirname(__FILE__)),
@@ -50,32 +51,32 @@ function essential_blocks_cgb_block_assets () {
         array()
     );
 
-    wp_enqueue_style(
-        'react-datetime-style',
-        plugins_url('assets/css/react-datetime.css', dirname(__FILE__)),
-        array()
-    );
+    // wp_enqueue_style(
+    //     'react-datetime-style',
+    //     plugins_url('assets/css/react-datetime.css', dirname(__FILE__)),
+    //     array()
+    // );
 
 
     // Enqueue scripts
     wp_enqueue_script(
         'essential-blocks-twenty-move',
         plugins_url("assets/js/jquery.event.move.js", dirname(__FILE__)),
-        array("wp-editor","jquery"),
+        array("wp-editor", "jquery"),
         true
     );
 
     wp_enqueue_script(
         'essential-blocks-image-loaded',
         plugins_url("assets/js/images-loaded.min.js", dirname(__FILE__)),
-        array("wp-editor","jquery"),
+        array("wp-editor", "jquery"),
         true
     );
 
     wp_enqueue_script(
         'essential-blocks-twenty-twenty',
         plugins_url("assets/js/jquery.twentytwenty.js", dirname(__FILE__)),
-        array("wp-editor","jquery"),
+        array("wp-editor", "jquery"),
         true,
         true
     );
@@ -98,14 +99,14 @@ function essential_blocks_cgb_block_assets () {
     wp_enqueue_script(
         'essential-blocks-typedjs',
         plugins_url("assets/js/typed.min.js", dirname(__FILE__)),
-        array( "jquery","wp-editor"),
+        array("jquery", "wp-editor"),
         true
     );
 
     wp_enqueue_script(
         'essential-blocks-slickjs',
         plugins_url("assets/js/slick.min.js", dirname(__FILE__)),
-        array( "jquery","wp-editor"),
+        array("jquery", "wp-editor"),
         true
     );
 

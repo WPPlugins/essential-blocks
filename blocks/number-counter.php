@@ -28,23 +28,7 @@ function counter_block_init()
 		filemtime("$dir/$index_js")
 	);
 
-	// $editor_css = 'number-counter/editor.css';
-	// wp_register_style(
-	// 	'number-counter-block-editor',
-	// 	plugins_url($editor_css, __FILE__),
-	// 	array(),
-	// 	filemtime("$dir/$editor_css")
-	// );
-
-	// $style_css = 'number-counter/style.css';
-	// wp_register_style(
-	// 	'number-counter-block',
-	// 	plugins_url($style_css, __FILE__),
-	// 	array(),
-	// 	filemtime("$dir/$style_css")
-	// );
-
-	$frontend_js = 'number-counter/frontend.js';
+	$frontend_js = 'number-counter/frontend/index.js';
 	wp_register_script(
 		'essential-blocks-number-counter-frontend',
 		plugins_url($frontend_js, __FILE__),
@@ -56,9 +40,12 @@ function counter_block_init()
 
 	register_block_type('essential-blocks/number-counter', array(
 		'editor_script' => 'number-counter-block-editor',
-		// 'editor_style'  => 'number-counter-block-editor',
-		// 'style'         => 'number-counter-block',
-		'script' => 'essential-blocks-number-counter-frontend'
+		'render_callback' => function ($attribs, $content) {
+			if (!is_admin()) {
+				wp_enqueue_script('essential-blocks-number-counter-frontend');
+			}
+			return $content;
+		}
 	));
 }
 add_action('init', 'counter_block_init');
