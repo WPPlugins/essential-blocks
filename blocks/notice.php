@@ -29,23 +29,25 @@ function notice_block_init()
 			'wp-blocks',
 			'wp-i18n',
 			'wp-element',
+			'wp-editor',
+			'wp-block-editor',
 		),
 		filemtime("$dir/$index_js")
 	);
 
-	$frontend_js = 'notice/frontend/index.js';
+	/* Frontend Script */
 	wp_register_script(
 		'essential-blocks-notice-frontend',
-		plugins_url($frontend_js, __FILE__),
-		array("jquery", "wp-editor"),
-		filemtime("$dir/$frontend_js"),
+		ESSENTIAL_BLOCKS_ADMIN_URL . 'blocks/notice/frontend/index.js',
+		array( "wp-editor"),
+		ESSENTIAL_BLOCKS_VERSION,
 		true
 	);
 
 
 	register_block_type('essential-blocks/notice', array(
 		'editor_script' => 'notice-block-editor',
-		'render_callback' => function ($attribs, $content) {
+		'render_callback' => function ($attributes, $content) {
 			if (!is_admin()) {
 				wp_enqueue_script('essential-blocks-notice-frontend');
 			}

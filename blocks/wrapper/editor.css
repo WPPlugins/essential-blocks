@@ -1,9 +1,4 @@
-/**
- * The following styles get applied inside the editor only.
- *
- * Replace them with your own styles or remove the file completely.
- */
-
-.wp-block-eb-wrapper {
-	border: 1px dotted #f00;
+/* wrapper block css */
+.eb-wrapper-outer {
+    border: 1px dashed #99C0F8;
 }

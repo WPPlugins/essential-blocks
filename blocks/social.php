@@ -27,30 +27,40 @@ function social_block_init() {
 			'wp-blocks',
 			'wp-i18n',
 			'wp-element',
+			'wp-editor',
+			'wp-block-editor',
 		),
 		filemtime( "$dir/$index_js" )
 	);
 
-	$editor_css = 'social/editor.css';
+	/* Common Styles */
+	$index_css = 'social/style.css';
 	wp_register_style(
-		'social-block-editor',
-		plugins_url( $editor_css, __FILE__ ),
+		'social-block-style',
+		plugins_url( $index_css, __FILE__ ),
 		array(),
-		filemtime( "$dir/$editor_css" )
-	);
-
-	$style_css = 'social/style.css';
-	wp_register_style(
-		'social-block',
-		plugins_url( $style_css, __FILE__ ),
-		array(),
-		filemtime( "$dir/$style_css" )
+		filemtime( "$dir/$index_css" )
 	);
 
 	register_block_type( 'essential-blocks/social', array(
 		'editor_script' => 'social-block-editor',
-		'editor_style'  => 'social-block-editor',
-		'style'         => 'social-block',
+		'style'  => 'social-block-style',
+		'render_callback' => function( $attributes, $content ) {
+			if( !is_admin() ) {
+				wp_enqueue_style(
+					'eb-fontawesome-frontend',
+					plugins_url('assets/css/font-awesome5.css', dirname(__FILE__)),
+					array()
+				);
+
+				wp_enqueue_style(
+					'essential-blocks-hover-css',
+					plugins_url('assets/css/hover-min.css', dirname(__FILE__)),
+					array()
+				);
+			}
+		  	return $content;
+	  	}
 	) );
 }
 add_action( 'init', 'social_block_init' );

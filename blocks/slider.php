@@ -27,38 +27,53 @@ function slider_block_init() {
 			'wp-blocks',
 			'wp-i18n',
 			'wp-element',
+			'wp-editor',
+			'wp-block-editor',
 		),
 		filemtime( "$dir/$index_js" )
 	);
 
-	$editor_css = 'slider/editor.css';
+	/* Common Styles */
 	wp_register_style(
-		'slider-block-editor',
-		plugins_url( $editor_css, __FILE__ ),
+		'slider-block-style',
+		ESSENTIAL_BLOCKS_ADMIN_URL . 'blocks/slider/style.css',
 		array(),
-		filemtime( "$dir/$editor_css" )
+		ESSENTIAL_BLOCKS_VERSION
 	);
 
-	$style_css = 'slider/style.css';
-	wp_register_style(
-		'slider-block',
-		plugins_url( $style_css, __FILE__ ),
-		array(),
-		filemtime( "$dir/$style_css" )
+	/* Frontend Script */
+	wp_register_script(
+		'essential-blocks-slider-frontend',
+		ESSENTIAL_BLOCKS_ADMIN_URL . 'blocks/slider/frontend/index.js',
+		array( "jquery","wp-editor"),
+		ESSENTIAL_BLOCKS_VERSION,
+		true
 	);
-
-  $frontend_js = 'slider/frontend.js';
-  wp_enqueue_script(
-    'essential-blocks-slider-frontend',
-    plugins_url( $frontend_js, __FILE__),
-    array( "jquery","wp-editor"),
-    true
-  );
 
 	register_block_type( 'essential-blocks/slider', array(
 		'editor_script' => 'slider-block-editor',
-		'editor_style'  => 'slider-block-editor',
-		'style'         => 'slider-block',
+		'editor_style'  => 'slider-block-style',
+		'render_callback' => function( $attributes, $content ) {
+			if( !is_admin() ) {
+				wp_enqueue_script('essential-blocks-slider-frontend');
+				wp_enqueue_style('slider-block-style');
+				wp_enqueue_style(
+					'slick-style',
+					plugins_url('assets/css/slick.css', dirname(__FILE__)),
+					array(),
+					ESSENTIAL_BLOCKS_VERSION
+				);
+
+				wp_enqueue_script(
+					'essential-blocks-slickjs',
+					plugins_url("assets/js/slick.min.js", dirname(__FILE__)),
+					array(),
+					ESSENTIAL_BLOCKS_VERSION,
+					true
+				);
+			}
+		  	return $content;
+	  	}
 	) );
 }
 add_action( 'init', 'slider_block_init' );

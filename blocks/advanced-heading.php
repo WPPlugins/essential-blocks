@@ -27,30 +27,34 @@ function advanced_heading_block_init() {
 			'wp-blocks',
 			'wp-i18n',
 			'wp-element',
+			'wp-editor',
+			'wp-block-editor',
 		),
 		filemtime( "$dir/$index_js" )
 	);
-
-	$editor_css = 'advanced-heading/editor.css';
+	
+	/* Common Styles */
 	wp_register_style(
-		'advanced-heading-block-editor',
-		plugins_url( $editor_css, __FILE__ ),
+		'advanced-heading-block-css',
+		ESSENTIAL_BLOCKS_ADMIN_URL . 'blocks/advanced-heading/style.css',
 		array(),
-		filemtime( "$dir/$editor_css" )
-	);
-
-	$style_css = 'advanced-heading/style.css';
-	wp_register_style(
-		'advanced-heading-block',
-		plugins_url( $style_css, __FILE__ ),
-		array(),
-		filemtime( "$dir/$style_css" )
+		ESSENTIAL_BLOCKS_VERSION
 	);
 
 	register_block_type( 'essential-blocks/advanced-heading', array(
 		'editor_script' => 'advanced-heading-block-editor',
-		'editor_style'  => 'advanced-heading-block-editor',
-		'style'         => 'advanced-heading-block',
+		'editor_style'  => 'advanced-heading-block-css',
+		'render_callback' => function( $attributes, $content ) {
+			if( !is_admin() ) {
+				wp_enqueue_style('advanced-heading-block-css');
+				wp_enqueue_style(
+					'eb-fontawesome-frontend',
+					plugins_url('assets/css/font-awesome5.css', dirname(__FILE__)),
+					array()
+				);
+			}
+		  	return $content;
+	  	}
 	) );
 }
 add_action( 'init', 'advanced_heading_block_init' );

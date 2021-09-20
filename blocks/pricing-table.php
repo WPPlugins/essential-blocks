@@ -27,30 +27,34 @@ function pricing_table_block_init() {
 			'wp-blocks',
 			'wp-i18n',
 			'wp-element',
+			'wp-editor',
+			'wp-block-editor',
 		),
 		filemtime( "$dir/$index_js" )
 	);
 
-	$editor_css = 'pricing-table/editor.css';
+	/* Common Styles */
 	wp_register_style(
-		'pricing-table-block-editor',
-		plugins_url( $editor_css, __FILE__ ),
+		'pricing-table-block-style',
+		ESSENTIAL_BLOCKS_ADMIN_URL . 'blocks/pricing-table/style.css',
 		array(),
-		filemtime( "$dir/$editor_css" )
-	);
-
-	$style_css = 'pricing-table/style.css';
-	wp_register_style(
-		'pricing-table-block',
-		plugins_url( $style_css, __FILE__ ),
-		array(),
-		filemtime( "$dir/$style_css" )
+		ESSENTIAL_BLOCKS_VERSION
 	);
 
 	register_block_type( 'essential-blocks/pricing-table', array(
 		'editor_script' => 'pricing-table-block-editor',
-		'editor_style'  => 'pricing-table-block-editor',
-		'style'         => 'pricing-table-block',
+		'editor_style'  => 'pricing-table-block-style',
+		'render_callback' => function( $attributes, $content ) {
+			if( !is_admin() ) {
+				wp_enqueue_style('pricing-table-block-style');
+				wp_enqueue_style(
+					'eb-fontawesome-frontend',
+					plugins_url('assets/css/font-awesome5.css', dirname(__FILE__)),
+					array()
+				);
+			}
+		  	return $content;
+	  	}
 	) );
 }
 add_action( 'init', 'pricing_table_block_init' );

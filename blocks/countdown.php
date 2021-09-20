@@ -29,25 +29,26 @@ function countdown_block_init()
 			'wp-blocks',
 			'wp-i18n',
 			'wp-element',
+			'wp-editor',
+			'wp-block-editor',
 		),
 		filemtime("$dir/$index_js")
 	);
 
-
-	$frontend_js = 'countdown/frontend/index.js';
+	/* Frontend Script */
 	wp_register_script(
-		'countdown-block',
-		plugins_url($frontend_js, __FILE__),
-		array("jquery", "wp-editor"),
-		filemtime("$dir/$frontend_js"),
+		'essential-blocks-countdown-block-frontend',
+		ESSENTIAL_BLOCKS_ADMIN_URL . 'blocks/countdown/frontend/index.js',
+		array( "wp-editor"),
+		ESSENTIAL_BLOCKS_VERSION,
 		true
 	);
 
 	register_block_type('essential-blocks/countdown', array(
 		'editor_script' => 'countdown-block-editor',
-		'render_callback' => function ($attribs, $content) {
+		'render_callback' => function ($attributes, $content) {
 			if (!is_admin()) {
-				wp_enqueue_script('countdown-block');
+				wp_enqueue_script('essential-blocks-countdown-block-frontend');
 			}
 			return $content;
 		}

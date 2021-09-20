@@ -113,7 +113,6 @@ class EssentialBlocks
         }
 
         require_once ESSENTIAL_BLOCKS_DIR_PATH . '/includes/category.php';
-        require_once ESSENTIAL_BLOCKS_DIR_PATH . '/includes/frontend-loader.php';
         require_once ESSENTIAL_BLOCKS_DIR_PATH . '/includes/font-loader.php';
         require_once ESSENTIAL_BLOCKS_DIR_PATH . '/includes/post-meta.php';
         require_once ESSENTIAL_BLOCKS_DIR_PATH . '/includes/essential-admin.php';

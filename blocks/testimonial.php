@@ -27,30 +27,29 @@ function testimonial_block_init() {
 			'wp-blocks',
 			'wp-i18n',
 			'wp-element',
+			'wp-editor',
+			'wp-block-editor',
 		),
 		filemtime( "$dir/$index_js" )
 	);
 
-	$editor_css = 'testimonial/editor.css';
+	/* Common Styles */
 	wp_register_style(
-		'testimonial-block-editor',
-		plugins_url( $editor_css, __FILE__ ),
+		'testimonial-block-style',
+		ESSENTIAL_BLOCKS_ADMIN_URL . 'blocks/testimonial/style.css',
 		array(),
-		filemtime( "$dir/$editor_css" )
-	);
-
-	$style_css = 'testimonial/style.css';
-	wp_register_style(
-		'testimonial-block',
-		plugins_url( $style_css, __FILE__ ),
-		array(),
-		filemtime( "$dir/$style_css" )
+		ESSENTIAL_BLOCKS_VERSION
 	);
 
 	register_block_type( 'essential-blocks/testimonial', array(
 		'editor_script' => 'testimonial-block-editor',
-		'editor_style'  => 'testimonial-block-editor',
-		'style'         => 'testimonial-block',
+		'editor_style'  => 'testimonial-block-style',
+		'render_callback' => function( $attributes, $content ) {
+			if( !is_admin() ) {
+				wp_enqueue_style('testimonial-block-style');
+			}
+		  	return $content;
+	  	}
 	) );
 }
 add_action( 'init', 'testimonial_block_init' );

@@ -27,39 +27,39 @@ function parallax_slider_block_init() {
 			'wp-blocks',
 			'wp-i18n',
 			'wp-element',
+			'wp-editor',
+			'wp-block-editor',
 		),
 		filemtime( "$dir/$index_js" )
 	);
 
-	$editor_css = 'parallax-slider/editor.css';
+	/* Common Styles */
 	wp_register_style(
-		'parallax-slider-block-editor',
-		plugins_url( $editor_css, __FILE__ ),
+		'parallax-slider-block-style',
+		ESSENTIAL_BLOCKS_ADMIN_URL . 'blocks/parallax-slider/style.css',
 		array(),
-		filemtime( "$dir/$editor_css" )
+		ESSENTIAL_BLOCKS_VERSION
 	);
 
-	$style_css = 'parallax-slider/style.css';
-	wp_register_style(
-		'parallax-slider-block',
-		plugins_url( $style_css, __FILE__ ),
-		array(),
-		filemtime( "$dir/$style_css" )
+	/* Frontend Script */
+	wp_register_script(
+		'essential-blocks-parallax-slider-frontend',
+		ESSENTIAL_BLOCKS_ADMIN_URL . 'blocks/parallax-slider/frontend/index.js',
+		array( "jquery","wp-editor"),
+		ESSENTIAL_BLOCKS_VERSION,
+		true
 	);
-
-  $frontend_js = 'parallax-slider/frontend.js';
-  wp_enqueue_script(
-    'essential-blocks-parallax-slider-frontend',
-    plugins_url($frontend_js, __FILE__),
-    array( "jquery","wp-editor"),
-    true
-  );
-
 
 	register_block_type( 'essential-blocks/parallax-slider', array(
-		'editor_script' => 'parallax-slider-block-editor',
-		'editor_style'  => 'parallax-slider-block-editor',
-		'style'         => 'parallax-slider-block',
+		'editor_script' 	=> 'parallax-slider-block-editor',
+		'editor_style'    	=> 'parallax-slider-block-style',
+		'render_callback' => function( $attributes, $content ) {
+			if( !is_admin() ) {
+				wp_enqueue_script('essential-blocks-parallax-slider-frontend');
+				wp_enqueue_style('parallax-slider-block-style');
+			}
+		  	return $content;
+	  	}
 	) );
 }
 add_action( 'init', 'parallax_slider_block_init' );

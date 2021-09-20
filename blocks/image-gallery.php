@@ -27,39 +27,42 @@ function image_gallery_block_init() {
 			'wp-blocks',
 			'wp-i18n',
 			'wp-element',
+			'wp-editor',
+			'wp-block-editor',
 		),
 		filemtime( "$dir/$index_js" )
 	);
 
-	$editor_css = 'image-gallery/editor.css';
+	/* Common Styles */
 	wp_register_style(
-		'image-gallery-block-editor',
-		plugins_url( $editor_css, __FILE__ ),
+		'image-gallery-block-style',
+		ESSENTIAL_BLOCKS_ADMIN_URL . 'blocks/image-gallery/style.css',
 		array(),
-		filemtime( "$dir/$editor_css" )
+		ESSENTIAL_BLOCKS_VERSION
 	);
-
-	$style_css = 'image-gallery/style.css';
-	wp_register_style(
-		'image-gallery-block',
-		plugins_url( $style_css, __FILE__ ),
-		array(),
-		filemtime( "$dir/$style_css" )
-	);
-
-  $frontend_js = 'image-gallery/frontend.js';
-  wp_enqueue_script(
-    'essential-blocks-image-gallery-frontend',
-    plugins_url($frontend_js, __FILE__),
-    array( "jquery","wp-editor" ),
-    true
-  );
-
 
 	register_block_type( 'essential-blocks/image-gallery', array(
 		'editor_script' => 'image-gallery-block-editor',
-		'editor_style'  => 'image-gallery-block-editor',
-		'style'         => 'image-gallery-block',
+		'editor_style'  => 'image-gallery-block-style',
+		'render_callback' => function( $attributes, $content ) {
+			if( !is_admin() ) {
+				wp_enqueue_style('image-gallery-block-style');
+				wp_enqueue_style(
+					'fslightbox-style',
+					plugins_url('assets/css/fslightbox.min.css', dirname(__FILE__)),
+					array()
+				);
+
+				wp_enqueue_script(
+					'fslightbox-js',
+					plugins_url("assets/js/fslightbox.min.js", dirname(__FILE__)),
+					array("wp-editor"),
+					true,
+					true
+				);
+			}
+		  	return $content;
+	  	}
 	) );
 }
 add_action( 'init', 'image_gallery_block_init' );

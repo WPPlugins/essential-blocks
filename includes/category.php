@@ -1,6 +1,6 @@
 <?php
 
-function block_categories($categories, $post)
+function block_categories_all($categories, $post)
 {
     $eb_category = array(
         'slug' => 'essential-blocks',
@@ -9,6 +9,5 @@ function block_categories($categories, $post)
     $modifiedCategory[0] = $eb_category;
     $modifiedCategory = array_merge($modifiedCategory, $categories);
     return $modifiedCategory;
-
 }
-add_filter('block_categories', 'block_categories', 10, 2);
+add_filter('block_categories_all', 'block_categories_all', 10, 2);

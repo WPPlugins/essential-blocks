@@ -27,30 +27,29 @@ function dual_button_block_init() {
 			'wp-blocks',
 			'wp-i18n',
 			'wp-element',
+			'wp-editor',
+			'wp-block-editor',
 		),
 		filemtime( "$dir/$index_js" )
 	);
 
-	$editor_css = 'dual-button/editor.css';
+	/* Common Styles */
 	wp_register_style(
-		'dual-button-block-editor',
-		plugins_url( $editor_css, __FILE__ ),
+		'dual-button-block-style',
+		ESSENTIAL_BLOCKS_ADMIN_URL . 'blocks/dual-button/style.css',
 		array(),
-		filemtime( "$dir/$editor_css" )
-	);
-
-	$style_css = 'dual-button/style.css';
-	wp_register_style(
-		'dual-button-block',
-		plugins_url( $style_css, __FILE__ ),
-		array(),
-		filemtime( "$dir/$style_css" )
+		ESSENTIAL_BLOCKS_VERSION
 	);
 
 	register_block_type( 'essential-blocks/dual-button', array(
 		'editor_script' => 'dual-button-block-editor',
-		'editor_style'  => 'dual-button-block-editor',
-		'style'         => 'dual-button-block',
+		'editor_style'  => 'dual-button-block-style',
+		'render_callback' => function( $attributes, $content ) {
+			if( !is_admin() ) {
+				wp_enqueue_style('dual-button-block-style');
+			}
+		  	return $content;
+	  	}
 	) );
 }
 add_action( 'init', 'dual_button_block_init' );

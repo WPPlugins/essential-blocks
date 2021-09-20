@@ -29,30 +29,34 @@ function infobox_block_init()
 			'wp-blocks',
 			'wp-i18n',
 			'wp-element',
+			'wp-editor',
+			'wp-block-editor',
 		),
 		filemtime("$dir/$index_js")
 	);
 
-	// $editor_css = 'infobox/editor.css';
-	// wp_register_style(
-	// 	'infobox-block-editor',
-	// 	plugins_url( $editor_css, __FILE__ ),
-	// 	array(),
-	// 	filemtime( "$dir/$editor_css" )
-	// );
-
-	// $style_css = 'infobox/style.css';
-	// wp_register_style(
-	// 	'infobox-block',
-	// 	plugins_url( $style_css, __FILE__ ),
-	// 	array(),
-	// 	filemtime( "$dir/$style_css" )
-	// );
+	/* Common Styles */
+	wp_register_style(
+		'infobox-block-style',
+		ESSENTIAL_BLOCKS_ADMIN_URL . 'blocks/infobox/style.css',
+		array(),
+		ESSENTIAL_BLOCKS_VERSION
+	);
 
 	register_block_type('essential-blocks/infobox', array(
 		'editor_script' => 'infobox-block-editor',
-		// 'editor_style'  => 'infobox-block-editor',
-		// 'style'         => 'infobox-block',
+		'editor_style'  => 'infobox-block-style',
+		'render_callback' => function( $attributes, $content ) {
+			if( !is_admin() ) {
+				wp_enqueue_style('infobox-block-style');
+				wp_enqueue_style(
+					'eb-fontawesome-frontend',
+					plugins_url('assets/css/font-awesome5.css', dirname(__FILE__)),
+					array()
+				);
+			}
+		  	return $content;
+	  	}
 	));
 }
 add_action('init', 'infobox_block_init');

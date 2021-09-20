@@ -1,4 +1,5 @@
 <?php
+
 /**
  * Functions to register client-side assets (scripts and stylesheets) for the
  * Gutenberg block.
@@ -12,54 +13,67 @@
  *
  * @see https://wordpress.org/gutenberg/handbook/designers-developers/developers/tutorials/block-tutorial/applying-styles-with-stylesheets/
  */
-function toggle_content_block_init() {
+function toggle_content_block_init()
+{
 	// Skip block registration if Gutenberg is not enabled/merged.
-	if ( ! function_exists( 'register_block_type' ) ) {
+	if (!function_exists('register_block_type')) {
 		return;
 	}
-	$dir = dirname( __FILE__ );
+	$dir = dirname(__FILE__);
 
 	$index_js = 'toggle-content/index.js';
 	wp_register_script(
 		'toggle-content-block-editor',
-		plugins_url( $index_js, __FILE__ ),
+		plugins_url($index_js, __FILE__),
 		array(
 			'wp-blocks',
 			'wp-i18n',
 			'wp-element',
+			'wp-editor',
+			'wp-block-editor',
 		),
-		filemtime( "$dir/$index_js" )
+		filemtime("$dir/$index_js")
 	);
 
-	$editor_css = 'toggle-content/editor.css';
-	wp_register_style(
-		'toggle-content-block-editor',
-		plugins_url( $editor_css, __FILE__ ),
-		array(),
-		filemtime( "$dir/$editor_css" )
-	);
-
+	/* Common Styles */
 	$style_css = 'toggle-content/style.css';
 	wp_register_style(
-		'toggle-content-block',
-		plugins_url( $style_css, __FILE__ ),
+		'toggle-content-block-style',
+		ESSENTIAL_BLOCKS_ADMIN_URL . 'blocks/toggle-content/style.css',
 		array(),
-		filemtime( "$dir/$style_css" )
+		filemtime("$dir/$style_css")
 	);
 
+	/* Frontend Script */
+	$frontEnd_js = 'toggle-content/frontend/index.js';
+	wp_register_script(
+		'essential-blocks-toggle-content-frontend',
+		ESSENTIAL_BLOCKS_ADMIN_URL . 'blocks/toggle-content/frontend/index.js',
+		array("wp-editor", "jquery"),
+		filemtime("$dir/$frontEnd_js"),
+		true
+	);
 
-  $frontend_js = 'toggle-content/frontend.js';
-  wp_enqueue_script(
-    'essential-blocks-toggle-content-frontend',
-    plugins_url($frontend_js, __FILE__),
-    array( "jquery","wp-editor"),
-    true
-  );
+	// /* Frontend Script */
+	// $frontEnd_js = 'toggle-content/src/frontend.js';
+	// wp_register_script(
+	// 	'essential-blocks-toggle-content-frontend',
+	// 	ESSENTIAL_BLOCKS_ADMIN_URL . 'blocks/toggle-content/src/frontend.js',
+	// 	array("wp-editor", "jquery"),
+	// 	filemtime("$dir/$frontEnd_js"),
+	// 	true
+	// );
 
-	register_block_type( 'essential-blocks/toggle-content', array(
+	register_block_type('essential-blocks/toggle-content', array(
 		'editor_script' => 'toggle-content-block-editor',
-		'editor_style'  => 'toggle-content-block-editor',
-		'style'         => 'toggle-content-block',
-	) );
+		'editor_style'  => 'toggle-content-block-style',
+		'render_callback' => function ($attributes, $content) {
+			if (!is_admin()) {
+				wp_enqueue_script('essential-blocks-toggle-content-frontend');
+				wp_enqueue_style('toggle-content-block-style');
+			}
+			return $content;
+		}
+	));
 }
-add_action( 'init', 'toggle_content_block_init' );
+add_action('init', 'toggle_content_block_init');

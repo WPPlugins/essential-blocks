@@ -27,39 +27,39 @@ function wrapper_block_init() {
 			'wp-blocks',
 			'wp-i18n',
 			'wp-element',
+			'wp-editor',
+			'wp-block-editor',
 		),
 		filemtime( "$dir/$index_js" )
 	);
 
-	$editor_css = 'wrapper/editor.css';
+	/* Common Styles */
 	wp_register_style(
-		'wrapper-block-editor',
-		plugins_url( $editor_css, __FILE__ ),
+		'wrapper-block-style',
+		ESSENTIAL_BLOCKS_ADMIN_URL . 'blocks/wrapper/style.css',
 		array(),
-		filemtime( "$dir/$editor_css" )
+		ESSENTIAL_BLOCKS_VERSION
 	);
 
-	$style_css = 'wrapper/style.css';
-	wp_register_style(
-		'wrapper-block',
-		plugins_url( $style_css, __FILE__ ),
-		array(),
-		filemtime( "$dir/$style_css" )
+	/* Frontend Script */
+	wp_register_script(
+		'essential-blocks-wrapper-frontend',
+		ESSENTIAL_BLOCKS_ADMIN_URL . 'blocks/wrapper/frontend.js',
+		array( "jquery","wp-editor"),
+		ESSENTIAL_BLOCKS_VERSION,
+		true
 	);
-
-  $frontend_js = 'wrapper/frontend.js';
-  wp_enqueue_script(
-    'essential-blocks-wrapper-frontend',
-    plugins_url($frontend_js, __FILE__),
-    array( "jquery","wp-editor"),
-    true
-  );
-
 
 	register_block_type( 'essential-blocks/wrapper', array(
 		'editor_script' => 'wrapper-block-editor',
-		'editor_style'  => 'wrapper-block-editor',
-		'style'         => 'wrapper-block',
+		'editor_style'  => 'wrapper-block-style',
+		'render_callback' => function( $attributes, $content ) {
+			if( !is_admin() ) {
+				wp_enqueue_script('essential-blocks-wrapper-frontend');
+				wp_enqueue_style('wrapper-block-style');
+			}
+		  	return $content;
+	  	}
 	) );
 }
 add_action( 'init', 'wrapper_block_init' );

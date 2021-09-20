@@ -3,7 +3,7 @@ Contributors: wpdevteam, re_enter_rupok, asif2bd, rahat89, priyomukul, hztyfoon,
 Tags: gutenberg, blocks, editor, gutenberg blocks, visual editor, page builder
 Requires at least: 5.6
 Tested up to: 5.8
-Stable tag: 2.4.3
+Stable tag: 3.0.0
 License: GPLv3
 License URI: https://opensource.org/licenses/GPL-3.0
 
@@ -18,6 +18,8 @@ Add powers to your page and post builder using our easy-to-use blocks those were
 
 
 Enhance your Gutenberg experience with 14 creative blocks (More coming soon). Add powers to your WordPress editor using our easy-to-use blocks which are designed to make your next WordPress page or posts design easier and prettier than ever before.
+
+### Essential Blocks V3.0 is Here
 
 
 ### Completely Customizable
@@ -79,6 +81,35 @@ Or rate us on [WordPress](https://wordpress.org/support/plugin/essential-blocks/
 
 
 == Changelog ==
+
+= 3.0.0 - 20/09/2021 =
+- Revamped: Restructured code for better performance
+- Revamped: Inspector-panel redesigned
+- Improved: Dynamic asset generation instead of inline styles
+- Added: Responsive & interactive controls for all the blocks
+- Added: New Presets for most blocks
+- Added: Margin, Padding, Background & other controls for all the blocks
+- Improved: Slider Block | Added Vertical Slider, Custom Height & many more
+- Improved: Parallax Block |  Custom Height, Advanced Typography & many more
+- Improved: Image Gallery | Added color overlay style
+- Improved: Instagram Block | Added Sorting, layout, show meta option
+- Improved: Call to Action Block | Added subtitle, sorting option, space, icons & many more
+- Improved: Instagram Feed Block | Added new layouts, API Limit, sorting, meta options & many more
+- Improved: Image Comparison Block | Rendering in frontend
+- Improved: Wrapper Block | Added Inner content, alignment controls & many more
+- Improved: Accordion Block | Added Hover option with transition effects & many more
+- Improved: Team Member Block | Added initial layout and improve the 'Color' controls
+- Fixed: Toggle Content Block | 'Gradient-type' changing back to 'linear'
+- Fixed: Block editor dependency issues
+- Few minor bug fix & improvements
+
+= 2.4.4 - 25/08/2021 =
+- Added: Wrapper Alignment Option On Flipbox Block, Wrapper Block
+- Added: Dynamic asset generation instead of inline styles, Responsive controls with preview for Wrapper block, Image comparison and Gallery block
+- Added: Margin, padding, background and border option for content wrapper in wrapper block
+- Improved: Few controls and default Design on Flipbox block
+- Improved: Third party assets enqueue process
+
 
 = 2.4.3 - 01/08/2021 =
 - Added: Dynamic asset generation instead of inline styles, Responsive controls with preview & design presets for Countdown block, Progress bar and Advanced heading block.
@@ -217,4 +248,4 @@ Initial stable realese
 
 == Upgrade Notice ==
 
-[Minor Update] Some blocks is improved with new controls and design
+[Major Update] Restructured most blocks for performance improvement, new controls and responsive controls.

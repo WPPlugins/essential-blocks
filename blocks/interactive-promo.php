@@ -27,30 +27,34 @@ function interactive_promo_block_init() {
 			'wp-blocks',
 			'wp-i18n',
 			'wp-element',
+			'wp-editor',
+			'wp-block-editor',
 		),
 		filemtime( "$dir/$index_js" )
 	);
 
-	$editor_css = 'interactive-promo/editor.css';
+	/* Common Styles */
 	wp_register_style(
-		'interactive-promo-block-editor',
-		plugins_url( $editor_css, __FILE__ ),
+		'interactive-promo-block-style',
+		ESSENTIAL_BLOCKS_ADMIN_URL . 'blocks/interactive-promo/style.css',
 		array(),
-		filemtime( "$dir/$editor_css" )
-	);
-
-	$style_css = 'interactive-promo/style.css';
-	wp_register_style(
-		'interactive-promo-block',
-		plugins_url( $style_css, __FILE__ ),
-		array(),
-		filemtime( "$dir/$style_css" )
+		ESSENTIAL_BLOCKS_VERSION
 	);
 
 	register_block_type( 'essential-blocks/interactive-promo', array(
 		'editor_script' => 'interactive-promo-block-editor',
-		'editor_style'  => 'interactive-promo-block-editor',
-		'style'         => 'interactive-promo-block',
+		'editor_style'  => 'interactive-promo-block-style',
+		'render_callback' => function( $attributes, $content ) {
+			if( !is_admin() ) {
+				wp_enqueue_style('interactive-promo-block-style');
+				wp_enqueue_style(
+					'hover-effects-style',
+					plugins_url('assets/css/hover-effects.css', dirname(__FILE__)),
+					array()
+				);
+			}
+		  	return $content;
+	  	}
 	) );
 }
 add_action( 'init', 'interactive_promo_block_init' );

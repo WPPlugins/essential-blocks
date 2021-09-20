@@ -27,45 +27,39 @@ function progress_bar_block_init() {
 			'wp-blocks',
 			'wp-i18n',
 			'wp-element',
+			'wp-editor',
+			'wp-block-editor',
 		),
 		filemtime( "$dir/$index_js" )
 	);
-
-	$editor_css = 'progress-bar/editor.css';
+	
+	/* Common Styles */
 	wp_register_style(
-		'progress-bar-block-editor',
-		plugins_url( $editor_css, __FILE__ ),
+		'progress-bar-block-style',
+		ESSENTIAL_BLOCKS_ADMIN_URL . 'blocks/progress-bar/style.css',
 		array(),
-		filemtime( "$dir/$editor_css" )
+		ESSENTIAL_BLOCKS_VERSION
 	);
 
-	$style_css = 'progress-bar/style.css';
-	wp_register_style(
-		'progress-bar-block',
-		plugins_url( $style_css, __FILE__ ),
-		array(),
-		filemtime( "$dir/$style_css" )
-	);
-
-	$progress_bar_js = 'progress-bar/assets/js/progress-bars.js';
-	wp_register_script( 
-		'eb-progress-bar', 
-		plugins_url($progress_bar_js, __FILE__ ),
-		array(),
-		filemtime("$dir/$progress_bar_js"),
+	/* Frontend Script */
+	wp_register_script(
+		'essential-blocks-progress-bar-js',
+		ESSENTIAL_BLOCKS_ADMIN_URL . 'blocks/progress-bar/assets/js/progress-bars.js',
+		array( "jquery","wp-editor"),
+		ESSENTIAL_BLOCKS_VERSION,
 		true
 	);
 
 	register_block_type( 'essential-blocks/progress-bar', array(
 		'editor_script' => 'progress-bar-block-editor',
-		'editor_style'  => 'progress-bar-block-editor',
-		'style'         => 'progress-bar-block',
+		'editor_style'  => 'progress-bar-block-style',
 		'render_callback' => function( $attribs, $content ) {
 			if( !is_admin() ) {
-			  wp_enqueue_script( 'eb-progress-bar' );
+			  wp_enqueue_script( 'essential-blocks-progress-bar-js' );
+			  wp_enqueue_style( 'progress-bar-block-style' );
 			}
-		  return $content;
-	  }
+			return $content;
+	  	}
 	) );
 }
 add_action( 'init', 'progress_bar_block_init' );

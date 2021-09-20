@@ -1,4 +1,5 @@
 <?php
+
 /**
  * Functions to register client-side assets (scripts and stylesheets) for the
  * Gutenberg block.
@@ -27,30 +28,34 @@ function flipbox_block_init() {
 			'wp-blocks',
 			'wp-i18n',
 			'wp-element',
+			'wp-editor',
+			'wp-block-editor',
 		),
 		filemtime( "$dir/$index_js" )
 	);
 
-	$editor_css = 'flipbox/editor.css';
+	/* Common Styles */
 	wp_register_style(
-		'flipbox-block-editor',
-		plugins_url( $editor_css, __FILE__ ),
+		'flipbox-block-style',
+		ESSENTIAL_BLOCKS_ADMIN_URL . 'blocks/flipbox/style.css',
 		array(),
-		filemtime( "$dir/$editor_css" )
-	);
-
-	$style_css = 'flipbox/style.css';
-	wp_register_style(
-		'flipbox-block',
-		plugins_url( $style_css, __FILE__ ),
-		array(),
-		filemtime( "$dir/$style_css" )
+		ESSENTIAL_BLOCKS_VERSION
 	);
 
 	register_block_type( 'essential-blocks/flipbox', array(
 		'editor_script' => 'flipbox-block-editor',
-		'editor_style'  => 'flipbox-block-editor',
-		'style'         => 'flipbox-block',
+		'editor_style'  => 'flipbox-block-style',
+		'render_callback' => function( $attributes, $content ) {
+			if( !is_admin() ) {
+				wp_enqueue_style('flipbox-block-style');
+				wp_enqueue_style(
+					'eb-fontawesome-frontend',
+					plugins_url('assets/css/font-awesome5.css', dirname(__FILE__)),
+					array()
+				);
+			}
+		  	return $content;
+	  	}
 	) );
 }
 add_action( 'init', 'flipbox_block_init' );

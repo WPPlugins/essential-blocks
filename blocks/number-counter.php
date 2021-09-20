@@ -24,23 +24,24 @@ function counter_block_init()
 			'wp-blocks',
 			'wp-i18n',
 			'wp-element',
+			'wp-editor',
+			'wp-block-editor',
 		),
 		filemtime("$dir/$index_js")
 	);
 
-	$frontend_js = 'number-counter/frontend/index.js';
+	/* Frontend Script */
 	wp_register_script(
 		'essential-blocks-number-counter-frontend',
-		plugins_url($frontend_js, __FILE__),
-		array("jquery"),
-		filemtime("$dir/$frontend_js"),
+		ESSENTIAL_BLOCKS_ADMIN_URL . 'blocks/number-counter/frontend/index.js',
+		array( "wp-editor"),
+		ESSENTIAL_BLOCKS_VERSION,
 		true
 	);
 
-
 	register_block_type('essential-blocks/number-counter', array(
 		'editor_script' => 'number-counter-block-editor',
-		'render_callback' => function ($attribs, $content) {
+		'render_callback' => function ($attributes, $content) {
 			if (!is_admin()) {
 				wp_enqueue_script('essential-blocks-number-counter-frontend');
 			}

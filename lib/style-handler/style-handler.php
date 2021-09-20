@@ -5,7 +5,7 @@ if (!defined('ABSPATH')) {
 }
 
 if(!class_exists('EbStyleHandler')){
-	class EbStyleHandler
+	final class EbStyleHandler
 	{
 		private static $instance;
 
@@ -48,6 +48,9 @@ if(!class_exists('EbStyleHandler')){
 			if ($hook == 'post-new.php' || $hook == 'post.php') {
 				$frontend_js = "style-handler.js";
 				wp_enqueue_script('essential-blocks-edit-post', plugins_url($frontend_js, __FILE__), array("jquery", "wp-editor"), '1.1.0', true);
+				wp_localize_script('essential-blocks-edit-post','eb_style_handler',[
+				   'sth_nonce' => wp_create_nonce('eb_style_handler_nonce')
+                ]);
 			}
 		}
 
@@ -58,6 +61,10 @@ if(!class_exists('EbStyleHandler')){
 		 */
 		public function write_block_css()
 		{
+		    if(!isset($_POST['nonce']) || !wp_verify_nonce($_POST['nonce'],'eb_style_handler_nonce') || !current_user_can('manage_options')){
+		        echo 'Invalid request';
+		        wp_die();
+            }
 			if (!empty($css = $this->build_css($_POST['data']))) {
 				$upload_dir = wp_upload_dir()['basedir'] . '/eb-style/';
 				if (!file_exists($upload_dir)) {

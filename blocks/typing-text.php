@@ -27,38 +27,45 @@ function typing_text_block_init() {
 			'wp-blocks',
 			'wp-i18n',
 			'wp-element',
+			'wp-editor',
+			'wp-block-editor',
 		),
 		filemtime( "$dir/$index_js" )
 	);
 
-	$editor_css = 'typing-text/editor.css';
+	/* Common Styles */
 	wp_register_style(
-		'typing-text-block-editor',
-		plugins_url( $editor_css, __FILE__ ),
+		'typing-text-block-style',
+		ESSENTIAL_BLOCKS_ADMIN_URL . 'blocks/typing-text/style.css',
 		array(),
-		filemtime( "$dir/$editor_css" )
+		ESSENTIAL_BLOCKS_VERSION
 	);
 
-	$style_css = 'typing-text/style.css';
-	wp_register_style(
-		'typing-text-block',
-		plugins_url( $style_css, __FILE__ ),
-		array(),
-		filemtime( "$dir/$style_css" )
+	/* Frontend Script */
+	wp_register_script(
+		'essential-blocks-typing-text-frontend',
+		ESSENTIAL_BLOCKS_ADMIN_URL . 'blocks/typing-text/frontend.js',
+		array( "jquery","wp-editor"),
+		ESSENTIAL_BLOCKS_VERSION,
+		true
 	);
-
-  $frontend_js = 'typing-text/frontend.js';
-  wp_enqueue_script(
-    'essential-blocks-typing-text-frontend',
-    plugins_url($frontend_js, __FILE__),
-    array( "jquery","wp-editor"),
-    true
-  );
 
 	register_block_type( 'essential-blocks/typing-text', array(
 		'editor_script' => 'typing-text-block-editor',
-		'editor_style'  => 'typing-text-block-editor',
-		'style'         => 'typing-text-block',
+		'editor_style'  => 'typing-text-block-style',
+		'render_callback' => function( $attributes, $content ) {
+			if( !is_admin() ) {
+				wp_enqueue_script('essential-blocks-typing-text-frontend');
+				wp_enqueue_style('typing-text-block-style');
+				wp_enqueue_script(
+					'essential-blocks-typedjs',
+					plugins_url("assets/js/typed.min.js", dirname(__FILE__)),
+					array("jquery", "wp-editor"),
+					true
+				);
+			}
+		  	return $content;
+	  	}
 	) );
 }
 add_action( 'init', 'typing_text_block_init' );
