@@ -30,9 +30,9 @@ function progress_bar_block_init() {
 			'wp-editor',
 			'wp-block-editor',
 		),
-		filemtime( "$dir/$index_js" )
+		filemtime( $dir . "/" . $index_js)
 	);
-	
+
 	/* Common Styles */
 	wp_register_style(
 		'progress-bar-block-style',

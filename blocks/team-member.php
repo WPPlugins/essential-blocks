@@ -32,29 +32,11 @@ function team_member_block_init()
 			'wp-editor',
 			'wp-block-editor',
 		),
-		filemtime("$dir/$index_js")
+		filemtime($dir . "/" . $index_js)
 	);
-
-	// $editor_css = 'team-member/editor.css';
-	// wp_register_style(
-	// 	'team-member-block-editor',
-	// 	plugins_url( $editor_css, __FILE__ ),
-	// 	array(),
-	// 	filemtime( "$dir/$editor_css" )
-	// );
-
-	// $style_css = 'team-member/style.css';
-	// wp_register_style(
-	// 	'team-member-block',
-	// 	plugins_url( $style_css, __FILE__ ),
-	// 	array(),
-	// 	filemtime( "$dir/$style_css" )
-	// );
 
 	register_block_type('essential-blocks/team-member', array(
 		'editor_script' => 'team-member-block-editor',
-		// 'editor_style'  => 'team-member-block-editor',
-		// 'style'         => 'team-member-block',
 		'render_callback' => function ($attributes, $content) {
 			if (!is_admin()) {
 				wp_enqueue_style(

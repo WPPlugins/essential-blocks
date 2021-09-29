@@ -32,7 +32,7 @@ function image_comparison_block_init()
 			'wp-editor',
 			'wp-block-editor',
 		),
-		filemtime("$dir/$index_js")
+		filemtime($dir . "/" . $index_js)
 	);
 
 	$editor_css = 'image-comparison/editor.css';
@@ -40,7 +40,7 @@ function image_comparison_block_init()
 		'image-comparison-block-editor',
 		plugins_url($editor_css, __FILE__),
 		array(),
-		filemtime("$dir/$editor_css")
+		filemtime($dir . "/" . $editor_css)
 	);
 
 	$style_css = 'image-comparison/style.css';
@@ -48,7 +48,7 @@ function image_comparison_block_init()
 		'image-comparison-block',
 		plugins_url($style_css, __FILE__),
 		array(),
-		filemtime("$dir/$style_css")
+		filemtime($dir . "/" .$style_css)
 	);
 
 	$frontend_js = 'image-comparison/frontend/index.js';

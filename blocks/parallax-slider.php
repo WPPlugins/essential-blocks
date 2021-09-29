@@ -30,7 +30,7 @@ function parallax_slider_block_init() {
 			'wp-editor',
 			'wp-block-editor',
 		),
-		filemtime( "$dir/$index_js" )
+		filemtime( $dir . "/" . $index_js)
 	);
 
 	/* Common Styles */

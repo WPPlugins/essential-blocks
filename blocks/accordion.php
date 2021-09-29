@@ -21,22 +21,22 @@ function accordion_block_init()
 	}
 	$dir = dirname(__FILE__);
 
-	//  Common Styles 
+	//  Common Styles
 	$styleCss = 'accordion/style.css';
 	wp_register_style(
 		'accordion-block-style',
 		ESSENTIAL_BLOCKS_ADMIN_URL . 'blocks/accordion/style.css',
 		array(),
-		filemtime("$dir/$styleCss"),
+		filemtime($dir. "/" . $styleCss)
 	);
 
-	//  Frontend Script 
+	//  Frontend Script
 	$frontEnd_js = 'accordion/frontend/index.js';
 	wp_register_script(
 		'essential-blocks-accordion-frontend',
 		ESSENTIAL_BLOCKS_ADMIN_URL . 'blocks/accordion/frontend/index.js',
 		array("jquery", "wp-editor"),
-		filemtime("$dir/$frontEnd_js"),
+		filemtime($dir ."/" . $frontEnd_js),
 		true
 	);
 
@@ -51,7 +51,7 @@ function accordion_block_init()
 			'wp-editor',
 			'wp-block-editor',
 		),
-		filemtime("$dir/$index_js")
+		filemtime($dir . "/" . $index_js)
 	);
 
 	register_block_type('essential-blocks/accordion', array(

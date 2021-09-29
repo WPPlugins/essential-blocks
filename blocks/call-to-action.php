@@ -32,7 +32,7 @@ function call_to_action_block_init()
 			'wp-editor',
 			'wp-block-editor',
 		),
-		filemtime("$dir/$index_js"),
+		filemtime($dir . "/" . $index_js)
 	);
 
 	/* Common Styles */
@@ -40,7 +40,7 @@ function call_to_action_block_init()
 		'call-to-action-block-style',
 		ESSENTIAL_BLOCKS_ADMIN_URL . 'blocks/call-to-action/style.css',
 		array(),
-		filemtime("$dir/call-to-action/style.css"),
+		filemtime($dir . "/call-to-action/style.css")
 	);
 
 	wp_register_style(

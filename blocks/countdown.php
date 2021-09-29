@@ -32,7 +32,7 @@ function countdown_block_init()
 			'wp-editor',
 			'wp-block-editor',
 		),
-		filemtime("$dir/$index_js")
+		filemtime($dir . "/" . $index_js)
 	);
 
 	/* Frontend Script */

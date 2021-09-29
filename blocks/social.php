@@ -30,7 +30,7 @@ function social_block_init() {
 			'wp-editor',
 			'wp-block-editor',
 		),
-		filemtime( "$dir/$index_js" )
+		filemtime( $dir . "/" . $index_js)
 	);
 
 	/* Common Styles */
@@ -39,7 +39,7 @@ function social_block_init() {
 		'social-block-style',
 		plugins_url( $index_css, __FILE__ ),
 		array(),
-		filemtime( "$dir/$index_css" )
+		filemtime( $dir . "/" . $index_css)
 	);
 
 	register_block_type( 'essential-blocks/social', array(

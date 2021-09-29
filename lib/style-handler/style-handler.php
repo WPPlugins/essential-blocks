@@ -45,9 +45,16 @@ if(!class_exists('EbStyleHandler')){
 		public function essential_blocks_edit_post($hook)
 		{
 			global $post;
+			$dir = dirname( __FILE__ );
 			if ($hook == 'post-new.php' || $hook == 'post.php') {
 				$frontend_js = "style-handler.js";
-				wp_enqueue_script('essential-blocks-edit-post', plugins_url($frontend_js, __FILE__), array("jquery", "wp-editor"), '1.1.0', true);
+				wp_enqueue_script(
+					'essential-blocks-edit-post', 
+					plugins_url($frontend_js, __FILE__), 
+					array("jquery", "wp-editor"), 
+					filemtime( $dir . "/" . $frontend_js),
+					true
+				);
 				wp_localize_script('essential-blocks-edit-post','eb_style_handler',[
 				   'sth_nonce' => wp_create_nonce('eb_style_handler_nonce')
                 ]);
@@ -98,7 +105,7 @@ if(!class_exists('EbStyleHandler')){
 		 * @return string
 		 * @since 1.0.2
 		 */
-		private function build_css($style_object): string
+		private function build_css($style_object)
 		{
 			$block_styles = (array)json_decode(stripslashes($style_object));
 

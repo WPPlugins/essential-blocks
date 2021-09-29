@@ -3,7 +3,7 @@ Contributors: wpdevteam, re_enter_rupok, asif2bd, rahat89, priyomukul, hztyfoon,
 Tags: gutenberg, blocks, editor, gutenberg blocks, visual editor, page builder
 Requires at least: 5.6
 Tested up to: 5.8
-Stable tag: 3.0.0
+Stable tag: 3.0.1
 License: GPLv3
 License URI: https://opensource.org/licenses/GPL-3.0
 
@@ -17,7 +17,7 @@ The Essential Blocks Library for WordPress Gutenberg Editor.
 Add powers to your page and post builder using our easy-to-use blocks those were designed to make your next WordPress page and posts design easier and prettier than ever before.
 
 
-Enhance your Gutenberg experience with 14 creative blocks (More coming soon). Add powers to your WordPress editor using our easy-to-use blocks which are designed to make your next WordPress page or posts design easier and prettier than ever before.
+Enhance your Gutenberg experience with 23+ creative blocks (More coming soon). Add powers to your WordPress editor using our easy-to-use blocks which are designed to make your next WordPress page or posts design easier and prettier than ever before.
 
 ### Essential Blocks V3.0 is Here
 
@@ -41,7 +41,7 @@ We have extra-ordinary support team ready to help you. Ask your questions in the
 
 ## 23+ FREE BLOCKS AND COUNTING
 
-We have designed 22+ of the most useful blocks to improve how you use Gutenberg editior and allow you to climb the top of your design capabilities.
+We have designed 23+ of the most useful blocks to improve how you use Gutenberg editor and allow you to climb the top of your design capabilities.
 
 - Accordion - Add beautiful accordions in your pages, posts, and anywhere.
 - Button - Quickly add modern buttons with hover effect in your post or page
@@ -81,6 +81,19 @@ Or rate us on [WordPress](https://wordpress.org/support/plugin/essential-blocks/
 
 
 == Changelog ==
+
+= 3.0.1 - 29/09/2021 =
+- Added: Option to make the whole infobox clickable
+- Added: 5 overlay styles in Gallery block overlay style
+- Added: Caption width and horizontal control in Gallery block
+- Improved: Edit page block performance by removing unnecessary calculations for styles for all blocks
+- Improved: Minify css by removing unnecessary css for all blocks
+- Improved: Image comparison block selection issue on edit page
+- Improved: Somme css in pricing table block
+- Fixed: PHP 5.6 compatibility issue
+- Fixed: Attempt Recovery issue in Gallery Block
+- Fixed: Some typos
+- Fixed: Responsive Range Controller unit changing to '%' or 'em' from 'px' not changing value to 100 correctly if the value is more than 100.
 
 = 3.0.0 - 20/09/2021 =
 - Revamped: Restructured code for better performance
@@ -248,4 +261,4 @@ Initial stable realese
 
 == Upgrade Notice ==
 
-[Major Update] Restructured most blocks for performance improvement, new controls and responsive controls.
+[Minor Update] Some bugfix and compatibility issue

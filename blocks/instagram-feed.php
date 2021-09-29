@@ -32,7 +32,7 @@ function instagram_feed_block_init()
 			'wp-editor',
 			'wp-block-editor',
     ),
-    filemtime("$dir/$index_js")
+    filemtime($dir . "/" . $index_js)
   );
 
 
@@ -41,7 +41,7 @@ function instagram_feed_block_init()
     'instagram-feed-block-style',
     ESSENTIAL_BLOCKS_ADMIN_URL . 'blocks/instagram-feed/style.css',
     array(),
-    filemtime(ESSENTIAL_BLOCKS_DIR_PATH . 'blocks/instagram-feed/style.css'),
+    filemtime(ESSENTIAL_BLOCKS_DIR_PATH . 'blocks/instagram-feed/style.css')
   );
 
   // isotope
@@ -70,7 +70,7 @@ function instagram_feed_block_init()
       'essential-blocks-isotope',
       'essential-blocks-image-loaded',
     ),
-    filemtime("$dir/$eb_instagram_js")
+    filemtime($dir . "/" . $eb_instagram_js)
   );
 
   register_block_type(
