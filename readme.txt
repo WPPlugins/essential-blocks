@@ -3,7 +3,7 @@ Contributors: wpdevteam, re_enter_rupok, asif2bd, rahat89, priyomukul, hztyfoon,
 Tags: gutenberg, blocks, editor, gutenberg blocks, visual editor, page builder
 Requires at least: 5.6
 Tested up to: 5.8
-Stable tag: 3.0.1
+Stable tag: 3.0.2
 License: GPLv3
 License URI: https://opensource.org/licenses/GPL-3.0
 
@@ -39,9 +39,9 @@ Enable and disable individual blocks to make your page loading faster and smooth
 We have extra-ordinary support team ready to help you. Ask your questions in the support forum, we will get back to you immediately.
 
 
-## 23+ FREE BLOCKS AND COUNTING
+## 25+ FREE BLOCKS AND COUNTING
 
-We have designed 23+ of the most useful blocks to improve how you use Gutenberg editor and allow you to climb the top of your design capabilities.
+We have designed 25+ of the most useful blocks to improve how you use Gutenberg editor and allow you to climb the top of your design capabilities.
 
 - Accordion - Add beautiful accordions in your pages, posts, and anywhere.
 - Button - Quickly add modern buttons with hover effect in your post or page
@@ -67,6 +67,8 @@ We have designed 23+ of the most useful blocks to improve how you use Gutenberg 
 - Image Slider -  Create amazing slider within your Gutenberg Editor.
 - Content Toggle -  Switch content or blocks with a beautiful switcher.
 - Counter -  Put spotlight in important statistics to attract visitors.
+- Row - Create complex Row layouts with plenty of styling controls & responsive options.
+- Post grid - Create a stunning and interactive visualization for your blogs in a grid layout with Post Grid block.
 
 More blocks and demos coming soon (weekly update)
 
@@ -81,6 +83,12 @@ Or rate us on [WordPress](https://wordpress.org/support/plugin/essential-blocks/
 
 
 == Changelog ==
+
+= 3.0.2 - 25/10/2021 =
+- Added: New Block - Row/Columns Block
+- Added: New Block - Post Grid Block
+- Fixed: Infobox not saving title & description
+- Typo: "Team member" block title fixed
 
 = 3.0.1 - 29/09/2021 =
 - Added: Option to make the whole infobox clickable
@@ -256,9 +264,9 @@ Or rate us on [WordPress](https://wordpress.org/support/plugin/essential-blocks/
 
 = 1.0.0 - 09/12/2018 =
 
-Initial stable realese
+Initial stable release
 
 
 == Upgrade Notice ==
 
-[Minor Update] Some bugfix and compatibility issue
+[Minor Update] New blocks and some bugfix

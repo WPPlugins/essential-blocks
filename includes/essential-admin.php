@@ -410,6 +410,11 @@ class EssentialAdmin
                 'value' => 'number_counter',
                 'visibility' => 'true',
             ],
+            'post_grid' => [
+                'label' => __('Post Grid', 'eb'),
+                'value' => 'post_grid',
+                'visibility' => 'true',
+            ],
         ];
 
         $pro_blocks = apply_filters('essential_pro_blocks', []);

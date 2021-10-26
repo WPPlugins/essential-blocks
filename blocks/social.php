@@ -44,9 +44,10 @@ function social_block_init() {
 
 	register_block_type( 'essential-blocks/social', array(
 		'editor_script' => 'social-block-editor',
-		'style'  => 'social-block-style',
+		'editor_style' => 'social-block-style',
 		'render_callback' => function( $attributes, $content ) {
 			if( !is_admin() ) {
+				wp_enqueue_style('social-block-style');
 				wp_enqueue_style(
 					'eb-fontawesome-frontend',
 					plugins_url('assets/css/font-awesome5.css', dirname(__FILE__)),

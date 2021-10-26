@@ -137,7 +137,7 @@ textarea.eb-form-control {
 	font-weight: 600;
 	color: #5d5d5d;
 }
-.row {
+.eb-settings-wrap .row {
 	width: 100%;
 	height: auto;
 	display: flex;

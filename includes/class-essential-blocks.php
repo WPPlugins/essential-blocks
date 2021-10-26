@@ -80,6 +80,12 @@ class EssentialBlocks
         if ($this->is_block_enabled('notice')) {
             require_once ESSENTIAL_BLOCKS_DIR_PATH . '/blocks/notice.php';
         }
+        if ($this->is_block_enabled('row')) {
+            require_once ESSENTIAL_BLOCKS_DIR_PATH . '/blocks/row.php';
+        }
+        if ($this->is_block_enabled('column')) {
+            require_once ESSENTIAL_BLOCKS_DIR_PATH . '/blocks/column.php';
+        }
         if ($this->is_block_enabled('parallax_slider')) {
             require_once ESSENTIAL_BLOCKS_DIR_PATH . '/blocks/parallax-slider.php';
         }
@@ -107,7 +113,9 @@ class EssentialBlocks
         if ($this->is_block_enabled('slider')) {
             require_once ESSENTIAL_BLOCKS_DIR_PATH . '/blocks/slider.php';
         }
-
+        if ($this->is_block_enabled('post_grid')) {
+            require_once ESSENTIAL_BLOCKS_DIR_PATH . '/blocks/post-grid.php';
+        }
         if ($this->is_block_enabled('toggle_content')) {
             require_once ESSENTIAL_BLOCKS_DIR_PATH . '/blocks/toggle-content.php';
         }
