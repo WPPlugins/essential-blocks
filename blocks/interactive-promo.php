@@ -33,20 +33,10 @@ function interactive_promo_block_init() {
 		filemtime( $dir . "/" . $index_js)
 	);
 
-	/* Common Styles */
-	wp_register_style(
-		'interactive-promo-block-style',
-		ESSENTIAL_BLOCKS_ADMIN_URL . 'blocks/interactive-promo/style.css',
-		array(),
-		ESSENTIAL_BLOCKS_VERSION
-	);
-
 	register_block_type( 'essential-blocks/interactive-promo', array(
 		'editor_script' => 'interactive-promo-block-editor',
-		'editor_style'  => 'interactive-promo-block-style',
 		'render_callback' => function( $attributes, $content ) {
 			if( !is_admin() ) {
-				wp_enqueue_style('interactive-promo-block-style');
 				wp_enqueue_style(
 					'hover-effects-style',
 					plugins_url('assets/css/hover-effects.css', dirname(__FILE__)),

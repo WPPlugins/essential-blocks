@@ -48,7 +48,6 @@ function post_grid_block_init() {
 		array (
 			'editor_script' => 'post-grid-block-editor',
 			'editor_style'  => 'post-grid-block-frontend-css',
-			'style'  		=> 'post-grid-block-frontend-css',
 			'render_callback' => 'render_block_eb_post_grid_block',
 		)
 	);
@@ -57,6 +56,15 @@ add_action( 'init', 'post_grid_block_init' );
 
 function render_block_eb_post_grid_block($attributes) {
 	if( !is_admin() ) {
+		//Enqueue Styles
+		$style_css = 'post-grid/style.css';
+		wp_enqueue_style(
+			'post-grid-block-frontend-css',
+			plugins_url( $style_css, __FILE__ ),
+			array(),
+			ESSENTIAL_BLOCKS_VERSION
+		);
+
 		$queryData = $attributes["queryData"];
 
 		$args = array(

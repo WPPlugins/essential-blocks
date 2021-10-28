@@ -3,7 +3,7 @@ Contributors: wpdevteam, re_enter_rupok, asif2bd, rahat89, priyomukul, hztyfoon,
 Tags: gutenberg, blocks, editor, gutenberg blocks, visual editor, page builder
 Requires at least: 5.6
 Tested up to: 5.8
-Stable tag: 3.0.2
+Stable tag: 3.0.3
 License: GPLv3
 License URI: https://opensource.org/licenses/GPL-3.0
 
@@ -84,7 +84,12 @@ Or rate us on [WordPress](https://wordpress.org/support/plugin/essential-blocks/
 
 == Changelog ==
 
-= 3.0.2 - 25/10/2021 =
+= 3.0.3 - 27/10/2021 =
+- Fixed: Parallax Slider, Advanced Heading, Image Gallery and Flipbox error resolved
+- Fixed: Row Block and Post Grid Block column responsive issue
+- Fixed: Deprecated Functions removed
+
+= 3.0.2 - 26/10/2021 =
 - Added: New Block - Row/Columns Block
 - Added: New Block - Post Grid Block
 - Fixed: Infobox not saving title & description
@@ -269,4 +274,4 @@ Initial stable release
 
 == Upgrade Notice ==
 
-[Minor Update] New blocks and some bugfix
+[Minor Update] Bugfix and stability
