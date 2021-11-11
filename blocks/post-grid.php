@@ -143,8 +143,13 @@ function render_block_eb_post_grid_block($attributes) {
 			]
 		);
 
+		$className = isset($attributes["className"]) ? $attributes["className"] : "";
+
 		//HTML
-		$html = '<div class="eb-post-grid-wrapper ' . $attributes["blockId"] . ' ' . $attributes["preset"] . ' data-id="' . $attributes["blockId"] . '">';
+		$html = sprintf(
+			'<div class="eb-post-grid-wrapper %1$s %2$s %3$s" data-id="%1$s">',
+			$attributes["blockId"], $attributes["preset"], $className
+		);
 			
 		foreach($query as $result) {
 
@@ -247,32 +252,41 @@ function render_block_eb_post_grid_block($attributes) {
 
 			//Final Header HTML
 			$headerMetaHtml = "";
-			if (in_array("avatar", $headerMeta)) {
-				$headerMetaHtml .= $avatar;
-			}
-			$headerMetaHtml .= '<div class="ebpg-entry-meta-items">';
-			foreach($headerMeta as $meta) {
-				if ($meta != "avatar") {
-					$headerMetaHtml .= ${$meta};
+			if ($attributes["showMeta"]) {
+				if (in_array("avatar", $headerMeta)) {
+					$headerMetaHtml .= $avatar;
 				}
+				$headerMetaHtml .= '<div class="ebpg-entry-meta-items">';
+				foreach($headerMeta as $meta) {
+					if ($meta != "avatar") {
+						$headerMetaHtml .= ${$meta};
+					}
+				}
+				$headerMetaHtml .= '</div>';
 			}
-			$headerMetaHtml .= '</div>';
 
 			//Final Footer HTML
 			$footerMetaHtml = "";
-			if (in_array("avatar", $footerMeta)) {
-				$footerMetaHtml .= $avatar;
-			}
-			$footerMetaHtml .= '<div class="ebpg-entry-meta-items">';
-			foreach($footerMeta as $meta) {
-				if ($meta != "avatar") {
-					$footerMetaHtml .= ${$meta};
+			if ($attributes["showMeta"]) {
+				if (in_array("avatar", $footerMeta)) {
+					$footerMetaHtml .= $avatar;
 				}
+				$footerMetaHtml .= '<div class="ebpg-entry-meta-items">';
+				foreach($footerMeta as $meta) {
+					if ($meta != "avatar") {
+						$footerMetaHtml .= ${$meta};
+					}
+				}
+				$footerMetaHtml .= '</div>';
 			}
-			$footerMetaHtml .= '</div>';
 
 			$html .= sprintf('<article class="ebpg-grid-post ebpg-post-grid-column" data-id="%1$s">', $result->ID);
 			$html .= '<div class="ebpg-grid-post-holder">';
+			$wrapper_link_html = sprintf('<a class="ebpg-post-link-wrapper" href="%1$s"></a>', $result->guid);
+			if ($attributes["preset"] === "style-5") {
+				$html .= $wrapper_link_html;
+				$wrapper_link_html = "";
+			}
 
 			//Post Thumbnail
 			if ($attributes["showThumbnail"]) {
@@ -282,9 +296,10 @@ function render_block_eb_post_grid_block($attributes) {
 						'<div class="ebpg-entry-media">
 							<div class="ebpg-entry-thumbnail">
 								%1$s
+								%2$s
 							</div>
 						</div>',
-						$thumbnail
+						$wrapper_link_html, $thumbnail
 					);
 				}
 				else {

@@ -98,6 +98,9 @@ class EssentialBlocks
         if ($this->is_block_enabled('social')) {
             require_once ESSENTIAL_BLOCKS_DIR_PATH . '/blocks/social.php';
         }
+        if ($this->is_block_enabled('social')) {
+            require_once ESSENTIAL_BLOCKS_DIR_PATH . '/blocks/table-of-contents.php';
+        }
         if ($this->is_block_enabled('team_member')) {
             require_once ESSENTIAL_BLOCKS_DIR_PATH . '/blocks/team-member.php';
         }

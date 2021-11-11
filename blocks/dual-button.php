@@ -47,6 +47,13 @@ function dual_button_block_init() {
 		'render_callback' => function( $attributes, $content ) {
 			if( !is_admin() ) {
 				wp_enqueue_style('dual-button-block-style');
+				if (isset($attributes["connectorType"]) && $attributes["connectorType"] === "icon") {
+					wp_enqueue_style(
+						'eb-fontawesome-frontend',
+						plugins_url('assets/css/font-awesome5.css', dirname(__FILE__)),
+						array()
+					);
+				}
 			}
 		  	return $content;
 	  	}

@@ -6,7 +6,7 @@
  * Description: The Ultimate Blocks Library for WordPress Gutenberg editor.
  * Author: WPDeveloper
  * Author URI: https://wpdeveloper.net
- * Version: 3.0.3
+ * Version: 3.0.4
  * License: GPL3+
  * License URI: http://www.gnu.org/licenses/gpl-3.0.txt
  * Text Domain: essential-blocks
@@ -17,7 +17,7 @@ if (!defined('ABSPATH')) {
     exit;
 }
 // Define things
-define('ESSENTIAL_BLOCKS_VERSION', '3.0.3');
+define('ESSENTIAL_BLOCKS_VERSION', '3.0.4');
 define('ESSENTIAL_BLOCKS_DIR_PATH', plugin_dir_path(__FILE__));
 define('ESSENTIAL_BLOCKS_ADMIN_URL', plugin_dir_url(__FILE__));
 define('ESSENTIAL_BLOCKS_FILE', __FILE__);

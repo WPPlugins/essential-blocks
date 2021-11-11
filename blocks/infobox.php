@@ -36,18 +36,19 @@ function infobox_block_init()
 	);
 
 	/* Common Styles */
+	$style_css = 'infobox/style.css';
 	wp_register_style(
 		'infobox-block-style',
-		ESSENTIAL_BLOCKS_ADMIN_URL . 'blocks/infobox/style.css',
+		plugins_url($style_css, __FILE__),
 		array(),
-		ESSENTIAL_BLOCKS_VERSION
+		filemtime($dir . "/" . $style_css)
 	);
 
 	register_block_type('essential-blocks/infobox', array(
 		'editor_script' => 'infobox-block-editor',
 		'editor_style'  => 'infobox-block-style',
-		'render_callback' => function( $attributes, $content ) {
-			if( !is_admin() ) {
+		'render_callback' => function ($attributes, $content) {
+			if (!is_admin()) {
 				wp_enqueue_style('infobox-block-style');
 				wp_enqueue_style(
 					'eb-fontawesome-frontend',
@@ -55,8 +56,8 @@ function infobox_block_init()
 					array()
 				);
 			}
-		  	return $content;
-	  	}
+			return $content;
+		}
 	));
 }
 add_action('init', 'infobox_block_init');

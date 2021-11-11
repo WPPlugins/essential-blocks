@@ -3,7 +3,7 @@ Contributors: wpdevteam, re_enter_rupok, asif2bd, rahat89, priyomukul, hztyfoon,
 Tags: gutenberg, blocks, editor, gutenberg blocks, visual editor, page builder
 Requires at least: 5.6
 Tested up to: 5.8
-Stable tag: 3.0.3
+Stable tag: 3.0.4
 License: GPLv3
 License URI: https://opensource.org/licenses/GPL-3.0
 
@@ -83,6 +83,21 @@ Or rate us on [WordPress](https://wordpress.org/support/plugin/essential-blocks/
 
 
 == Changelog ==
+
+= 3.0.4 - 11/11/2021 =
+- Added: Table Of Content Block
+- Added: Toggle Content block responsive options for button height, width and heading space.
+- Added: Block supports (i.e. align: ["wide", "full"]) for almost all blocks except Flipbox and advanced heading
+- Added: Overflow option for column block
+- Added: 2 More Preset Design in Post Grid Block
+- Added: Testimonial Block quote icon size, content position and spacing controls
+- Added: Button block transition effect control
+- Added: Dual Button gradiant background and transition control
+- Fixed: Block's not being able to drag and drop inside the column
+- Fixed: Column's width changing drag control improved
+- Fixed: Progress Bar Block bar fillup issue and text overlap issue with the circle
+- Improved: Row's gap won't reduce container's max-width anymore
+
 
 = 3.0.3 - 27/10/2021 =
 - Fixed: Parallax Slider, Advanced Heading, Image Gallery and Flipbox error resolved
@@ -274,4 +289,4 @@ Initial stable release
 
 == Upgrade Notice ==
 
-[Minor Update] Bugfix and stability
+[Minor Update] New block, Bugfix and stability
