@@ -24,11 +24,12 @@ function parallax_slider_block_init() {
 		'parallax-slider-block-editor',
 		plugins_url( $index_js, __FILE__ ),
 		array(
-			'wp-blocks',
-			'wp-i18n',
-			'wp-element',
-			'wp-editor',
-			'wp-block-editor',
+			// 'wp-blocks',
+			// 'wp-i18n',
+			// 'wp-element',
+			// 'wp-editor',
+			// 'wp-block-editor',
+			'essential-blocks-controls-util'
 		),
 		filemtime( $dir . "/" . $index_js)
 	);
@@ -45,7 +46,7 @@ function parallax_slider_block_init() {
 	wp_register_script(
 		'essential-blocks-parallax-slider-frontend',
 		ESSENTIAL_BLOCKS_ADMIN_URL . 'blocks/parallax-slider/frontend/index.js',
-		array( "jquery","wp-editor"),
+		array( ),
 		ESSENTIAL_BLOCKS_VERSION,
 		true
 	);

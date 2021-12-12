@@ -24,11 +24,12 @@ function progress_bar_block_init() {
 		'progress-bar-block-editor',
 		plugins_url( $index_js, __FILE__ ),
 		array(
-			'wp-blocks',
-			'wp-i18n',
-			'wp-element',
-			'wp-editor',
-			'wp-block-editor',
+			// 'wp-blocks',
+			// 'wp-i18n',
+			// 'wp-element',
+			// 'wp-editor',
+			// 'wp-block-editor',
+			'essential-blocks-controls-util'
 		),
 		filemtime( $dir . "/" . $index_js)
 	);
@@ -45,7 +46,7 @@ function progress_bar_block_init() {
 	wp_register_script(
 		'essential-blocks-progress-bar-js',
 		ESSENTIAL_BLOCKS_ADMIN_URL . 'blocks/progress-bar/assets/js/progress-bars.js',
-		array( "jquery","wp-editor"),
+		array( ),
 		ESSENTIAL_BLOCKS_VERSION,
 		true
 	);

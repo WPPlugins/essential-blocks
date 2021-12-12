@@ -185,7 +185,7 @@ class EssentialAdmin
             wp_enqueue_script(
                 'essential-blocks-category-icon',
                 ESSENTIAL_BLOCKS_ADMIN_URL . 'lib/update-category-icon/index.js',
-                array(),
+                array('wp-blocks'),
                 ESSENTIAL_BLOCKS_VERSION,
                 true
             );
@@ -236,7 +236,7 @@ class EssentialAdmin
             wp_enqueue_script(
                 'fslightbox-js',
                 ESSENTIAL_BLOCKS_ADMIN_URL . 'assets/js/fslightbox.min.js',
-                array(),
+                array('jquery'),
                 ESSENTIAL_BLOCKS_VERSION,
                 true
             );
@@ -244,7 +244,7 @@ class EssentialAdmin
             wp_enqueue_script(
                 'essential-blocks-masonry',
                 ESSENTIAL_BLOCKS_ADMIN_URL . 'assets/js/masonry.min.js',
-                array(),
+                array('jquery'),
                 ESSENTIAL_BLOCKS_VERSION,
                 true
             );
@@ -252,7 +252,7 @@ class EssentialAdmin
             wp_enqueue_script(
                 'essential-blocks-typedjs',
                 ESSENTIAL_BLOCKS_ADMIN_URL . 'assets/js/typed.min.js',
-                array(),
+                array('jquery'),
                 ESSENTIAL_BLOCKS_VERSION,
                 true
             );
@@ -260,7 +260,25 @@ class EssentialAdmin
             wp_enqueue_script(
                 'essential-blocks-slickjs',
                 ESSENTIAL_BLOCKS_ADMIN_URL . 'assets/js/slick.min.js',
-                array(),
+                array('jquery'),
+                ESSENTIAL_BLOCKS_VERSION,
+                true
+            );
+
+            wp_register_script(
+                "essential-blocks-controls-util",
+                ESSENTIAL_BLOCKS_ADMIN_URL . 'admin/block-controls/index.js',
+                array(
+                    'wp-i18n',
+                    'wp-element',
+                    'wp-hooks',
+                    'wp-util',
+                    'wp-components',
+                    'wp-blocks',
+                    'wp-editor',
+                    'wp-block-editor',
+                    $this->plugin_name . '-blocks-localize',
+                ),
                 ESSENTIAL_BLOCKS_VERSION,
                 true
             );
@@ -277,7 +295,7 @@ class EssentialAdmin
 
     public function filter_blocks($block)
     {
-        return $block['visibility'];
+        return isset($block['visibility']) ? $block['visibility'] : false;
     }
 
     public function enabled_blocks()
@@ -376,7 +394,7 @@ class EssentialAdmin
                 'visibility' => 'true',
             ],
             'social' => [
-                'label' => __('Social', 'eb'),
+                'label' => __('Social Icons', 'eb'),
                 'value' => 'social',
                 'visibility' => 'true',
             ],
@@ -413,6 +431,21 @@ class EssentialAdmin
             'post_grid' => [
                 'label' => __('Post Grid', 'eb'),
                 'value' => 'post_grid',
+                'visibility' => 'true',
+            ],
+            'feature_list' => [
+                'label' => __('Feature List', 'eb'),
+                'value' => 'feature_list',
+                'visibility' => 'true',
+            ],
+            'row' => [
+                'label' => __('Row', 'eb'),
+                'value' => 'row',
+                'visibility' => 'true',
+            ],
+            'table_of_contents' => [
+                'label' => __('Table Of Contents', 'eb'),
+                'value' => 'table_of_contents',
                 'visibility' => 'true',
             ],
         ];
@@ -457,11 +490,11 @@ class EssentialAdmin
     }
 
     /**
-     * eb_is_edit_page 
+     * eb_is_edit_page
      * function to check if the current page is a post edit page
-     * 
+     *
      * @author Ohad Raz <admin@bainternet.info>
-     * 
+     *
      * @param  string  $new_edit what page to check for accepts new - new post page ,edit - edit post page, null for either
      * @return boolean
      */

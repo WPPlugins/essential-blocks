@@ -27,8 +27,3 @@ registerBlockType( 'essential-blocks/toggle-content', { title: __( 'Toggle Conte
 registerBlockType( 'essential-blocks/typing-text', { title: __( 'Typing Text', 'essential-blocks' ) } );
 registerBlockType( 'essential-blocks/wrapper', { title: __( 'Wrapper', 'essential-blocks' ) } );
 registerBlockType( 'essential-blocks/post-grid', { title: __( 'Post Grid', 'essential-blocks' ) } );
-registerBlockType( 'essential-blocks/slider', { title: __( 'Slider', 'essential-blocks' ) } );
-registerBlockType( 'essential-blocks/advanced-heading', { title: __( 'Advanced Heading', 'essential-blocks' ) } );
-registerBlockType( 'essential-blocks/row', { title: __( 'Row', 'essential-blocks' ) } );
-registerBlockType( 'essential-blocks/social', { title: __( 'Social Icons', 'essential-blocks' ) } );
-registerBlockType( 'essential-blocks/table-of-contents', { title: __( 'Table Of Contents', 'essential-blocks' ) } );

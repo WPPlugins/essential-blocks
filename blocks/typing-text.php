@@ -1,4 +1,5 @@
 <?php
+
 /**
  * Functions to register client-side assets (scripts and stylesheets) for the
  * Gutenberg block.
@@ -12,25 +13,27 @@
  *
  * @see https://wordpress.org/gutenberg/handbook/designers-developers/developers/tutorials/block-tutorial/applying-styles-with-stylesheets/
  */
-function typing_text_block_init() {
+function typing_text_block_init()
+{
 	// Skip block registration if Gutenberg is not enabled/merged.
-	if ( ! function_exists( 'register_block_type' ) ) {
+	if (!function_exists('register_block_type')) {
 		return;
 	}
-	$dir = dirname( __FILE__ );
+	$dir = dirname(__FILE__);
 
 	$index_js = 'typing-text/index.js';
 	wp_register_script(
 		'typing-text-block-editor',
-		plugins_url( $index_js, __FILE__ ),
+		plugins_url($index_js, __FILE__),
 		array(
-			'wp-blocks',
-			'wp-i18n',
-			'wp-element',
-			'wp-editor',
-			'wp-block-editor',
+			// 'wp-blocks',
+			// 'wp-i18n',
+			// 'wp-element',
+			// 'wp-editor',
+			// 'wp-block-editor',
+			'essential-blocks-controls-util'
 		),
-		filemtime( $dir . "/" . $index_js)
+		filemtime($dir . "/" . $index_js)
 	);
 
 	/* Common Styles */
@@ -45,27 +48,27 @@ function typing_text_block_init() {
 	wp_register_script(
 		'essential-blocks-typing-text-frontend',
 		ESSENTIAL_BLOCKS_ADMIN_URL . 'blocks/typing-text/frontend.js',
-		array( "jquery","wp-editor"),
+		array('jquery'),
 		ESSENTIAL_BLOCKS_VERSION,
 		true
 	);
 
-	register_block_type( 'essential-blocks/typing-text', array(
+	register_block_type('essential-blocks/typing-text', array(
 		'editor_script' => 'typing-text-block-editor',
 		'editor_style'  => 'typing-text-block-style',
-		'render_callback' => function( $attributes, $content ) {
-			if( !is_admin() ) {
+		'render_callback' => function ($attributes, $content) {
+			if (!is_admin()) {
 				wp_enqueue_script('essential-blocks-typing-text-frontend');
 				wp_enqueue_style('typing-text-block-style');
 				wp_enqueue_script(
 					'essential-blocks-typedjs',
 					plugins_url("assets/js/typed.min.js", dirname(__FILE__)),
-					array("jquery", "wp-editor"),
+					array("jquery"),
 					true
 				);
 			}
-		  	return $content;
-	  	}
-	) );
+			return $content;
+		}
+	));
 }
-add_action( 'init', 'typing_text_block_init' );
+add_action('init', 'typing_text_block_init');

@@ -27,7 +27,7 @@ function accordion_block_init()
 		'accordion-block-style',
 		ESSENTIAL_BLOCKS_ADMIN_URL . 'blocks/accordion/style.css',
 		array(),
-		filemtime($dir. "/" . $styleCss)
+		filemtime($dir . "/" . $styleCss)
 	);
 
 	//  Frontend Script
@@ -35,8 +35,8 @@ function accordion_block_init()
 	wp_register_script(
 		'essential-blocks-accordion-frontend',
 		ESSENTIAL_BLOCKS_ADMIN_URL . 'blocks/accordion/frontend/index.js',
-		array("jquery", "wp-editor"),
-		filemtime($dir ."/" . $frontEnd_js),
+		array(),
+		filemtime($dir . "/" . $frontEnd_js),
 		true
 	);
 
@@ -45,11 +45,12 @@ function accordion_block_init()
 		'accordion-block-editor',
 		plugins_url($index_js, __FILE__),
 		array(
-			'wp-blocks',
-			'wp-i18n',
-			'wp-element',
-			'wp-editor',
-			'wp-block-editor',
+			// 'wp-blocks',
+			// 'wp-i18n',
+			// 'wp-element',
+			// 'wp-editor',
+			// 'wp-block-editor',
+			'essential-blocks-controls-util'
 		),
 		filemtime($dir . "/" . $index_js)
 	);

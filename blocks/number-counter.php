@@ -21,11 +21,12 @@ function counter_block_init()
 		'number-counter-block-editor',
 		plugins_url($index_js, __FILE__),
 		array(
-			'wp-blocks',
-			'wp-i18n',
-			'wp-element',
-			'wp-editor',
-			'wp-block-editor',
+			// 'wp-blocks',
+			// 'wp-i18n',
+			// 'wp-element',
+			// 'wp-editor',
+			// 'wp-block-editor',
+			'essential-blocks-controls-util'
 		),
 		filemtime($dir . "/" . $index_js)
 	);
@@ -34,7 +35,7 @@ function counter_block_init()
 	wp_register_script(
 		'essential-blocks-number-counter-frontend',
 		ESSENTIAL_BLOCKS_ADMIN_URL . 'blocks/number-counter/frontend/index.js',
-		array( "wp-editor"),
+		array(),
 		ESSENTIAL_BLOCKS_VERSION,
 		true
 	);
@@ -44,6 +45,11 @@ function counter_block_init()
 		'render_callback' => function ($attributes, $content) {
 			if (!is_admin()) {
 				wp_enqueue_script('essential-blocks-number-counter-frontend');
+				wp_enqueue_style(
+					'eb-fontawesome-frontend',
+					plugins_url('assets/css/font-awesome5.css', dirname(__FILE__)),
+					array()
+				);
 			}
 			return $content;
 		}

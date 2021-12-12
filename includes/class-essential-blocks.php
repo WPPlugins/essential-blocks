@@ -29,11 +29,14 @@ class EssentialBlocks
         $this->load_block_dependencies();
         // Load Admin Panel
         new EssentialAdmin('essensial-blocks', ESSENTIAL_BLOCKS_VERSION);
+        // load Admin Block Localize JS
+        new EssentialAdminBlocksLocalize('essensial-blocks');
     }
 
     private function load_admin_dependencies()
     {
         require_once ESSENTIAL_BLOCKS_DIR_PATH . '/includes/essential-admin.php';
+        require_once ESSENTIAL_BLOCKS_DIR_PATH . '/includes/class-essential-block-localize.php';
     }
     private function load_block_dependencies()
     {
@@ -83,7 +86,7 @@ class EssentialBlocks
         if ($this->is_block_enabled('row')) {
             require_once ESSENTIAL_BLOCKS_DIR_PATH . '/blocks/row.php';
         }
-        if ($this->is_block_enabled('column')) {
+        if ($this->is_block_enabled('row')) {
             require_once ESSENTIAL_BLOCKS_DIR_PATH . '/blocks/column.php';
         }
         if ($this->is_block_enabled('parallax_slider')) {
@@ -98,7 +101,7 @@ class EssentialBlocks
         if ($this->is_block_enabled('social')) {
             require_once ESSENTIAL_BLOCKS_DIR_PATH . '/blocks/social.php';
         }
-        if ($this->is_block_enabled('social')) {
+        if ($this->is_block_enabled('table_of_contents')) {
             require_once ESSENTIAL_BLOCKS_DIR_PATH . '/blocks/table-of-contents.php';
         }
         if ($this->is_block_enabled('team_member')) {
@@ -121,6 +124,9 @@ class EssentialBlocks
         }
         if ($this->is_block_enabled('toggle_content')) {
             require_once ESSENTIAL_BLOCKS_DIR_PATH . '/blocks/toggle-content.php';
+        }
+        if ($this->is_block_enabled('feature_list')) {
+            require_once ESSENTIAL_BLOCKS_DIR_PATH . '/blocks/feature-list.php';
         }
 
         require_once ESSENTIAL_BLOCKS_DIR_PATH . '/includes/category.php';

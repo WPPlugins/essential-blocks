@@ -26,11 +26,12 @@ function table_of_contents_block_init()
 		'table-of-contents-block-editor',
 		plugins_url($index_js, __FILE__),
 		array(
-			'wp-blocks',
-			'wp-i18n',
-			'wp-element',
-			'wp-editor',
-			'wp-block-editor',
+			// 'wp-blocks',
+			// 'wp-i18n',
+			// 'wp-element',
+			// 'wp-editor',
+			// 'wp-block-editor',
+			'essential-blocks-controls-util'
 		),
 		filemtime($dir . "/" . $index_js)
 	);
@@ -46,7 +47,7 @@ function table_of_contents_block_init()
 
 	/* Frontend Script */
 	$frontEnd_js = 'table-of-contents/frontend/index.js';
-	wp_enqueue_script(
+	wp_register_script(
 		'essential-blocks-table-of-contents-block-frontend',
 		plugins_url($frontEnd_js, __FILE__),
 		array(),
@@ -56,8 +57,8 @@ function table_of_contents_block_init()
 
 	register_block_type('essential-blocks/table-of-contents', array(
 		'editor_script' => 'table-of-contents-block-editor',
-		'style' 		=> 'essential-blocks-table-of-contents-block-style',
-		// 'editor_style' 	=> 'essential-blocks-table-of-contents-block-style',
+		// 'style' 		=> 'essential-blocks-table-of-contents-block-style',
+		'editor_style' 	=> 'essential-blocks-table-of-contents-block-style',
 
 		// 
 		// for some reason render_callback is not working :( 
@@ -67,8 +68,8 @@ function table_of_contents_block_init()
 		'render_callback' => function ($attributes, $content) {
 			if (!is_admin()) {
 				// die("died here inside render callback");
-				// wp_enqueue_script('essential-blocks-table-of-contents-block-frontend');
-				// wp_enqueue_style('essential-blocks-table-of-contents-block-style');
+				wp_enqueue_script('essential-blocks-table-of-contents-block-frontend');
+				wp_enqueue_style('essential-blocks-table-of-contents-block-style');
 			}
 			return $content;
 		}

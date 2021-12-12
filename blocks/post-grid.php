@@ -26,11 +26,12 @@ function post_grid_block_init() {
 		'post-grid-block-editor',
 		plugins_url( $index_js, __FILE__ ),
 		array(
-			'wp-blocks',
-			'wp-i18n',
-			'wp-element',
-			'wp-block-editor',
+			// 'wp-blocks',
+			// 'wp-i18n',
+			// 'wp-element',
+			// 'wp-block-editor',
 			'wp-api-fetch',
+			'essential-blocks-controls-util'
 		),
 		ESSENTIAL_BLOCKS_VERSION
 	);

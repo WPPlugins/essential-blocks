@@ -24,11 +24,12 @@ function advanced_heading_block_init() {
 		'advanced-heading-block-editor',
 		plugins_url( $index_js, __FILE__ ),
 		array(
-			'wp-blocks',
-			'wp-i18n',
-			'wp-element',
-			'wp-editor',
-			'wp-block-editor',
+			// 'wp-blocks',
+			// 'wp-i18n',
+			// 'wp-element',
+			// 'wp-editor',
+			// 'wp-block-editor',
+			'essential-blocks-controls-util'
 		),
 		filemtime( $dir . "/" . $index_js)
 	);

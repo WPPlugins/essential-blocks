@@ -26,11 +26,12 @@ function toggle_content_block_init()
 		'toggle-content-block-editor',
 		plugins_url($index_js, __FILE__),
 		array(
-			'wp-blocks',
-			'wp-i18n',
-			'wp-element',
-			'wp-editor',
-			'wp-block-editor',
+			// 'wp-blocks',
+			// 'wp-i18n',
+			// 'wp-element',
+			// 'wp-editor',
+			// 'wp-block-editor',
+			'essential-blocks-controls-util'
 		),
 		filemtime($dir . "/" . $index_js)
 	);
@@ -41,7 +42,7 @@ function toggle_content_block_init()
 		'toggle-content-block-style',
 		ESSENTIAL_BLOCKS_ADMIN_URL . 'blocks/toggle-content/style.css',
 		array(),
-		filemtime($dir. "/" . $style_css)
+		filemtime($dir . "/" . $style_css)
 	);
 
 	/* Frontend Script */
@@ -49,7 +50,7 @@ function toggle_content_block_init()
 	wp_register_script(
 		'essential-blocks-toggle-content-frontend',
 		ESSENTIAL_BLOCKS_ADMIN_URL . 'blocks/toggle-content/frontend/index.js',
-		array("wp-editor", "jquery"),
+		array(),
 		filemtime($dir . "/" . $frontEnd_js),
 		true
 	);

@@ -24,11 +24,12 @@ function image_gallery_block_init() {
 		'image-gallery-block-editor',
 		plugins_url( $index_js, __FILE__ ),
 		array(
-			'wp-blocks',
-			'wp-i18n',
-			'wp-element',
-			'wp-editor',
-			'wp-block-editor',
+			// 'wp-blocks',
+			// 'wp-i18n',
+			// 'wp-element',
+			// 'wp-editor',
+			// 'wp-block-editor',
+			'essential-blocks-controls-util'
 		),
 		filemtime( $dir . "/" . $index_js )
 	);
@@ -46,20 +47,29 @@ function image_gallery_block_init() {
 		'editor_style'  => 'image-gallery-block-style',
 		'render_callback' => function( $attributes, $content ) {
 			if( !is_admin() ) {
-				wp_enqueue_style('image-gallery-block-style');
-				wp_enqueue_style(
-					'fslightbox-style',
-					plugins_url('assets/css/fslightbox.min.css', dirname(__FILE__)),
-					array()
-				);
+				$disableLightBox = false;
+				if (isset($attributes["disableLightBox"]) && $attributes["disableLightBox"] == true) {
+					$disableLightBox = true;
+				}
 
-				wp_enqueue_script(
-					'fslightbox-js',
-					plugins_url("assets/js/fslightbox.min.js", dirname(__FILE__)),
-					array("wp-editor"),
-					true,
-					true
-				);
+				wp_enqueue_style('image-gallery-block-style');
+				//Load Lighbox Resource if Lightbox isn't disbaled
+				if (!$disableLightBox) {
+					wp_enqueue_style(
+						'fslightbox-style',
+						plugins_url('assets/css/fslightbox.min.css', dirname(__FILE__)),
+						array()
+					);
+	
+					wp_enqueue_script(
+						'fslightbox-js',
+						plugins_url("assets/js/fslightbox.min.js", dirname(__FILE__)),
+						array('jquery'),
+						true,
+						true
+					);
+				}
+				
 			}
 		  	return $content;
 	  	}

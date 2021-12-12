@@ -26,11 +26,12 @@ function infobox_block_init()
 		'infobox-block-editor',
 		plugins_url($index_js, __FILE__),
 		array(
-			'wp-blocks',
-			'wp-i18n',
-			'wp-element',
-			'wp-editor',
-			'wp-block-editor',
+			// 'wp-blocks',
+			// 'wp-i18n',
+			// 'wp-element',
+			// 'wp-editor',
+			// 'wp-block-editor',
+			'essential-blocks-controls-util'
 		),
 		filemtime($dir . "/" . $index_js)
 	);
@@ -53,6 +54,12 @@ function infobox_block_init()
 				wp_enqueue_style(
 					'eb-fontawesome-frontend',
 					plugins_url('assets/css/font-awesome5.css', dirname(__FILE__)),
+					array()
+				);
+
+				wp_enqueue_style(
+					'essential-blocks-hover-css',
+					plugins_url('assets/css/hover-min.css', dirname(__FILE__)),
 					array()
 				);
 			}

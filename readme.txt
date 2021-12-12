@@ -3,7 +3,7 @@ Contributors: wpdevteam, re_enter_rupok, asif2bd, rahat89, priyomukul, hztyfoon,
 Tags: gutenberg, blocks, editor, gutenberg blocks, visual editor, page builder
 Requires at least: 5.6
 Tested up to: 5.8
-Stable tag: 3.0.4
+Stable tag: 3.1.0
 License: GPLv3
 License URI: https://opensource.org/licenses/GPL-3.0
 
@@ -83,6 +83,17 @@ Or rate us on [WordPress](https://wordpress.org/support/plugin/essential-blocks/
 
 
 == Changelog ==
+
+= 3.1.0 - 12/12/2021 =
+- Added: New Block - Featured List
+- Improved: Google Font Library updated with 1000+ free fonts
+- Improved: Optimized code to reduce plugin size
+- Fixed: Reset Button not reset to default issues
+- Fixed: Hover color issue, transition animation issue on overlay preset in Team Member Block
+- Fixed: Shadow cropped in Row/Column block issue
+- Added: LightBox on/off option in Image Gallery Block
+- Added: Icon/Image option, Alignment Option, New Layout added in Number Counter Block
+- Added: Options to control overlay contents for Preset 2 & 3 in Team Member Block
 
 = 3.0.4 - 11/11/2021 =
 - Added: Table Of Content Block

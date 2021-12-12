@@ -26,11 +26,12 @@ function countdown_block_init()
 		'countdown-block-editor',
 		plugins_url($index_js, __FILE__),
 		array(
-			'wp-blocks',
-			'wp-i18n',
-			'wp-element',
-			'wp-editor',
-			'wp-block-editor',
+			// 'wp-blocks',
+			// 'wp-i18n',
+			// 'wp-element',
+			// 'wp-editor',
+			// 'wp-block-editor',
+			'essential-blocks-controls-util'
 		),
 		filemtime($dir . "/" . $index_js)
 	);
@@ -39,7 +40,7 @@ function countdown_block_init()
 	wp_register_script(
 		'essential-blocks-countdown-block-frontend',
 		ESSENTIAL_BLOCKS_ADMIN_URL . 'blocks/countdown/frontend/index.js',
-		array( "wp-editor"),
+		array(),
 		ESSENTIAL_BLOCKS_VERSION,
 		true
 	);
