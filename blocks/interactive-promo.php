@@ -34,7 +34,7 @@ function interactive_promo_block_init() {
 		filemtime( $dir . "/" . $index_js)
 	);
 
-	register_block_type( 'essential-blocks/interactive-promo', array(
+	register_block_type( $dir . "/interactive-promo", array(
 		'editor_script' => 'interactive-promo-block-editor',
 		'render_callback' => function( $attributes, $content ) {
 			if( !is_admin() ) {

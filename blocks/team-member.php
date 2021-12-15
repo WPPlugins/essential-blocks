@@ -36,7 +36,7 @@ function team_member_block_init()
 		filemtime($dir . "/" . $index_js)
 	);
 
-	register_block_type('essential-blocks/team-member', array(
+	register_block_type($dir . "/team-member", array(
 		'editor_script' => 'team-member-block-editor',
 		'render_callback' => function ($attributes, $content) {
 			if (!is_admin()) {

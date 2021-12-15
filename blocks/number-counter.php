@@ -40,19 +40,22 @@ function counter_block_init()
 		true
 	);
 
-	register_block_type('essential-blocks/number-counter', array(
-		'editor_script' => 'number-counter-block-editor',
-		'render_callback' => function ($attributes, $content) {
-			if (!is_admin()) {
-				wp_enqueue_script('essential-blocks-number-counter-frontend');
-				wp_enqueue_style(
-					'eb-fontawesome-frontend',
-					plugins_url('assets/css/font-awesome5.css', dirname(__FILE__)),
-					array()
-				);
+	register_block_type(
+		$dir . "/number-counter",
+		array(
+			'editor_script' => 'number-counter-block-editor',
+			'render_callback' => function ($attributes, $content) {
+				if (!is_admin()) {
+					wp_enqueue_script('essential-blocks-number-counter-frontend');
+					wp_enqueue_style(
+						'eb-fontawesome-frontend',
+						plugins_url('assets/css/font-awesome5.css', dirname(__FILE__)),
+						array()
+					);
+				}
+				return $content;
 			}
-			return $content;
-		}
-	));
+		)
+	);
 }
 add_action('init', 'counter_block_init');

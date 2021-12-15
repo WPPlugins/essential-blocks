@@ -75,7 +75,7 @@ function instagram_feed_block_init()
   );
 
   register_block_type(
-    'essential-blocks/instagram-feed',
+    $dir . "/instagram-feed",
     array(
       'editor_script' => 'instagram-feed-block-editor',
       'editor_style'  => 'instagram-feed-block-style',

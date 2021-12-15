@@ -36,21 +36,21 @@ function image_comparison_block_init()
 		filemtime($dir . "/" . $index_js)
 	);
 
-	$editor_css = 'image-comparison/editor.css';
+	/*$editor_css = 'image-comparison/editor.css';
 	wp_register_style(
 		'image-comparison-block-editor',
 		plugins_url($editor_css, __FILE__),
 		array(),
 		filemtime($dir . "/" . $editor_css)
-	);
+	);*/
 
-	$style_css = 'image-comparison/style.css';
+	/*$style_css = 'image-comparison/style.css';
 	wp_register_style(
 		'image-comparison-block',
 		plugins_url($style_css, __FILE__),
 		array(),
 		filemtime($dir . "/" .$style_css)
-	);
+	);*/
 
 	$frontend_js = 'image-comparison/frontend/index.js';
 	wp_register_script(
@@ -60,9 +60,8 @@ function image_comparison_block_init()
 		true
 	);
 
-	register_block_type('essential-blocks/image-comparison', array(
+	register_block_type($dir . "/image-comparison", array(
 		'editor_script' => 'image-comparison-block-editor',
-		'editor_style'  => 'image-comparison-block-editor',
 		'render_callback' => function ($attributes, $content) {
 			if (!is_admin()) {
 				wp_enqueue_script('essential-blocks-image-comparison-frontend');

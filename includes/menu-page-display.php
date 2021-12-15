@@ -62,7 +62,7 @@ if (!defined('ABSPATH')) {
                                 </header>
                                 <div class="eb-admin-block-content">
                                     <p>Stuck with something? Get help from live chat or support ticket.</p>
-                                    <a href="https://wpdeveloper.net/support" class="button button-primary" target="_blank">Submit a Ticket</a>
+                                    <a href="https://wpdeveloper.com/support" class="button button-primary" target="_blank">Submit a Ticket</a>
                                 </div>
                             </div>
                             <div class="eb-admin-block eb-admin-block-community">

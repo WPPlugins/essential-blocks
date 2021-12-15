@@ -58,12 +58,12 @@
 	  if( $(this).attr('disabled') ) {
 		var premium_content = document.createElement("p");
 		var premium_anchor = document.createElement("a");
-			
-		premium_anchor.setAttribute( 'href', 'https://wpdeveloper.net/essential-blocks-pro' );
+
+		premium_anchor.setAttribute( 'href', 'https://wpdeveloper.com/essential-blocks-pro' );
 		premium_anchor.innerText = 'Premium';
 		premium_anchor.style.color = 'red';
 		premium_content.innerHTML = 'You need to upgrade to the <strong>'+ premium_anchor.outerHTML +' </strong> Version to use this feature';
-		
+
 		swal({
 			title     : "Opps...",
 			content   :  premium_content,

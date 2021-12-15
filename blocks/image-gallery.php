@@ -42,7 +42,7 @@ function image_gallery_block_init() {
 		ESSENTIAL_BLOCKS_VERSION
 	);
 
-	register_block_type( 'essential-blocks/image-gallery', array(
+	register_block_type($dir . "/image-gallery", array(
 		'editor_script' => 'image-gallery-block-editor',
 		'editor_style'  => 'image-gallery-block-style',
 		'render_callback' => function( $attributes, $content ) {

@@ -42,7 +42,7 @@ function pricing_table_block_init() {
 		ESSENTIAL_BLOCKS_VERSION
 	);
 
-	register_block_type( 'essential-blocks/pricing-table', array(
+	register_block_type( $dir . "/pricing-table", array(
 		'editor_script' => 'pricing-table-block-editor',
 		'editor_style'  => 'pricing-table-block-style',
 		'render_callback' => function( $attributes, $content ) {

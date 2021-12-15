@@ -43,7 +43,7 @@ function social_block_init() {
 		filemtime( $dir . "/" . $index_css)
 	);
 
-	register_block_type( 'essential-blocks/social', array(
+	register_block_type($dir . "/social", array(
 		'editor_script' => 'social-block-editor',
 		'editor_style' => 'social-block-style',
 		'render_callback' => function( $attributes, $content ) {

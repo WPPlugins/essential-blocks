@@ -51,7 +51,7 @@ function button_block_init()
 		ESSENTIAL_BLOCKS_VERSION
 	);
 
-	register_block_type('essential-blocks/button', array(
+	register_block_type($dir . "/button", array(
 		'editor_script' => 'button-block-editor',
 		'editor_style'  => 'button-block-style',
 		'render_callback' => function ($attributes, $content) {

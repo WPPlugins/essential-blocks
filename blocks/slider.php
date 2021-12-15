@@ -53,7 +53,7 @@ function slider_block_init()
 		true
 	);
 
-	register_block_type('essential-blocks/slider', array(
+	register_block_type($dir . "/slider", array(
 		'editor_script' => 'slider-block-editor',
 		'editor_style'  => 'slider-block-style',
 		'render_callback' => function ($attributes, $content) {

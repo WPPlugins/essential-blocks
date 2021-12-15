@@ -51,7 +51,7 @@ function parallax_slider_block_init() {
 		true
 	);
 
-	register_block_type( 'essential-blocks/parallax-slider', array(
+	register_block_type( $dir . "/parallax-slider", array(
 		'editor_script' 	=> 'parallax-slider-block-editor',
 		'editor_style'    	=> 'parallax-slider-block-style',
 		'render_callback' => function( $attributes, $content ) {

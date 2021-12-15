@@ -51,7 +51,7 @@ function progress_bar_block_init() {
 		true
 	);
 
-	register_block_type( 'essential-blocks/progress-bar', array(
+	register_block_type($dir . "/progress-bar", array(
 		'editor_script' => 'progress-bar-block-editor',
 		'editor_style'  => 'progress-bar-block-style',
 		'render_callback' => function( $attribs, $content ) {

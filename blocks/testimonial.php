@@ -42,7 +42,7 @@ function testimonial_block_init() {
 		ESSENTIAL_BLOCKS_VERSION
 	);
 
-	register_block_type( 'essential-blocks/testimonial', array(
+	register_block_type($dir . "/testimonial", array(
 		'editor_script' => 'testimonial-block-editor',
 		'editor_style'  => 'testimonial-block-style',
 		'render_callback' => function( $attributes, $content ) {

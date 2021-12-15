@@ -45,7 +45,7 @@ function countdown_block_init()
 		true
 	);
 
-	register_block_type('essential-blocks/countdown', array(
+	register_block_type($dir . "/countdown", array(
 		'editor_script' => 'countdown-block-editor',
 		'render_callback' => function ($attributes, $content) {
 			if (!is_admin()) {

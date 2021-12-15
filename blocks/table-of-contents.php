@@ -55,7 +55,7 @@ function table_of_contents_block_init()
 		true
 	);
 
-	register_block_type('essential-blocks/table-of-contents', array(
+	register_block_type($dir . "/table-of-contents", array(
 		'editor_script' => 'table-of-contents-block-editor',
 		// 'style' 		=> 'essential-blocks-table-of-contents-block-style',
 		'editor_style' 	=> 'essential-blocks-table-of-contents-block-style',

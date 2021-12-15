@@ -3,7 +3,7 @@ Contributors: wpdevteam, re_enter_rupok, asif2bd, rahat89, priyomukul, hztyfoon,
 Tags: gutenberg, blocks, editor, gutenberg blocks, visual editor, page builder
 Requires at least: 5.6
 Tested up to: 5.8
-Stable tag: 3.1.0
+Stable tag: 3.1.1
 License: GPLv3
 License URI: https://opensource.org/licenses/GPL-3.0
 
@@ -83,6 +83,12 @@ Or rate us on [WordPress](https://wordpress.org/support/plugin/essential-blocks/
 
 
 == Changelog ==
+
+= 3.1.1 - 15/12/2021 =
+- Added: ApiVersion 2 enabled for all blocks
+- Fixed: Row/Column block error when disabling 'full width' option
+- Fixed: Textdomain issues
+- Fixed: Removed unnecessary enqueue from image comparison
 
 = 3.1.0 - 12/12/2021 =
 - Added: New Block - Featured List
@@ -300,4 +306,4 @@ Initial stable release
 
 == Upgrade Notice ==
 
-[Minor Update] New block, Bugfix and stability
+[Minor Update] Bugfix and stability

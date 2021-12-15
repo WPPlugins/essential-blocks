@@ -45,7 +45,7 @@ function post_grid_block_init() {
 	);
 
 	register_block_type(
-		'essential-blocks/post-grid',
+		$dir . "/post-grid",
 		array (
 			'editor_script' => 'post-grid-block-editor',
 			'editor_style'  => 'post-grid-block-frontend-css',

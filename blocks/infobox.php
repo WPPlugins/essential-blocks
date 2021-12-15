@@ -45,7 +45,7 @@ function infobox_block_init()
 		filemtime($dir . "/" . $style_css)
 	);
 
-	register_block_type('essential-blocks/infobox', array(
+	register_block_type($dir . "/infobox", array(
 		'editor_script' => 'infobox-block-editor',
 		'editor_style'  => 'infobox-block-style',
 		'render_callback' => function ($attributes, $content) {

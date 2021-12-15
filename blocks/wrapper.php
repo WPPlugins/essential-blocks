@@ -36,7 +36,7 @@ function wrapper_block_init()
 		filemtime($dir . "/" . $index_js)
 	);
 
-	register_block_type('essential-blocks/wrapper', array(
+	register_block_type($dir . "/wrapper", array(
 		'editor_script' => 'wrapper-block-editor',
 	));
 }

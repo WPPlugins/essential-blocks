@@ -44,7 +44,7 @@ function feature_list_block_init()
 		ESSENTIAL_BLOCKS_VERSION
 	);
 
-	register_block_type('essential-blocks/feature-list', array(
+	register_block_type($dir . "/feature-list", array(
 		'editor_script' => 'feature-list-block-editor',
 		'editor_style'  => 'feature-list-block-style',
 		'render_callback' => function ($attributes, $content) {

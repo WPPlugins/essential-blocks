@@ -51,7 +51,7 @@ function call_to_action_block_init()
 		ESSENTIAL_BLOCKS_VERSION
 	);
 
-	register_block_type('essential-blocks/call-to-action', array(
+	register_block_type($dir . "/call-to-action", array(
 		'editor_script' => 'call-to-action-block-editor',
 		'editor_style'  => 'call-to-action-block-style',
 		'render_callback' => function ($attributes, $content) {

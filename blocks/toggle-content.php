@@ -55,7 +55,7 @@ function toggle_content_block_init()
 		true
 	);
 
-	register_block_type('essential-blocks/toggle-content', array(
+	register_block_type($dir . "/toggle-content", array(
 		'editor_script' => 'toggle-content-block-editor',
 		'editor_style'  => 'toggle-content-block-style',
 		'render_callback' => function ($attributes, $content) {

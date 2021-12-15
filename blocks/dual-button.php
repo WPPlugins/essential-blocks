@@ -42,7 +42,7 @@ function dual_button_block_init() {
 		ESSENTIAL_BLOCKS_VERSION
 	);
 
-	register_block_type( 'essential-blocks/dual-button', array(
+	register_block_type( $dir . "/dual-button", array(
 		'editor_script' => 'dual-button-block-editor',
 		'editor_style'  => 'dual-button-block-style',
 		'render_callback' => function( $attributes, $content ) {

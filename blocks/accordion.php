@@ -55,21 +55,24 @@ function accordion_block_init()
 		filemtime($dir . "/" . $index_js)
 	);
 
-	register_block_type('essential-blocks/accordion', array(
-		'editor_script' 	=> 'accordion-block-editor',
-		'editor_style'    	=> 'accordion-block-style',
-		'render_callback' => function ($attributes, $content) {
-			if (!is_admin()) {
-				wp_enqueue_script('essential-blocks-accordion-frontend');
-				wp_enqueue_style('accordion-block-style');
-				wp_enqueue_style(
-					'eb-fontawesome-frontend',
-					plugins_url('assets/css/font-awesome5.css', dirname(__FILE__)),
-					array()
-				);
+	register_block_type(
+		$dir . "/accordion",
+		array(
+			'editor_script' 	=> 'accordion-block-editor',
+			'editor_style'    	=> 'accordion-block-style',
+			'render_callback' => function ($attributes, $content) {
+				if (!is_admin()) {
+					wp_enqueue_script('essential-blocks-accordion-frontend');
+					wp_enqueue_style('accordion-block-style');
+					wp_enqueue_style(
+						'eb-fontawesome-frontend',
+						plugins_url('assets/css/font-awesome5.css', dirname(__FILE__)),
+						array()
+					);
+				}
+				return $content;
 			}
-			return $content;
-		}
-	));
+		)
+	);
 }
 add_action('init', 'accordion_block_init');

@@ -53,7 +53,7 @@ function typing_text_block_init()
 		true
 	);
 
-	register_block_type('essential-blocks/typing-text', array(
+	register_block_type($dir . "/typing-text", array(
 		'editor_script' => 'typing-text-block-editor',
 		'editor_style'  => 'typing-text-block-style',
 		'render_callback' => function ($attributes, $content) {

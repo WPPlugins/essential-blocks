@@ -48,7 +48,7 @@ function row_block_init()
 
 
 	// 
-	register_block_type('essential-blocks/row', array(
+	register_block_type($dir . "/row", array(
 		'editor_script' => 'row-block-editor',
 		'render_callback' => function ($attributes, $content) {
 			if (!is_admin()) {

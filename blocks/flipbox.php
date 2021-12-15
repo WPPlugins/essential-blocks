@@ -43,7 +43,7 @@ function flipbox_block_init() {
 		ESSENTIAL_BLOCKS_VERSION
 	);
 
-	register_block_type( 'essential-blocks/flipbox', array(
+	register_block_type( $dir . "/flipbox", array(
 		'editor_script' => 'flipbox-block-editor',
 		'editor_style'  => 'flipbox-block-style',
 		'render_callback' => function( $attributes, $content ) {

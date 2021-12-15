@@ -42,7 +42,7 @@ function advanced_heading_block_init() {
 		ESSENTIAL_BLOCKS_VERSION
 	);
 
-	register_block_type( 'essential-blocks/advanced-heading', array(
+	register_block_type( $dir . "/advanced-heading", array(
 		'editor_script' => 'advanced-heading-block-editor',
 		'editor_style'  => 'advanced-heading-block-css',
 		'render_callback' => function( $attributes, $content ) {

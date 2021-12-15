@@ -37,7 +37,7 @@ function column_block_init()
 	);
 
 
-	register_block_type('essential-blocks/column', array(
+	register_block_type($dir . "/column", array(
 		'editor_script' => 'column-block-editor',
 		// 'render_callback' => function ($attributes, $content) {
 		// 	if (!is_admin()) {

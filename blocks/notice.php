@@ -46,7 +46,7 @@ function notice_block_init()
 	);
 
 
-	register_block_type('essential-blocks/notice', array(
+	register_block_type($dir . "/notice", array(
 		'editor_script' => 'notice-block-editor',
 		'render_callback' => function ($attributes, $content) {
 			if (!is_admin()) {
