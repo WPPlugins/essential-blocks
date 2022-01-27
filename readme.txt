@@ -3,7 +3,7 @@ Contributors: wpdevteam, re_enter_rupok, asif2bd, rahat89, priyomukul, hztyfoon,
 Tags: gutenberg, blocks, editor, gutenberg blocks, visual editor, page builder
 Requires at least: 5.6
 Tested up to: 5.9
-Stable tag: 3.2.0
+Stable tag: 3.2.1
 License: GPLv3
 License URI: https://opensource.org/licenses/GPL-3.0
 
@@ -87,6 +87,10 @@ Or rate us on [WordPress](https://wordpress.org/support/plugin/essential-blocks/
 
 
 == Changelog ==
+
+= 3.2.1 - 27/01/2022 =
+- Fixed: Row/Column block error
+- Fixed: Issue from [WordPress.org](https://wordpress.org/support/topic/issue-with-wordpress-5-9-update/)
 
 = 3.2.0 - 26/01/2022 =
 - Added: New Block - Advanced Tab
