@@ -1,5 +1,6 @@
 {
-  "title": "Accordion block",
+  "$schema": "https://schemas.wp.org/trunk/block.json",
+  "title": "Accordion",
   "apiVersion": 2,
   "name": "essential-blocks/accordion",
   "category": "essential-blocks",
@@ -7,5 +8,6 @@
   "textdomain": "essential-blocks",
   "supports": {
     "align": ["wide", "full"]
-  }
+  },
+  "editorScript": "essential-blocks-editor-script"
 }

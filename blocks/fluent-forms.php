@@ -20,30 +20,39 @@ function fluent_form_block_init()
         return;
     }
     $dir = dirname(__FILE__);
-
     $fluent_form_version = defined('FLUENTFORM_VERSION') ? FLUENTFORM_VERSION : ESSENTIAL_BLOCKS_VERSION;
 
     wp_register_style(
-        'fluent-form-styles',
-        get_site_url(null, '/wp-content/plugins/', '') . 'fluentform/public/css/fluent-forms-public.css',
+        'fluent-form-styles-eb',
+        plugins_url() .'/fluentform/public/css/fluent-forms-public.css',
         array(),
         $fluent_form_version,
         'all'
     );
 
+    //For use editor-script
     wp_register_style(
-        'fluentform-public-default',
-        get_site_url(null, '/wp-content/plugins/', '') . 'fluentform/public/css/fluentform-public-default.css',
-        array('fluent-form-styles'),
+        'fluentform-public-default-eb',
+        plugins_url() . '/fluentform/public/css/fluentform-public-default.css',
+        array('fluent-form-styles-eb', ESSENTIAL_BLOCKS_NAME . '-editor-css'),
+        $fluent_form_version,
+        'all'
+    );
+
+    //For Frontend Only [Render Callback]
+    wp_register_style(
+        'fluentform-public-default-eb-frontend',
+        plugins_url() . '/fluentform/public/css/fluentform-public-default.css',
+        array('fluent-form-styles-eb'),
         $fluent_form_version,
         'all'
     );
 
     register_block_type(
-        $dir . "/fluent-forms",
+        EssentialBlocks::get_block_register_path("fluent-forms"),
         array(
             'editor_script' => 'essential-blocks-editor-script',
-            'editor_style' => 'fluentform-public-default',
+            'editor_style' => 'fluentform-public-default-eb',
             'render_callback' => 'essential_blocks_fluent_form_render_callback',
             'attributes' => array(
                 'blockId' => array(
@@ -63,6 +72,9 @@ function essential_blocks_fluent_form_render_callback($attributes)
 {
     if (!defined('FLUENTFORM')) return;
     if (!is_admin()) {
+        //Enqueues
+        wp_enqueue_style( 'fluent-form-styles-eb' );
+        wp_enqueue_style( 'fluentform-public-default-eb-frontend' );
 
         $blockId = isset($attributes['blockId']) ? $attributes['blockId'] : '';
         $formId = isset($attributes['formId']) ? $attributes['formId'] : '';

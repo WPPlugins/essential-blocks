@@ -24,7 +24,7 @@ function typing_text_block_init()
 	wp_register_script(
 		'essential-blocks-typing-text-frontend',
 		ESSENTIAL_BLOCKS_ADMIN_URL . 'blocks/typing-text/frontend/index.js',
-		array(),
+		array('jquery'),
 		EssentialAdmin::get_version(ESSENTIAL_BLOCKS_DIR_PATH . 'blocks/typing-text/frontend/index.js'),
 		true
 	);
@@ -33,7 +33,7 @@ function typing_text_block_init()
 		EssentialBlocks::get_block_register_path("typing-text"),
 		array(
 			'editor_script' => 'essential-blocks-editor-script',
-			'editor_style'  => 'essential-blocks-frontend-style',
+			'editor_style'    	=> ESSENTIAL_BLOCKS_NAME . '-editor-css',
 			'render_callback' => function ($attributes, $content) {
 				if (!is_admin()) {
 					wp_enqueue_script('essential-blocks-typing-text-frontend');

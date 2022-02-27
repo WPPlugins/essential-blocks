@@ -36,7 +36,7 @@ function essential_blocks_instagram_get_from_cache($suffix = '')
 function essential_blocks_instagram_render_callback(array $attributes)
 {
 	if (!is_admin()) {
-		wp_enqueue_style("instagram-feed-block-style");
+		wp_enqueue_style("essential-blocks-frontend-style");
 		wp_enqueue_script("essential-blocks-isotope");
 		wp_enqueue_script("essential-blocks-image-loaded");
 		wp_enqueue_script("essential-blocks-instagram-feed-block-script");

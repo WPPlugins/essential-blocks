@@ -55,7 +55,7 @@ function instagram_feed_block_init()
     EssentialBlocks::get_block_register_path("instagram-feed"),
     array(
       'editor_script' => 'essential-blocks-editor-script',
-      'editor_style'  => 'essential-blocks-frontend-style',
+			'editor_style'    	=> ESSENTIAL_BLOCKS_NAME . '-editor-css',
       'render_callback' => 'essential_blocks_instagram_render_callback',
       'attributes' => array(
         'blockId' => array(

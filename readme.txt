@@ -3,7 +3,7 @@ Contributors: wpdevteam, re_enter_rupok, asif2bd, rahat89, priyomukul, hztyfoon,
 Tags: gutenberg, blocks, editor, gutenberg blocks, visual editor, page builder
 Requires at least: 5.6
 Tested up to: 5.9
-Stable tag: 3.2.1
+Stable tag: 3.2.2
 License: GPLv3
 License URI: https://opensource.org/licenses/GPL-3.0
 
@@ -87,6 +87,17 @@ Or rate us on [WordPress](https://wordpress.org/support/plugin/essential-blocks/
 
 
 == Changelog ==
+
+= 3.2.2 - 27/02/2022 =
+- Added: Remove Icon option in Featured List
+- Added: Post Grid Container Shadow Option
+- Fixed: Post Grid Client Issue: Permalink Issue
+- Fixed: Row/Column Issue in WP 5.8 and column layout issue for responsive view
+- Fixed: Progress bar editor design issue
+- Fixed: Dual Button link issue
+- Fixed: Flipbox Unnecessary height on editor responsive mode issue
+- Fixed: Featured List title border and icon show/hide issue
+- Improved: Code Structure and fixed minor warnings
 
 = 3.2.1 - 27/01/2022 =
 - Fixed: Row/Column block error

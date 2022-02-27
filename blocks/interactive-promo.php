@@ -24,6 +24,7 @@ function interactive_promo_block_init()
 		EssentialBlocks::get_block_register_path("interactive-promo"),
 		array(
 			'editor_script' => 'essential-blocks-editor-script',
+			'editor_style'    	=> ESSENTIAL_BLOCKS_NAME . '-editor-css',
 			'render_callback' => function ($attributes, $content) {
 				if (!is_admin()) {
 					wp_enqueue_style(

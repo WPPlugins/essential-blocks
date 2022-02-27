@@ -38,7 +38,7 @@ function post_grid_block_init()
 		EssentialBlocks::get_block_register_path("post-grid"),
 		array(
 			'editor_script' => 'essential-blocks-editor-script',
-			'editor_style'  => 'essential-blocks-frontend-style', 
+			'editor_style'    	=> ESSENTIAL_BLOCKS_NAME . '-editor-css',
 			'render_callback' => 'render_block_eb_post_grid_block',
 		)
 	);
@@ -151,7 +151,7 @@ if (!function_exists('render_block_eb_post_grid_block')) {
 			if (count($query) > 0) {
 				$pagination = $attributes["loadMoreOptions"];
 				if (isset($pagination['totalPosts']) && (int)$pagination['totalPosts'] > (int)$queryData['per_page']) {
-					if ( is_array($pagination) && isset($pagination['enableMorePosts']) && $pagination['enableMorePosts']) {
+					if (is_array($pagination) && isset($pagination['enableMorePosts']) && $pagination['enableMorePosts']) {
 						$html .= '<div class="ebpg-pagination">';
 
 						if ($pagination['loadMoreType'] === '1') {
@@ -417,7 +417,7 @@ if (!function_exists('eb_post_grid_markup')) {
 
 			$html .= sprintf('<article class="ebpg-grid-post ebpg-post-grid-column" data-id="%1$s">', $result->ID);
 			$html .= '<div class="ebpg-grid-post-holder">';
-			$wrapper_link_html = sprintf('<a class="ebpg-post-link-wrapper" href="%1$s"></a>', $result->guid);
+			$wrapper_link_html = sprintf('<a class="ebpg-post-link-wrapper" href="%1$s"></a>', get_permalink($result->ID));
 			if ($attributes["preset"] === "style-5") {
 				$html .= $wrapper_link_html;
 				$wrapper_link_html = "";
@@ -462,7 +462,7 @@ if (!function_exists('eb_post_grid_markup')) {
 					</%1$s>
 				</header>',
 					$attributes["titleTag"],
-					$result->guid,
+					get_permalink($result->ID),
 					$ebpg_title
 				);
 			}
@@ -502,7 +502,7 @@ if (!function_exists('eb_post_grid_markup')) {
 					'<div class="ebpg-readmore-btn">
 					<a href="%1$s">%2$s</a>
 				</div>',
-					$result->guid,
+					get_permalink($result->ID),
 					$attributes["readmoreText"]
 				);
 			}

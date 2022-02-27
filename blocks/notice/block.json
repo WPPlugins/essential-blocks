@@ -1,4 +1,5 @@
 {
+  "$schema": "https://schemas.wp.org/trunk/block.json",
   "title": "Notice",
   "name": "essential-blocks/notice",
   "category": "essential-blocks",
@@ -7,5 +8,6 @@
   "textdomain": "essential-blocks",
   "supports": {
     "align": ["wide", "full"]
-  }
+  },
+  "editorScript": "essential-blocks-editor-script"
 }

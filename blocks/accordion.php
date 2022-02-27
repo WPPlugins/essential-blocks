@@ -38,7 +38,7 @@ function accordion_block_init()
 		EssentialBlocks::get_block_register_path("accordion"),
 		array(
 			'editor_script' 	=> 'essential-blocks-editor-script',
-			'editor_style'    	=> 'essential-blocks-frontend-style',
+			'editor_style'    	=> ESSENTIAL_BLOCKS_NAME . '-editor-css', 
 			'render_callback' => function ($attributes, $content) {
 				if (!is_admin()) {
 					wp_enqueue_script('essential-blocks-accordion-frontend');

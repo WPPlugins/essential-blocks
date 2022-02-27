@@ -23,20 +23,26 @@ class EssentialBlocks
     {
         // Load Admin Files
         $this->load_admin_dependencies();
-        // Fetch Enabled Blocks if not than Default Block List.
-        $this->enabled_blocks = get_option('essential_all_blocks', EssentialAdmin::get_default_blocks());
+
+        // Fetch Enabled Blocks if not than Default Block List
+        $this->enabled_blocks = EBBlocks::enabled_blocks();
+
         // Load All Block Files
         $this->load_block_dependencies();
+
         // Load Admin Panel
-        new EssentialAdmin('essensial-blocks', ESSENTIAL_BLOCKS_VERSION);
-        // load Admin Block Localize JS
-        new EssentialAdminBlocksLocalize('essensial-blocks');
+        new EssentialAdmin();
+
+        //Enqueues
+        new EssentialBlocksEnqueue();
     }
 
     private function load_admin_dependencies()
     {
-        require_once ESSENTIAL_BLOCKS_DIR_PATH . '/includes/essential-admin.php';
-        require_once ESSENTIAL_BLOCKS_DIR_PATH . '/includes/class-essential-block-localize.php';
+        require_once ESSENTIAL_BLOCKS_DIR_PATH . '/includes/class-essential-admin.php';
+        require_once ESSENTIAL_BLOCKS_DIR_PATH . '/includes/class-essential-blocks-enqueues.php';
+        require_once ESSENTIAL_BLOCKS_DIR_PATH . '/includes/blocks-default.php';
+        require_once ESSENTIAL_BLOCKS_DIR_PATH . '/includes/class-helpers.php';
     }
     private function load_block_dependencies()
     {
@@ -135,14 +141,14 @@ class EssentialBlocks
             require_once ESSENTIAL_BLOCKS_DIR_PATH . '/blocks/feature-list.php';
         }
         if ($this->is_block_enabled('fluent_forms')) {
-            require_once ESSENTIAL_BLOCKS_DIR_PATH . '/blocks/fluent-forms.php';
+            if (in_array('fluentform/fluentform.php', apply_filters('active_plugins', get_option('active_plugins')))) {
+                require_once ESSENTIAL_BLOCKS_DIR_PATH . '/blocks/fluent-forms.php';
+            }
         }
 
         require_once ESSENTIAL_BLOCKS_DIR_PATH . '/includes/category.php';
         require_once ESSENTIAL_BLOCKS_DIR_PATH . '/includes/font-loader.php';
         require_once ESSENTIAL_BLOCKS_DIR_PATH . '/includes/post-meta.php';
-        require_once ESSENTIAL_BLOCKS_DIR_PATH . '/includes/essential-admin.php';
-        require_once ESSENTIAL_BLOCKS_DIR_PATH . '/blocks/blocks.php';
     }
 
     private function is_block_enabled($key = null)
@@ -150,13 +156,15 @@ class EssentialBlocks
         if (is_null($key)) {
             return true;
         }
-        return (!isset($this->enabled_blocks[$key]) ||
-            (isset($this->enabled_blocks[$key]) && $this->enabled_blocks[$key]['visibility'] === "true"));
+        if (isset($this->enabled_blocks[$key])) {
+            return true;
+        }
+        return false;
     }
 
     public static function get_block_register_path($folder_name)
     {
-        if (ESSENTIAL_BLOCKS_WP_VERSION <= 5.6) {
+        if (ESSENTIAL_BLOCKS_WP_VERSION < 5.8) {
             return 'essential-blocks/' . $folder_name;
         } else {
             return ESSENTIAL_BLOCKS_DIR_PATH . 'blocks/' . $folder_name;

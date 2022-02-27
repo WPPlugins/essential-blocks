@@ -33,10 +33,10 @@ function countdown_block_init()
 		EssentialBlocks::get_block_register_path("countdown"),
 		array(
 			'editor_script' => 'essential-blocks-editor-script',
-			'editor_style' => 'essential-blocks-editor-style',
+			'editor_style'    	=> ESSENTIAL_BLOCKS_NAME . '-editor-css',
 			'render_callback' => function ($attributes, $content) {
 				if (!is_admin()) {
-					wp_enqueue_style('essential-blocks-editor-style');
+					wp_enqueue_style('essential-blocks-frontend-style');
 					wp_enqueue_script('essential-blocks-countdown-block-frontend');
 				}
 				return $content;

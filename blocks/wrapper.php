@@ -24,6 +24,7 @@ function wrapper_block_init()
 		EssentialBlocks::get_block_register_path("wrapper"),
 		array(
 			'editor_script' => 'essential-blocks-editor-script',
+			'editor_style'    	=> ESSENTIAL_BLOCKS_NAME . '-editor-css',
 		)
 	);
 }
