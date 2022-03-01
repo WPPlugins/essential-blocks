@@ -1,9 +1,9 @@
 === Essential Blocks for Gutenberg ===
 Contributors: wpdevteam, re_enter_rupok, asif2bd, rahat89, priyomukul, hztyfoon, fencermonir, jamilbd07
-Tags: gutenberg, blocks, editor, gutenberg blocks, visual editor, page builder
+Tags: gutenberg, blocks, editor, gutenberg blocks, block, visual editor, page builder
 Requires at least: 5.6
 Tested up to: 5.9
-Stable tag: 3.2.3
+Stable tag: 3.2.4
 License: GPLv3
 License URI: https://opensource.org/licenses/GPL-3.0
 
@@ -87,6 +87,10 @@ Or rate us on [WordPress](https://wordpress.org/support/plugin/essential-blocks/
 
 
 == Changelog ==
+
+= 3.2.4 - 01/03/2022 =
+- Fixed: Issues with row/column block breaking in frontend
+- Fixed: Advanced Tab show all tab contents in editor issue
 
 = 3.2.3 - 27/02/2022 =
 - Fixed: Issues with controls not found

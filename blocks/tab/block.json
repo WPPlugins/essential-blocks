@@ -1,4 +1,5 @@
 {
+  "$schema": "https://schemas.wp.org/trunk/block.json",
   "title": "Tab",
   "name": "essential-blocks/tab",
   "category": "essential-blocks",
@@ -10,5 +11,6 @@
     "html": false,
     "align": ["full"]
   },
-  "parent": ["essential-blocks/advanced-tabs"]
+  "parent": ["essential-blocks/advanced-tabs"],
+  "editorScript": "essential-blocks-editor-script"
 }

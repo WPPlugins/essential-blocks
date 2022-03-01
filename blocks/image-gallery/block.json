@@ -1,4 +1,5 @@
 {
+  "$schema": "https://schemas.wp.org/trunk/block.json",
   "title": "Image Gallery",
   "name": "essential-blocks/image-gallery",
   "description": "Impress your audience with high-resolution images",
@@ -7,5 +8,6 @@
   "textdomain": "essential-blocks",
   "supports": {
     "align": ["wide", "full"]
-  }
+  },
+  "editorScript": "essential-blocks-editor-script"
 }

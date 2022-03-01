@@ -1,4 +1,5 @@
 {
+  "$schema": "https://schemas.wp.org/trunk/block.json",
   "title": "Column",
   "name": "essential-blocks/column",
   "category": "essential-blocks",
@@ -9,5 +10,6 @@
     "inserter": false,
     "reusable": false,
     "html": false
-  }
+  },
+  "editorScript": "essential-blocks-editor-script"
 }
