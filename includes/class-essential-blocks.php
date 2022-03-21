@@ -146,6 +146,13 @@ class EssentialBlocks
             }
         }
 
+        if (in_array('wpforms-lite/wpforms.php', apply_filters('active_plugins', get_option('active_plugins')))) {
+            require_once ESSENTIAL_BLOCKS_DIR_PATH . '/blocks/wpforms.php';
+        }
+        if ($this->is_block_enabled('advanced_image')) {
+            require_once ESSENTIAL_BLOCKS_DIR_PATH . '/blocks/advanced-image.php';
+        }
+
         require_once ESSENTIAL_BLOCKS_DIR_PATH . '/includes/category.php';
         require_once ESSENTIAL_BLOCKS_DIR_PATH . '/includes/font-loader.php';
         require_once ESSENTIAL_BLOCKS_DIR_PATH . '/includes/post-meta.php';

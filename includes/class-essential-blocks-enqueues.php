@@ -254,7 +254,7 @@ class EssentialBlocksEnqueue
 
             /**
              * Register All third party CSS here
-            */
+             */
             wp_register_style(
                 ESSENTIAL_BLOCKS_NAME . '-editor-css',
                 ESSENTIAL_BLOCKS_ADMIN_URL . 'dist/controls.css',
@@ -391,7 +391,9 @@ class EssentialBlocksEnqueue
             'rest_rootURL' => get_rest_url(),
             'enabled_blocks' => EBBlocks::get_blocks(),
             'is_fluent_form_active' => defined('FLUENTFORM') ? true : false,
-            'fluent_form_lists' => json_encode(EBHelpers::get_fluent_forms_list())
+            'fluent_form_lists' => json_encode(EBHelpers::get_fluent_forms_list()),
+            'is_wpforms_active' => class_exists('\WPForms\WPForms') ? 'true' : 'false',
+            'wpforms_lists' => json_encode(EBHelpers::get_wpforms_list())
         ));
     }
 }

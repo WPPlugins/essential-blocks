@@ -11,6 +11,5 @@
     "html": false,
     "align": ["full"]
   },
-  "parent": ["essential-blocks/advanced-tabs"],
-  "editorScript": "essential-blocks-editor-script"
+  "parent": ["essential-blocks/advanced-tabs"]
 }

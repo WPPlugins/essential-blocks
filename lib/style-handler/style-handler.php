@@ -42,55 +42,54 @@ if (!class_exists('EbStyleHandler')) {
 		 * Enqueue a script in the WordPress admin on edit.php.
 		 * @param int $hook Hook suffix for the current admin page.
 		 */
-		public function essential_blocks_edit_post($hook)
-		{
-			$dir = dirname(__FILE__);
-			$frontend_js = "dist/index.js";
-			$styleHandler_dependencies = include_once $dir . '/dist/index.asset.php';
+        public function essential_blocks_edit_post($hook)
+        {
+            $allowed_hooks = ['post-new.php','post.php', 'site-editor.php'];
+            if(!in_array($hook, $allowed_hooks)){
+                return;
+            }
+            $dir = dirname(__FILE__);
+            $frontend_js = "dist/index.js";
+            $styleHandler_dependencies = include_once $dir . '/dist/index.asset.php';
 
-			// 
-			$all_dependencies = array_merge($styleHandler_dependencies['dependencies'], array(
-				'lodash',
-				'wp-i18n',
-				'wp-element',
-				'wp-hooks',
-				'wp-util',
-				'wp-components',
-				'wp-blocks',
-				'wp-editor',
-				'wp-block-editor'
-			));
+            $all_dependencies = array(
+                'lodash',
+                'wp-i18n',
+                'wp-element',
+                'wp-hooks',
+                'wp-util',
+                'wp-components',
+                'wp-blocks',
+                'wp-editor',
+                'wp-block-editor'
+            );
 
-			if ($hook == 'post-new.php' || $hook == 'post.php') {
-				$all_dependencies[] = "wp-edit-post";
-				wp_enqueue_script(
-					'essential-blocks-edit-post',
-					plugins_url($frontend_js, __FILE__),
-					// $styleHandler_dependencies['dependencies'],
-					$all_dependencies,
-					$styleHandler_dependencies['version'],
-					true
-				);
-				wp_localize_script('essential-blocks-edit-post', 'eb_style_handler', [
-					'sth_nonce' => wp_create_nonce('eb_style_handler_nonce'),
-					'editor_type' => 'edit-post'
-				]);
-			} elseif ($hook == 'site-editor.php') {
-				$all_dependencies[] = "wp-edit-site";
-				wp_enqueue_script(
-					'essential-blocks-edit-post',
-					plugins_url($frontend_js, __FILE__),
-					// $styleHandler_dependencies['dependencies'],
-					$all_dependencies,
-					$styleHandler_dependencies['version'],
-					true
-				);
-				wp_localize_script('essential-blocks-edit-post', 'eb_style_handler', [
-					'sth_nonce' => wp_create_nonce('eb_style_handler_nonce'),
-					'editor_type' => 'edit-site'
-				]);
-			}
-		}
+            if(is_array($styleHandler_dependencies) && array_key_exists('dependencies', $styleHandler_dependencies)){
+                $all_dependencies = array_merge($all_dependencies, $styleHandler_dependencies['dependencies']);
+            }
+            $editor_type = 'edit-post';
+
+            if ($hook == 'post-new.php' || $hook == 'post.php') {
+                $all_dependencies[] = "wp-edit-post";
+            }
+
+            if ($hook == 'site-editor.php') {
+                $all_dependencies[] = "wp-edit-site";
+                $editor_type = 'edit-site';
+            }
+
+            wp_enqueue_script(
+                'essential-blocks-edit-post',
+                plugins_url($frontend_js, __FILE__),
+                $all_dependencies,
+                $styleHandler_dependencies['version'],
+                true
+            );
+            wp_localize_script('essential-blocks-edit-post', 'eb_style_handler', [
+                'sth_nonce' => wp_create_nonce('eb_style_handler_nonce'),
+                'editor_type' => $editor_type
+            ]);
+        }
 
 		/**
 		 * Ajax callback to write css in upload directory

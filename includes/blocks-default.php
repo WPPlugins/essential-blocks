@@ -8,7 +8,7 @@ class EBBlocks
 {
     /**
      * Get Current Blocks
-    */
+     */
     public static function get_blocks()
     {
         $all_blocks = get_option('essential_all_blocks');
@@ -26,11 +26,11 @@ class EBBlocks
 
     /**
      * Enabled Blocks
-    */
+     */
     public static function enabled_blocks()
     {
         $blocks = self::get_blocks();
-        $enabled_blocks = array_filter($blocks, function($a) {
+        $enabled_blocks = array_filter($blocks, function ($a) {
             return $a['visibility'] === "true" ? $a : false;
         });
         return $enabled_blocks;
@@ -38,7 +38,7 @@ class EBBlocks
 
     /**
      * Default Blocks
-    */
+     */
     public static function get_default_blocks()
     {
         $default_blocks = [
@@ -190,6 +190,16 @@ class EBBlocks
             'advanced_tabs' => [
                 'label' => __('Advanced Tabs', 'essential-blocks'),
                 'value' => 'advanced_tabs',
+                'visibility' => 'true',
+            ],
+            'advanced_image' => [
+                'label' => __('Advanced Image', 'essential-blocks'),
+                'value' => 'advanced_image',
+                'visibility' => 'true',
+            ],
+            'wpforms' => [
+                'label' => __('WPForms', 'essential-blocks'),
+                'value' => 'wpforms',
                 'visibility' => 'true',
             ],
         ];

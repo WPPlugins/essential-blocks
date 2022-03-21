@@ -3,7 +3,7 @@ Contributors: wpdevteam, re_enter_rupok, asif2bd, rahat89, priyomukul, hztyfoon,
 Tags: gutenberg, blocks, editor, gutenberg blocks, block, visual editor, page builder
 Requires at least: 5.6
 Tested up to: 5.9
-Stable tag: 3.2.4
+Stable tag: 3.3.0
 License: GPLv3
 License URI: https://opensource.org/licenses/GPL-3.0
 
@@ -17,7 +17,7 @@ The Essential Blocks Library for WordPress Gutenberg Editor.
 Add powers to your page and post builder using our easy-to-use blocks those were designed to make your next WordPress page and posts design easier and prettier than ever before.
 
 
-Enhance your Gutenberg experience with 23+ creative blocks (More coming soon). Add powers to your WordPress editor using our easy-to-use blocks which are designed to make your next WordPress page or posts design easier and prettier than ever before.
+Enhance your Gutenberg experience with 30+ creative blocks (More coming soon). Add powers to your WordPress editor using our easy-to-use blocks which are designed to make your next WordPress page or posts design easier and prettier than ever before.
 
 ### Essential Blocks V3.0 is Here
 
@@ -39,9 +39,9 @@ Enable and disable individual blocks to make your page loading faster and smooth
 We have extra-ordinary support team ready to help you. Ask your questions in the support forum, we will get back to you immediately.
 
 
-## 25+ FREE BLOCKS AND COUNTING
+## 30+ FREE BLOCKS AND COUNTING
 
-We have designed 25+ of the most useful blocks to improve how you use Gutenberg editor and allow you to climb the top of your design capabilities.
+We have designed 30+ of the most useful blocks to improve how you use Gutenberg editor and allow you to climb the top of your design capabilities.
 
 - Accordion - Add beautiful accordions in your pages, posts, and anywhere.
 - Button - Quickly add modern buttons with hover effect in your post or page
@@ -51,28 +51,29 @@ We have designed 25+ of the most useful blocks to improve how you use Gutenberg 
 - Infobox - Design beautiful info box from predefined styles
 - Notice - Inform your users with specific Notice information and let them stay well aware about what's imprtant
 - Pricing Table - Create Pricing Tables within minutes that converts
-- Social - Let them share your content with different social media platforms.
+- Social Icons - Let them share your content with different social media platforms.
 - Team Member - Feature your team members with few clicks
 - Testimonial - Showcase what others said about your brand & Increase Your Credibility
 - Progress Bar - Display how far the specific task or still is in the process
 - Interactive Promo - Showcase your content heading in an amazing way
 - Image Comparison - Let your viewers compare between two images
-- Block Wrapper - Place any block within the wrapper and style the wrapper
+- Wrapper - Place any block within the wrapper and style the wrapper
 - Instagram Feed - Display your Instagram Feed beautifully
 - Image Gallery - Show your image gallery with beautiful grid and lightbox
 - Advanced Heading - Advanced Heading block with lots of customization options
 - Dual Button - Show dual button with nice text or icon separator.
 - Parallax Slider - Create a fancy slider to showcase your team or any image gallery.
 - Typing Text -  Design your page using Typing text with an eye-catching typing effect.
-- Image Slider -  Create amazing slider within your Gutenberg Editor.
-- Content Toggle -  Switch content or blocks with a beautiful switcher.
-- Counter -  Put spotlight in important statistics to attract visitors.
+- Toggle Content -  Switch content or blocks with a beautiful switcher.
+- Number Counter -  Put spotlight in important statistics to attract visitors.
 - Row - Create complex Row layouts with plenty of styling controls & responsive options.
 - Post grid - Create a stunning and interactive visualization for your blogs in a grid layout with Post Grid block.
-- Table of Content - Insert Table of Contents on your posts/pages and enhance user experience on your WordPress website
+- Table of Contents - Insert Table of Contents on your posts/pages and enhance user experience on your WordPress website
 - Featured List - Make your website interactive with feature list
 - Advanced Tab - Display nested tabs to display key information on an instance in an interactive manner
 - Fluent Forms - Design your Forms container, fields and choose preferred form layout to style Fluent Forms
+- Advanced Image - Customise images in Gutenberg to fit your exact needs
+- WPForms - Design stunning WPForms in minutes with plenty of controls & styling options
 
 More blocks and demos coming soon (weekly update)
 
@@ -87,6 +88,19 @@ Or rate us on [WordPress](https://wordpress.org/support/plugin/essential-blocks/
 
 
 == Changelog ==
+
+= 3.3.0 - 21/03/2022 =
+- Added: New Blocks: Advanced Image, WPForms Integration
+- Improved: Google Font Library Updated
+- Added: Added new controls in Button block and Improved design
+- Added: Buttons Width "auto" control in Dual Button Block
+- Added: Default expand control for Accordion Toggle Block
+- Added: Hide Features content option in Pricing Table block
+- Fixed: Duplicate Blocks Copied the previous blocks content in Pricing Table block
+- Fixed: Default background issue in Countdown block normal background mode
+- Fixed: Improved Fluent Form block design and controls
+- Fixed: Table of Content Heading starts with digit not working issue
+
 
 = 3.2.4 - 01/03/2022 =
 - Fixed: Issues with row/column block breaking in frontend
