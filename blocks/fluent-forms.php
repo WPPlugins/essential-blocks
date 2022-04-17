@@ -77,6 +77,7 @@ function essential_blocks_fluent_form_render_callback($attributes)
         wp_enqueue_style( 'fluentform-public-default-eb-frontend' );
 
         $blockId = isset($attributes['blockId']) ? $attributes['blockId'] : '';
+        $classHook = isset($attributes['classHook']) ? $attributes['classHook'] : '';
         $formId = isset($attributes['formId']) ? $attributes['formId'] : '';
         $customCheckboxStyle = isset($attributes['customCheckboxStyle']) ? $attributes['customCheckboxStyle'] : false;
         $formAlignment = isset($attributes['formAlignment']) ? $attributes['formAlignment'] : 'none';
@@ -115,10 +116,14 @@ function essential_blocks_fluent_form_render_callback($attributes)
 
         $html = '';
         $html .= '<div ' . $wrapper_attributes . '/>';
+        $html .= sprintf(
+            '<div class="eb-parent-wrapper eb-parent-%1$s %2$s">',
+            $blockId, $classHook
+        );
         $html .= '<div class="' . $blockId . " " . implode(" ", $wrapperClasses) . '">';
         $shortcode = sprintf('[fluentform id="' . $formId . '"]');
         $html .= do_shortcode(shortcode_unautop($shortcode));
-        $html .= '</div></div>';
+        $html .= '</div></div></div>';
 
         return $html;
     }

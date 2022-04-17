@@ -130,8 +130,16 @@ if (!function_exists('render_block_eb_post_grid_block')) {
 				'readmoreText' => $attributes["readmoreText"],
 			);
 
-			//HTML Wrapper Start
+			$classHook = isset($attributes['classHook']) ? $attributes['classHook'] : '';
+
+			//HTML Wrapper Parent Start
 			$html = sprintf(
+				'<div class="eb-parent-wrapper eb-parent-%1$s %2$s">',
+				$attributes["blockId"],
+				$classHook
+			);
+			//HTML Wrapper Start
+			$html .= sprintf(
 				'<div class="eb-post-grid-wrapper %1$s %2$s %3$s" data-id="%1$s" data-querydata=\'%4$s\' data-attributes=\'%5$s\'>',
 				$attributes["blockId"],
 				$attributes["preset"],
@@ -196,6 +204,7 @@ if (!function_exists('render_block_eb_post_grid_block')) {
 			}
 
 			$html .= '</div>'; //HTML Wrapper End
+			$html .= '</div>'; //HTML Wrapper Parent End
 
 			return $html;
 

@@ -278,7 +278,6 @@ class EssentialBlocksEnqueue
 
     public function fronend_backend_assets()
     {
-
         //Vendor Bundle
         wp_register_script(
             'essential-blocks-vendor-bundle',
@@ -287,6 +286,30 @@ class EssentialBlocksEnqueue
             ESSENTIAL_BLOCKS_VERSION,
             true
         );
+
+        /**
+         * Enqueue resources for Animation ||Start||
+         */
+        //Animate JS
+        wp_enqueue_script(
+            'essential-blocks-eb-animation',
+            ESSENTIAL_BLOCKS_ADMIN_URL . 'assets/js/eb-animation-load.js',
+            array(),
+            ESSENTIAL_BLOCKS_VERSION,
+            true
+        );
+
+        //Animate CSS
+        wp_enqueue_style(
+            ESSENTIAL_BLOCKS_NAME . '-animation',
+            ESSENTIAL_BLOCKS_ADMIN_URL . 'assets/css/animate.min.css',
+            array(),
+            ESSENTIAL_BLOCKS_VERSION,
+            'all'
+        );
+        /**
+         * Enqueue resources for Animation ||End||
+         */
 
         //Blocks Common Style from Dist
         wp_register_style(
@@ -364,6 +387,7 @@ class EssentialBlocksEnqueue
 
     public function localize_enqueue_scripts()
     {
+
         wp_enqueue_script(
             ESSENTIAL_BLOCKS_NAME . '-blocks-localize',
             ESSENTIAL_BLOCKS_ADMIN_URL . 'assets/js/eb-blocks-localize.js',

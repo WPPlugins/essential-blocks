@@ -67,8 +67,9 @@ function essential_blocks_instagram_render_callback(array $attributes)
 
 	$token = $attributes['token'];
 	$blockId = $attributes['blockId'];
+	$classHook = isset($attributes['classHook']) ? $attributes['classHook'] : '';
 
-	$layout = $attributes['layout'];
+	$layout = $attributes['layout']; 
 	$cardStyle = $attributes['cardStyle'];
 	$overlayStyle = $attributes['overlayStyle'];
 	$hasEqualImages = $attributes['hasEqualImages'] ? ' has__equal__height' : '';
@@ -102,7 +103,11 @@ function essential_blocks_instagram_render_callback(array $attributes)
 
 	$layoutClass = $layout === "card" ? $cardStyle : $overlayStyle;
 
-	$imageContainer = '<div class="eb-instagram-wrapper ' . $blockId . $align . '">
+	$imageContainer = sprintf(
+		'<div class="eb-parent-wrapper eb-parent-%1$s %2$s">',
+		$blockId, $classHook
+	);
+	$imageContainer .= '<div class="eb-instagram-wrapper ' . $blockId . $align . '">
 	<div class="eb-instagram__gallery">
 	';
 
@@ -181,5 +186,5 @@ function essential_blocks_instagram_render_callback(array $attributes)
 		}
 	}
 
-	return "{$imageContainer}</div></div>";
+	return "{$imageContainer}</div></div></div>";
 }

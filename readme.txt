@@ -3,7 +3,7 @@ Contributors: wpdevteam, re_enter_rupok, asif2bd, rahat89, priyomukul, hztyfoon,
 Tags: gutenberg, blocks, editor, gutenberg blocks, block, visual editor, page builder
 Requires at least: 5.6
 Tested up to: 5.9
-Stable tag: 3.3.0
+Stable tag: 3.3.1
 License: GPLv3
 License URI: https://opensource.org/licenses/GPL-3.0
 
@@ -88,6 +88,19 @@ Or rate us on [WordPress](https://wordpress.org/support/plugin/essential-blocks/
 
 
 == Changelog ==
+
+= 3.3.1 - 10/04/2022 =
+- Added: Animation for all blocks
+- Added: Responsive Block Show/Hide option
+- Added: Custom CSS for all blcoks
+- Added: Subheading Tag section option in Advanced Heading Block
+- Added: Spacing control and link open control in Flipbox Block
+- Fixed: Slider Block custom height issue
+- Fixed: Advanced Image Blocks issues
+- Fixed: Fluentform placeholder color issue
+- Fixed: Post Grid block pagination issue
+- Fixed: Parallax Slider block gap issue
+
 
 = 3.3.0 - 21/03/2022 =
 - Added: New Blocks: Advanced Image, WPForms Integration

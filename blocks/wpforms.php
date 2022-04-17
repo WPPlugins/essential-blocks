@@ -52,6 +52,7 @@ function essential_blocks_wpforms_render_callback($attributes)
 
         $formId = isset($attributes['formId']) ? absint($attributes['formId']) : '';
         $blockId = isset($attributes['blockId']) ? $attributes['blockId'] : '';
+        $classHook = isset($attributes['classHook']) ? $attributes['classHook'] : '';
         $customCheckboxStyle = isset($attributes['customCheckboxStyle']) ? $attributes['customCheckboxStyle'] : false;
         $formAlignment = isset($attributes['formAlignment']) ? $attributes['formAlignment'] : 'none';
         $showLabels = isset($attributes['showLabels']) ? $attributes['showLabels'] : true;
@@ -83,8 +84,13 @@ function essential_blocks_wpforms_render_callback($attributes)
 
 
         ob_start();
+        echo sprintf(
+            '<div class="eb-parent-wrapper eb-parent-%1$s %2$s">',
+            $blockId, $classHook
+        );
         echo '<div class="' . $blockId . " " . implode(" ", $wrapperClasses) . '">';
         wpforms_display($formId);
+        echo '</div>';
         echo '</div>';
 
         return ob_get_clean();
