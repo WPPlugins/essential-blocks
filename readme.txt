@@ -3,7 +3,7 @@ Contributors: wpdevteam, re_enter_rupok, asif2bd, rahat89, priyomukul, hztyfoon,
 Tags: gutenberg, blocks, editor, gutenberg blocks, block, visual editor, page builder
 Requires at least: 5.6
 Tested up to: 5.9
-Stable tag: 3.3.1
+Stable tag: 3.3.2
 License: GPLv3
 License URI: https://opensource.org/licenses/GPL-3.0
 
@@ -11,7 +11,7 @@ The Essential Blocks Library for WordPress Gutenberg Editor.
 
 == Description ==
 
-[Essential Blocks](https://essential-blocks.com/) Library for WordPress Gutenberg editor comes from the developer of most popular elements library [Essential Addons for Elementor](https://wordpress.org/plugins/essential-addons-for-elementor-lite/).
+[Essential Blocks](https://essential-blocks.com/) Plugin for WordPress Gutenberg editor comes from the developer of most popular elements library [Essential Addons for Elementor](https://wordpress.org/plugins/essential-addons-for-elementor-lite/).
 
 
 Add powers to your page and post builder using our easy-to-use blocks those were designed to make your next WordPress page and posts design easier and prettier than ever before.
@@ -19,7 +19,11 @@ Add powers to your page and post builder using our easy-to-use blocks those were
 
 Enhance your Gutenberg experience with 30+ creative blocks (More coming soon). Add powers to your WordPress editor using our easy-to-use blocks which are designed to make your next WordPress page or posts design easier and prettier than ever before.
 
-### Essential Blocks V3.0 is Here
+[Check out all interactive block demos from one place](https://essential-blocks.com/demo/)
+
+https://www.youtube.com/watch?v=9svZxQOIR2c&ab_channel=WPDeveloper
+
+### DESIGN OUTSTANDING WEB PAGES WITH ADVANCED GUTENBERG BLOCKS LIBRARY!
 
 
 ### Completely Customizable
@@ -33,6 +37,14 @@ No extra resources or messy codes to slow down your website. Optimized for super
 ### Blocks Control Option
 
 Enable and disable individual blocks to make your page loading faster and smoother. You can deactivate unnecessary blocks to keep the site lite.
+
+### Responsiveness customization
+
+Directly from your Gutenberg editing panel, you can control each block's responsiveness individually. With flexible responsive customization options, make your website user friendly for all devices.
+
+### Advanced Animation Feature
+
+With our latest exclusive feature, the animation you can design every block with a stunning animated appearance. Grab users' attention instantly with eye-catching animations, transitions, and many more.
 
 ### Expert Support
 
@@ -86,10 +98,65 @@ More blocks and demos coming soon (weekly update)
 Join our [Facebook Group](https://www.facebook.com/groups/432798227512253/).
 Or rate us on [WordPress](https://wordpress.org/support/plugin/essential-blocks/reviews/?rate=5#new-post)
 
+== Frequently Asked Questions ==
+
+= How to insert blocks of Essential Blocks in your page or post? =
+
+Install and activate Essential blocks on your website. Create a new page and click the ‘+’ sign and you will find all the Essential Blocks widgets there. Now click on the widget you want to insert in your page and create amazing pages.
+
+= How to save a block as a reusable block? =
+
+You can make Essential widgets reusable easily. Click on any widget you want to make reusable, then click on the ‘Add to reusable blocks’, and instantly that block will be converted into a reusable block.
+
+= What themes does Essential Blocks For Gutenberg support? =
+
+Essential Blocks has no theme dependency. It is compatible with every WordPress theme.
+
+= Will Essential Blocks slow down my website speed? =
+
+No, Essential Blocks will not slow down your website. It brings you the outstanding facility of complete modular control over the activation of each individual block. We have also used optimized codes for this plugin which helps to load only the resources that is currently using. These advanced facilities will boost your site speed even further.
+
+= I do not know how to code. Can I still use Essential Blocks? =
+
+Yes, you can still use Essential Blocks. This plugin’s widgets are created in such a way that you can use them, customize them without code.
+
+= What other page builders can I use with this plugin? =
+
+You can only use Essential Blocks with Gutenberg page builder. It will not support other page builders.
+
+= Is Essential Blocks Responsive for Smaller Devices? =
+
+Essential Blocks widgets are100% responsive and have cross-browser compatibility. So it is responsive to smaller devices also.
+
+= What is the best way to check for plugin conflicts on my website? =
+
+Uninstall all plugins on your website except Essential Blocks and Gutenberg. Then check out if any conflict is still occurring or not. If you encounter conflicts, then contact our support team.
+
+= How to apply custom CSS to my blocks? =
+
+If you want to apply custom CSS to your Essential Blocks widgets, then click on that widget. From the right side navigate to ‘Advanced’ tab and add your custom CSS code. In Essential Blocks, you have to create a class first and then add your custom CSS.
+
+= How can I get ready templates for Essential Blocks? =
+
+If you want to skip to customize Essential blocks all on your own, then you can use ready templates to create stunning blocks. You will receive access to elegant and sleek Essential Blocks templates with the Templately plugin.
+
+= Does Essential Blocks has any plugin dependency? =
+
+Yes. You will need the Gutenberg block editor installed and activated in your WordPress dashboard. Then you can use Essential Blocks and create stunning pages.
+
+= What should I do to use an earlier version of Essential Blocks? =
+
+If you found the recent version of Essential Blocks isn't working or conflicting with other plugins then you can use earlier versions of the plugin.
 
 == Changelog ==
 
-= 3.3.1 - 10/04/2022 =
+= 3.3.2 - 25/04/2022 =
+- Fixed: Block deprication issues
+- Fixed: Blocks not showing in mobile & tab in Editor when use Animation
+- Fixed: Table of Content Sticky mode conflict with Animation
+- Fixed: Conflict with Gutenberg plugin
+
+= 3.3.1 - 17/04/2022 =
 - Added: Animation for all blocks
 - Added: Responsive Block Show/Hide option
 - Added: Custom CSS for all blcoks

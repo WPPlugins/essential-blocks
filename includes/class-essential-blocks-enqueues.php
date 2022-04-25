@@ -6,9 +6,13 @@ if (!defined('ABSPATH')) {
 
 class EssentialBlocksEnqueue
 {
+    private $is_gutenberg_editor;
 
     public function __construct()
     {
+        global $pagenow;
+        $this->is_gutenberg_editor = EBHelpers::eb_is_gutenberg_editor($pagenow, $_SERVER['QUERY_STRING']);
+
         add_action('admin_init', array($this, 'enqueue_styles'));
         add_action('admin_init', array($this, 'enqueue_scripts'));
 
@@ -78,7 +82,7 @@ class EssentialBlocksEnqueue
         /**
          * Only for Blocks Pages
          */
-        if ($pagenow == 'post-new.php' || $pagenow == 'post.php' || $pagenow == 'site-editor.php') {
+        if ($this->is_gutenberg_editor) {
             wp_register_script(
                 'essential-blocks-twenty-move',
                 ESSENTIAL_BLOCKS_ADMIN_URL . 'assets/js/jquery.event.move.js',
@@ -239,7 +243,7 @@ class EssentialBlocksEnqueue
          */
 
 
-        if ($pagenow == 'post-new.php' || $pagenow == 'post.php' || $pagenow == 'site-editor.php') {
+        if ($this->is_gutenberg_editor) {
 
             //If vendor files has css and extists
             if (file_exists(plugin_dir_path(__FILE__) . 'vendor-bundle/style.css')) {
@@ -402,7 +406,7 @@ class EssentialBlocksEnqueue
             wp_localize_script(ESSENTIAL_BLOCKS_NAME . '-blocks-localize', 'eb_conditional_localize', array(
                 'editor_type' => 'edit-post'
             ));
-        } else if ($pagenow == 'site-editor.php') {
+        } else if ($pagenow == 'site-editor.php' || ($pagenow == 'themes.php' && isset($_GET['page']) && $_GET['page'] == 'gutenberg-edit-site')) {
             wp_localize_script(ESSENTIAL_BLOCKS_NAME . '-blocks-localize', 'eb_conditional_localize', array(
                 'editor_type' => 'edit-site'
             ));

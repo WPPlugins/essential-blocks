@@ -87,4 +87,20 @@ class EBHelpers
 
         return $options;
     }
+
+    /**
+     * Is Gutenberg Editor
+    */
+    public static function eb_is_gutenberg_editor($pagenow, $param)
+    {
+        if ($pagenow == 'post-new.php' || $pagenow == 'post.php' || $pagenow == 'site-editor.php') {
+            return true;
+        }
+
+        if ($pagenow == 'themes.php' && !empty($param) && str_contains($param, 'gutenberg-edit-site')) {
+            return true;
+        }
+
+        return false;
+    }
 }

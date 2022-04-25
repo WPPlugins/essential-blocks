@@ -44,8 +44,9 @@ if (!class_exists('EbStyleHandler')) {
 		 */
 		public function essential_blocks_edit_post($hook)
 		{
-			$allowed_hooks = ['post-new.php', 'post.php', 'site-editor.php'];
-			if (!in_array($hook, $allowed_hooks)) {
+			global $pagenow;
+			$is_gutenberg_editor = EBHelpers::eb_is_gutenberg_editor($pagenow, $_SERVER['QUERY_STRING']);
+			if (!$is_gutenberg_editor) {
 				return;
 			}
 			$dir = dirname(__FILE__);
@@ -73,7 +74,7 @@ if (!class_exists('EbStyleHandler')) {
 				$all_dependencies[] = "wp-edit-post";
 			}
 
-			if ($hook == 'site-editor.php') {
+			if ($hook == 'site-editor.php' || $hook == 'appearance_page_gutenberg-edit-site') {
 				$all_dependencies[] = "wp-edit-site";
 				$editor_type = 'edit-site';
 			}
