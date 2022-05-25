@@ -35,6 +35,9 @@ class EssentialBlocks
 
         //Enqueues
         new EssentialBlocksEnqueue();
+
+        // Templates
+        Essential_Blocks_Page_Template::get_instance();
     }
 
     private function load_admin_dependencies()
@@ -43,6 +46,7 @@ class EssentialBlocks
         require_once ESSENTIAL_BLOCKS_DIR_PATH . '/includes/class-essential-blocks-enqueues.php';
         require_once ESSENTIAL_BLOCKS_DIR_PATH . '/includes/blocks-default.php';
         require_once ESSENTIAL_BLOCKS_DIR_PATH . '/includes/class-helpers.php';
+        require_once ESSENTIAL_BLOCKS_DIR_PATH . '/includes/class-essential-blocks-page-template.php';
     }
     private function load_block_dependencies()
     {

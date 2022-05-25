@@ -44,11 +44,6 @@ if (!class_exists('EbStyleHandler')) {
 		 */
 		public function essential_blocks_edit_post($hook)
 		{
-			global $pagenow;
-			$is_gutenberg_editor = EBHelpers::eb_is_gutenberg_editor($pagenow, $_SERVER['QUERY_STRING']);
-			if (!$is_gutenberg_editor) {
-				return;
-			}
 			$dir = dirname(__FILE__);
 			$frontend_js = "dist/index.js";
 			$styleHandler_dependencies = include_once $dir . '/dist/index.asset.php';

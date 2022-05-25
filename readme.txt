@@ -2,8 +2,8 @@
 Contributors: wpdevteam, re_enter_rupok, asif2bd, rahat89, priyomukul, hztyfoon, fencermonir, jamilbd07
 Tags: gutenberg, blocks, editor, gutenberg blocks, block, visual editor, page builder
 Requires at least: 5.6
-Tested up to: 5.9
-Stable tag: 3.3.2
+Tested up to: 6.0
+Stable tag: 3.3.3
 License: GPLv3
 License URI: https://opensource.org/licenses/GPL-3.0
 
@@ -149,6 +149,13 @@ Yes. You will need the Gutenberg block editor installed and activated in your Wo
 If you found the recent version of Essential Blocks isn't working or conflicting with other plugins then you can use earlier versions of the plugin.
 
 == Changelog ==
+
+= 3.3.3 - 25/04/2022 =
+- Added: Reset button on accordion block for toggle speed
+- Added: Offset top option for Table of Content block
+- Added: Fullwidth and Blank post and page template
+- Added: Image caption when upload images on slider block
+- Improved: Number of images shown on slider block
 
 = 3.3.2 - 25/04/2022 =
 - Fixed: Block deprication issues
