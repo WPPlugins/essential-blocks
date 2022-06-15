@@ -1,5 +1,5 @@
 <?php
-if ( ! defined( 'ABSPATH' ) ) {
+if (!defined('ABSPATH')) {
     exit;
 }
 /**
@@ -11,38 +11,42 @@ if ( ! defined( 'ABSPATH' ) ) {
  *
  * @package    Essential Blocks
  */
-get_header();
+
+EBHelpers::eb_template_header();
+
 global $post;
-?>
-<main class="eb-fullwidth-container">
-    <div class="eb-fullwidth-content-wrapper">
-        <?php
-        /**
-         * Hooks anything before content
-         *
-         * @since 3.3.3
-         */
-        do_action( 'eb_before_fullwidth_content' );
-        ?>
-
-        <?php if ( have_posts() ) : ?>
+    ?>
+    <main class="eb-fullwidth-container">
+        <div class="eb-fullwidth-content-wrapper">
             <?php
-            while ( have_posts() ) :
-                the_post();
+            /**
+             * Hooks anything before content
+             *
+             * @since 3.3.3
+             */
+            do_action('eb_before_fullwidth_content');
+            ?>
+
+            <?php if (have_posts()) : ?>
+                <?php
+                while (have_posts()) :
+                    the_post();
                 ?>
-                <?php the_content(); ?>
-            <?php endwhile; ?>
-        <?php endif; ?>
+                    <?php the_content(); ?>
+                <?php endwhile; ?>
+            <?php endif; ?>
 
-        <?php
-        /**
-         * Hooks anything after content
-         *
-         * @since 3.3.3
-         */
-        do_action( 'eb_after_fullwidth_content' );
-        ?>
-    </div>
-</main>
+            <?php
+            /**
+             * Hooks anything after content
+             *
+             * @since 3.3.3
+             */
+            do_action('eb_after_fullwidth_content');
+            ?>
+        </div>
+    </main>
 
-<?php get_footer(); ?>
+    <?php
+    EBHelpers::eb_template_footer();
+    ?>

@@ -38,6 +38,13 @@ class EssentialBlocks
 
         // Templates
         Essential_Blocks_Page_Template::get_instance();
+
+        // load rest api
+        new EBRestApi();
+
+        // Patterns
+
+        new EssentialBlocksPatterns();
     }
 
     private function load_admin_dependencies()
@@ -47,6 +54,8 @@ class EssentialBlocks
         require_once ESSENTIAL_BLOCKS_DIR_PATH . '/includes/blocks-default.php';
         require_once ESSENTIAL_BLOCKS_DIR_PATH . '/includes/class-helpers.php';
         require_once ESSENTIAL_BLOCKS_DIR_PATH . '/includes/class-essential-blocks-page-template.php';
+        require_once ESSENTIAL_BLOCKS_DIR_PATH . '/includes/class-essential-blocks-patterns.php';
+        require_once ESSENTIAL_BLOCKS_DIR_PATH . '/includes/rest-api.php';
     }
     private function load_block_dependencies()
     {
@@ -150,9 +159,18 @@ class EssentialBlocks
             }
         }
 
-        if (in_array('wpforms-lite/wpforms.php', apply_filters('active_plugins', get_option('active_plugins')))) {
-            require_once ESSENTIAL_BLOCKS_DIR_PATH . '/blocks/wpforms.php';
+        if ($this->is_block_enabled('woo_product_grid')) {
+            if (in_array('woocommerce/woocommerce.php', apply_filters('active_plugins', get_option('active_plugins')))) {
+                require_once ESSENTIAL_BLOCKS_DIR_PATH . '/blocks/woo-product-grid.php';
+            }
         }
+
+        if ($this->is_block_enabled(('wpforms'))) {
+            if (count(array_intersect(array('wpforms-lite/wpforms.php', 'wpforms/wpforms.php'), apply_filters('active_plugins', get_option('active_plugins'))))) {
+                require_once ESSENTIAL_BLOCKS_DIR_PATH . '/blocks/wpforms.php';
+            }
+        }
+
         if ($this->is_block_enabled('advanced_image')) {
             require_once ESSENTIAL_BLOCKS_DIR_PATH . '/blocks/advanced-image.php';
         }

@@ -98,7 +98,7 @@ if (!function_exists('render_block_eb_post_grid_block')) {
 					'preset' => 'style-1',
 					'showThumbnail' => true,
 					'showTitle' => true,
-					'titleLength' => '10',
+					'titleLength' => '',
 					'titleTag' => 'h2',
 					'showContent' => true,
 					'contentLength' => 20,

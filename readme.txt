@@ -3,7 +3,7 @@ Contributors: wpdevteam, re_enter_rupok, asif2bd, rahat89, priyomukul, hztyfoon,
 Tags: gutenberg, blocks, editor, gutenberg blocks, block, visual editor, page builder
 Requires at least: 5.6
 Tested up to: 6.0
-Stable tag: 3.3.3
+Stable tag: 3.4.0
 License: GPLv3
 License URI: https://opensource.org/licenses/GPL-3.0
 
@@ -86,6 +86,7 @@ We have designed 30+ of the most useful blocks to improve how you use Gutenberg 
 - Fluent Forms - Design your Forms container, fields and choose preferred form layout to style Fluent Forms
 - Advanced Image - Customise images in Gutenberg to fit your exact needs
 - WPForms - Design stunning WPForms in minutes with plenty of controls & styling options
+- Woo Product Grid - Display WooCommerce products with stunning layouts, buttons, tags, ratings, and more.
 
 More blocks and demos coming soon (weekly update)
 
@@ -150,6 +151,18 @@ If you found the recent version of Essential Blocks isn't working or conflicting
 
 == Changelog ==
 
+= 3.4.0 - 15/06/2022 =
+- Added: New block **Woo Product Grid**
+- Added: Show patterns from Templately
+- Added: Button Open new tab option in Infobox
+- Improved: Converted style-handler to php for working perfectly with Reusable blocks and FSE
+- Improved: Pricing table block with new options and preset
+- Improved: Dual button block with open new tab option and fixed gradient background issue
+- Fixed: Page Template not working with block base theme
+- Fixed: Top menu incompatibility with ContentBerg theme [WordPress.org](https://wordpress.org/support/topic/top-menu-incompatibility/) issue
+- Fixed: Post Grid Title word length is not working in Frontend
+- Fixed: Advanced Heading separator icon position issue
+
 = 3.3.3 - 25/04/2022 =
 - Added: Reset button on accordion block for toggle speed
 - Added: Offset top option for Table of Content block
@@ -158,7 +171,7 @@ If you found the recent version of Essential Blocks isn't working or conflicting
 - Improved: Number of images shown on slider block
 
 = 3.3.2 - 25/04/2022 =
-- Fixed: Block deprication issues
+- Fixed: Block deprecation issues
 - Fixed: Blocks not showing in mobile & tab in Editor when use Animation
 - Fixed: Table of Content Sticky mode conflict with Animation
 - Fixed: Conflict with Gutenberg plugin

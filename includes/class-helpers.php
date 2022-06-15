@@ -89,8 +89,88 @@ class EBHelpers
     }
 
     /**
+     * API Query Builder
+     */
+    public static function woo_products_query_builder($attr)
+    {
+
+        $query_args = array(
+            'post_status' => 'publish',
+            'post_type' => 'product',
+            'posts_per_page' => isset($attr['per_page']) ? $attr['per_page'] : 10,
+            'orderby' => isset($attr['orderby']) ? $attr['orderby'] : 'date',
+            'order' => isset($attr['order']) ? $attr['order'] : 'desc',
+            'offset' => isset($attr['offset']) ? $attr['offset'] : 0,
+        );
+
+        if (isset($attr['orderby'])) {
+            switch ($attr['orderby']) {
+                case 'price':
+                    $query_args['meta_key'] = '_price';
+                    $query_args['orderby'] = 'meta_value_num';
+                    break;
+                case 'popular':
+                    $query_args['meta_key'] = 'total_sales';
+                    $query_args['orderby'] = 'meta_value_num';
+                    $query_args['order']    = 'desc';
+                    break;
+                case 'rating';
+                    $query_args['meta_key'] = '_wc_average_rating';
+                    $query_args['orderby'] = 'meta_value_num';
+                    break;
+                default:
+                    $query_args['orderby'] = $attr['orderby'];
+                    break;
+            }
+        }
+
+        if (isset($attr['tags']) && !empty($attr['tags'])) {
+            $query_args['tax_query'] = ['relation' => 'OR'];
+            $query_args['tax_query'][] = [
+                [
+                    'taxonomy' => 'product_tag',
+                    'field' => 'term_id',
+                    'terms' => explode(',', $attr['tags']),
+                ]
+            ];
+        }
+
+        if (isset($attr['categories']) && !empty($attr['categories'])) {
+
+            $query_args['tax_query'][] = [
+                [
+                    'taxonomy' => 'product_cat',
+                    'field' => 'term_id',
+                    'terms' => explode(',', $attr['categories']),
+                ],
+            ];
+        }
+
+        return $query_args;
+    }
+
+    /**
+     * array of object to string
+     */
+    public static function array_column_from_json($arr, $handle, $json = true)
+    {
+        $arr = $json ? json_decode($arr, true) : $arr;
+        $arr = array_column($arr, $handle);
+
+        return $arr;
+    }
+
+    /**
+     * check isset & not empty and return data
+     */
+    public static function get_data($arr, $key, $default = null)
+    {
+        return isset($arr[$key]) && !empty($arr[$key]) ? $arr[$key] : $default;
+    }
+
+    /**
      * Is Gutenberg Editor
-    */
+     */
     public static function eb_is_gutenberg_editor($pagenow, $param)
     {
         if ($pagenow == 'post-new.php' || $pagenow == 'post.php' || $pagenow == 'site-editor.php') {
@@ -102,5 +182,46 @@ class EBHelpers
         }
 
         return false;
+    }
+
+    /**
+     * EB Template: Header Area
+     */
+    public static function eb_template_header()
+    {
+        if (function_exists('wp_is_block_theme') && wp_is_block_theme()) { ?>
+            <!doctype html>
+            <html <?php language_attributes(); ?>>
+
+            <head>
+                <meta charset="<?php bloginfo('charset'); ?>">
+                <?php wp_head(); ?>
+            </head>
+
+            <body <?php body_class(); ?>>
+    <?php
+            wp_body_open();
+
+            block_header_area();
+        } else {
+            get_header();
+        }
+    }
+
+    /**
+     * EB Template: Footer Area
+     */
+    public static function eb_template_footer()
+    {
+        if (function_exists('wp_is_block_theme') && wp_is_block_theme()) {
+
+            block_footer_area();
+
+            wp_footer();
+
+            echo "</body></html>";
+        } else {
+            get_footer();
+        }
     }
 }

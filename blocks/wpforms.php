@@ -42,6 +42,7 @@ add_action('init', 'eb_wpforms_block_init');
 function essential_blocks_wpforms_render_callback($attributes)
 {
 
+
     if (!class_exists('\WPForms\WPForms')) {
         return;
     }
@@ -86,8 +87,10 @@ function essential_blocks_wpforms_render_callback($attributes)
         ob_start();
         echo sprintf(
             '<div class="eb-parent-wrapper eb-parent-%1$s %2$s">',
-            $blockId, $classHook
+            $blockId,
+            $classHook
         );
+
         echo '<div class="' . $blockId . " " . implode(" ", $wrapperClasses) . '">';
         wpforms_display($formId);
         echo '</div>';

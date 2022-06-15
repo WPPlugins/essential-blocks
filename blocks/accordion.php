@@ -42,7 +42,6 @@ function accordion_block_init()
 			'render_callback' => function ($attributes, $content) {
 				if (!is_admin()) {
 					wp_enqueue_script('essential-blocks-accordion-frontend');
-					wp_enqueue_style('essential-blocks-frontend-style');
 					wp_enqueue_style(
 						'eb-fontawesome-frontend',
 						plugins_url('assets/css/font-awesome5.css', dirname(__FILE__)),

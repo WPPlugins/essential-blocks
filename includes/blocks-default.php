@@ -192,6 +192,11 @@ class EBBlocks
                 'value' => 'advanced_tabs',
                 'visibility' => 'true',
             ],
+            'woo_product_grid' => [
+                'label' => __('Woocommerce Product Grid', 'essential-blocks'),
+                'value' => 'woo_product_grid',
+                'visibility' => 'true'
+            ],
             'advanced_image' => [
                 'label' => __('Advanced Image', 'essential-blocks'),
                 'value' => 'advanced_image',

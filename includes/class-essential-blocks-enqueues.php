@@ -147,6 +147,14 @@ class EssentialBlocksEnqueue
                 true
             );
 
+            wp_register_script(
+                'essential-blocks-patterns',
+                ESSENTIAL_BLOCKS_ADMIN_URL . 'assets/js/eb-patterns.js',
+                [],
+                ESSENTIAL_BLOCKS_VERSION,
+                true
+            );
+
             $controls_dependencies = include_once ESSENTIAL_BLOCKS_DIR_PATH . 'dist/controls.asset.php';
             $controls_dependencies['dependencies'][] = ESSENTIAL_BLOCKS_NAME . '-blocks-localize';
             wp_register_script(
@@ -171,7 +179,8 @@ class EssentialBlocksEnqueue
                 'fslightbox-js',
                 'essential-blocks-masonry',
                 'essential-blocks-typedjs',
-                'essential-blocks-slickjs'
+                'essential-blocks-slickjs',
+                'essential-blocks-patterns',
             );
             $blocks_dependencies_marged = array_merge(
                 $blocks_dependencies['dependencies'],
@@ -239,7 +248,7 @@ class EssentialBlocksEnqueue
         }
 
         /**
-         * Only for Admin Add/Edit Pages 
+         * Only for Admin Add/Edit Pages
          */
 
 
@@ -411,7 +420,6 @@ class EssentialBlocksEnqueue
                 'editor_type' => 'edit-site'
             ));
         }
-
         wp_localize_script(ESSENTIAL_BLOCKS_NAME . '-blocks-localize', 'EssentialBlocksLocalize', array(
             'eb_plugins_url' => ESSENTIAL_BLOCKS_URL,
             'eb_wp_version' => ESSENTIAL_BLOCKS_WP_VERSION,
@@ -421,7 +429,10 @@ class EssentialBlocksEnqueue
             'is_fluent_form_active' => defined('FLUENTFORM') ? true : false,
             'fluent_form_lists' => json_encode(EBHelpers::get_fluent_forms_list()),
             'is_wpforms_active' => class_exists('\WPForms\WPForms') ? 'true' : 'false',
-            'wpforms_lists' => json_encode(EBHelpers::get_wpforms_list())
+            'wpforms_lists' => json_encode(EBHelpers::get_wpforms_list()),
+            'is_templately_installed' => file_exists(ESSENTIAL_BLOCKS_DIR_PATH . '../templately/templately.php'),
+            'is_templately_active' => class_exists('Templately\Plugin'),
+            'woocommerce_active' => in_array('woocommerce/woocommerce.php', apply_filters('active_plugins', get_option('active_plugins'))) ? 'true' : 'false'
         ));
     }
 }
