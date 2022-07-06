@@ -174,6 +174,12 @@ class EssentialBlocks
         if ($this->is_block_enabled('advanced_image')) {
             require_once ESSENTIAL_BLOCKS_DIR_PATH . '/blocks/advanced-image.php';
         }
+        if ($this->is_block_enabled('post_carousel')) {
+            require_once ESSENTIAL_BLOCKS_DIR_PATH . '/blocks/post-carousel.php';
+        }
+        if ($this->is_block_enabled('advanced_video')) {
+            require_once ESSENTIAL_BLOCKS_DIR_PATH . '/blocks/advanced-video.php';
+        }
 
         require_once ESSENTIAL_BLOCKS_DIR_PATH . '/includes/category.php';
         require_once ESSENTIAL_BLOCKS_DIR_PATH . '/includes/font-loader.php';

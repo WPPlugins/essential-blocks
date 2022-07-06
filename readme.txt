@@ -3,7 +3,7 @@ Contributors: wpdevteam, re_enter_rupok, asif2bd, rahat89, priyomukul, hztyfoon,
 Tags: gutenberg, blocks, editor, gutenberg blocks, block, visual editor, page builder
 Requires at least: 5.6
 Tested up to: 6.0
-Stable tag: 3.4.0
+Stable tag: 3.5.0
 License: GPLv3
 License URI: https://opensource.org/licenses/GPL-3.0
 
@@ -55,38 +55,40 @@ We have extra-ordinary support team ready to help you. Ask your questions in the
 
 We have designed 30+ of the most useful blocks to improve how you use Gutenberg editor and allow you to climb the top of your design capabilities.
 
-- Accordion - Add beautiful accordions in your pages, posts, and anywhere.
-- Button - Quickly add modern buttons with hover effect in your post or page
-- Call To Action - Design call-to-action buttons before a blink
-- Countdown - Include a countdown time to boost your click-through rates
-- Flipbox - Use animated Flip Boxes to highlight any content inside your page in a great way
-- Infobox - Design beautiful info box from predefined styles
-- Notice - Inform your users with specific Notice information and let them stay well aware about what's imprtant
-- Pricing Table - Create Pricing Tables within minutes that converts
-- Social Icons - Let them share your content with different social media platforms.
-- Team Member - Feature your team members with few clicks
-- Testimonial - Showcase what others said about your brand & Increase Your Credibility
-- Progress Bar - Display how far the specific task or still is in the process
-- Interactive Promo - Showcase your content heading in an amazing way
-- Image Comparison - Let your viewers compare between two images
-- Wrapper - Place any block within the wrapper and style the wrapper
-- Instagram Feed - Display your Instagram Feed beautifully
-- Image Gallery - Show your image gallery with beautiful grid and lightbox
-- Advanced Heading - Advanced Heading block with lots of customization options
-- Dual Button - Show dual button with nice text or icon separator.
-- Parallax Slider - Create a fancy slider to showcase your team or any image gallery.
-- Typing Text -  Design your page using Typing text with an eye-catching typing effect.
-- Toggle Content -  Switch content or blocks with a beautiful switcher.
-- Number Counter -  Put spotlight in important statistics to attract visitors.
-- Row - Create complex Row layouts with plenty of styling controls & responsive options.
-- Post grid - Create a stunning and interactive visualization for your blogs in a grid layout with Post Grid block.
-- Table of Contents - Insert Table of Contents on your posts/pages and enhance user experience on your WordPress website
-- Featured List - Make your website interactive with feature list
-- Advanced Tab - Display nested tabs to display key information on an instance in an interactive manner
-- Fluent Forms - Design your Forms container, fields and choose preferred form layout to style Fluent Forms
-- Advanced Image - Customise images in Gutenberg to fit your exact needs
-- WPForms - Design stunning WPForms in minutes with plenty of controls & styling options
-- Woo Product Grid - Display WooCommerce products with stunning layouts, buttons, tags, ratings, and more.
+- **[Accordion](https://essential-blocks.com/demo/accordion/)** - Add beautiful accordions in your pages, posts, and anywhere.
+- **[Button](https://essential-blocks.com/demo/button/)** - Quickly add modern buttons with hover effect in your post or page
+- **[Call To Action](https://essential-blocks.com/demo/call-to-action/)** - Design call-to-action buttons before a blink
+- **[Countdown](https://essential-blocks.com/demo/countdown/)** - Include a countdown time to boost your click-through rates
+- **[Flipbox](https://essential-blocks.com/demo/flipbox/)** - Use animated Flip Boxes to highlight any content inside your page in a great way
+- **[Infobox](https://essential-blocks.com/demo/infobox/)** - Design beautiful info box from predefined styles
+- **[Notice](https://essential-blocks.com/demo/notice/)** - Inform your users with specific Notice information and let them stay well aware about what's imprtant
+- **[Pricing Table](https://essential-blocks.com/demo/pricing-table/)** - Create Pricing Tables within minutes that converts
+- **[Social Icons](https://essential-blocks.com/demo/social-icons/)** - Let them share your content with different social media platforms.
+- **[Team Member](https://essential-blocks.com/demo/team-member/)** - Feature your team members with few clicks
+- **[Testimonial](https://essential-blocks.com/demo/testimonial/)** - Showcase what others said about your brand & Increase Your Credibility
+- **[Progress Bar](https://essential-blocks.com/demo/progress-bar/)** - Display how far the specific task or still is in the process
+- **[Interactive Promo](https://essential-blocks.com/demo/interactive-promo/)** - Showcase your content heading in an amazing way
+- **[Image Comparison](https://essential-blocks.com/demo/image-comparison/)** - Let your viewers compare between two images
+- **[Wrapper](https://essential-blocks.com/demo/wrapper/)** - Place any block within the wrapper and style the wrapper
+- **[Instagram Feed](https://essential-blocks.com/demo/instagram-feed/)** - Display your Instagram Feed beautifully
+- **[Image Gallery](https://essential-blocks.com/demo/image-gallery/)** - Show your image gallery with beautiful grid and lightbox
+- **[Advanced Heading](https://essential-blocks.com/demo/advanced-heading/)** - Advanced Heading block with lots of customization options
+- **[Dual Button](https://essential-blocks.com/demo/dual-button/)** - Show dual button with nice text or icon separator.
+- **[Parallax Slider](https://essential-blocks.com/demo/parallax-slider/)** - Create a fancy slider to showcase your team or any image gallery.
+- **[Typing Text](https://essential-blocks.com/demo/typing-text/)** -  Design your page using Typing text with an eye-catching typing effect.
+- **[Toggle Content](https://essential-blocks.com/demo/toggle-content/)** -  Switch content or blocks with a beautiful switcher.
+- **[Number Counter](https://essential-blocks.com/demo/number-counter/)** -  Put spotlight in important statistics to attract visitors.
+- **[Row](https://essential-blocks.com/demo/row/)** - Create complex Row layouts with plenty of styling controls & responsive options.
+- **[Post grid](https://essential-blocks.com/demo/post-grid/)** - Create a stunning and interactive visualization for your blogs in a grid layout with Post Grid block.
+- **[Table of Contents](https://essential-blocks.com/demo/table-of-content/)** - Insert Table of Contents on your posts/pages and enhance user experience on your WordPress website
+- **[Featured List](https://essential-blocks.com/demo/feature-list/)** - Make your website interactive with feature list
+- **[Advanced Tab](https://essential-blocks.com/demo/advanced-tab/)** - Display nested tabs to display key information on an instance in an interactive manner
+- **[Fluent Forms](https://essential-blocks.com/demo/fluent-form/)** - Design your Forms container, fields and choose preferred form layout to style Fluent Forms
+- **[Advanced Image](https://essential-blocks.com/demo/advanced-image/)** - Customise images in Gutenberg to fit your exact needs
+- **[WPForms](https://essential-blocks.com/demo/wpform/)** - Design stunning WPForms in minutes with plenty of controls & styling options
+- **[Woo Product Grid](https://essential-blocks.com/demo/woo-product-grid)** - Display WooCommerce products with stunning layouts, buttons, tags, ratings, and more.
+- **[Post Carousel](https://essential-blocks.com/demo/post-carousel)** - Showcase your posts creatively with an animated, dynamic carousel
+- **[Advanced Video](https://essential-blocks.com/demo/advanced-video)** - Add extra styling and unique customization to your videos and amaze site visitors
 
 More blocks and demos coming soon (weekly update)
 
@@ -151,16 +153,25 @@ If you found the recent version of Essential Blocks isn't working or conflicting
 
 == Changelog ==
 
+= 3.5.0 - 06/07/2022 =
+- Added: New block **Advanced Video**
+- Added: New block **Post Carousel**
+- Added: Link option for image slider in slider block
+- Added: Title hover color, Content section background, border & shadow, Padding option on feature list block
+- Added: Open in new tab option for social block, team member block, call to action block
+- Fixed: Image captions not syncing for the new image in slider block
+- Fixed: few issues on Woo Product Grid
+- Fixed: Wrapper block width issue for inner wrapper
+
 = 3.4.0 - 15/06/2022 =
 - Added: New block **Woo Product Grid**
 - Added: Show patterns from Templately
-- Added: Button Open new tab option in Infobox
 - Improved: Converted style-handler to php for working perfectly with Reusable blocks and FSE
 - Improved: Pricing table block with new options and preset
 - Improved: Dual button block with open new tab option and fixed gradient background issue
 - Fixed: Page Template not working with block base theme
 - Fixed: Top menu incompatibility with ContentBerg theme [WordPress.org](https://wordpress.org/support/topic/top-menu-incompatibility/) issue
-- Fixed: Post Grid Title word length is not working in Frontend
+- Fixed: Title word length is not working in editor
 - Fixed: Advanced Heading separator icon position issue
 
 = 3.3.3 - 25/04/2022 =

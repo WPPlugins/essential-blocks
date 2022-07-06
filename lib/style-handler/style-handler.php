@@ -99,11 +99,6 @@ if (!class_exists('EbStyleHandler')) {
 				return;
 			}
 
-			//If This page isn't Gutenberg Editor, return
-			// if ( !in_array($post_type, $allowed_post_types)) {
-			// 	return;
-			// }
-
 			if ($post_type === 'wp_template_part' || $post_type === 'wp_template') {
 				$post = get_post($post_id);
 				$parsed_content = parse_blocks($post->post_content);
@@ -111,8 +106,11 @@ if (!class_exists('EbStyleHandler')) {
 				$parsed_content = parse_blocks($post->post_content);
 			}
 
+			if (empty($parsed_content)) {
+				delete_post_meta($post_id, '_eb_reusable_block_ids');
+			}
+
 			if (is_array($parsed_content) && !empty($parsed_content)) {
-				
 				$eb_blocks = [];
 				$recursive_response = EbStyleHandlerParseCss::eb_block_style_recursive($parsed_content, $eb_blocks);
 				$reusable_Blocks = $recursive_response['reusableBlocks'];
@@ -121,27 +119,11 @@ if (!class_exists('EbStyleHandler')) {
 				$style = EbStyleHandlerParseCss::blocks_to_style_array($recursive_response);
 
 				if ($post->post_type === 'wp_block') {
-					$reusableIds = get_post_meta($post_id, '_eb_reusable_block_ids', true);
-					if (!empty($reusableIds) && is_array($reusableIds)) {
-						$reusableIds[] = $post_id;
-						update_post_meta($post_id, '_eb_reusable_block_ids', $reusableIds);
-					} else {
-						update_post_meta($post_id, '_eb_reusable_block_ids', [$post_id]);
-					}
 					$this->write_reusable_block_css($style, $post_id);
 				} else {
-					$this->write_block_css($style, $post); //Write CSS file for this page
-				}
-
-				//Write CSS file for Reusable Blocks
-				$reusableIds = [];
-				if ($reusable_Blocks && is_array($reusable_Blocks)) {
-					foreach ($reusable_Blocks as $id => $block) {
-						$reusableIds[] = $id;
-						$style = EbStyleHandlerParseCss::blocks_to_style_array($block);
-						$this->write_reusable_block_css($style, $id);
-					}
+					$reusableIds = $reusable_Blocks && is_array($reusable_Blocks) ? array_keys($reusable_Blocks) : [];
 					update_post_meta($post_id, '_eb_reusable_block_ids', $reusableIds);
+					$this->write_block_css($style, $post); //Write CSS file for this page
 				}
 			}
 		}

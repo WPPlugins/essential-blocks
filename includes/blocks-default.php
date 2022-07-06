@@ -193,7 +193,7 @@ class EBBlocks
                 'visibility' => 'true',
             ],
             'woo_product_grid' => [
-                'label' => __('Woocommerce Product Grid', 'essential-blocks'),
+                'label' => __('Woo Product Grid', 'essential-blocks'),
                 'value' => 'woo_product_grid',
                 'visibility' => 'true'
             ],
@@ -205,6 +205,16 @@ class EBBlocks
             'wpforms' => [
                 'label' => __('WPForms', 'essential-blocks'),
                 'value' => 'wpforms',
+                'visibility' => 'true',
+            ],
+            'post_carousel' => [
+                'label' => __('Post Carousel', 'essential-blocks'),
+                'value' => 'post_carousel',
+                'visibility' => 'true',
+            ],
+            'advanced_video' => [
+                'label' => __('Advanced Video', 'essential-blocks'),
+                'value' => 'advanced_video',
                 'visibility' => 'true',
             ],
         ];

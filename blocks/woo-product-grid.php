@@ -61,6 +61,7 @@ function eb_woo_product_grid_callback($attributes)
     $showPrice      = isset($attributes["showPrice"]) ? $attributes["showPrice"] : true;
     $showSaleBadge  = EBHelpers::get_data($attributes, 'showSaleBadge', true);
     $queryData      = EBHelpers::get_data($attributes, 'queryData', array());
+    $productDescLength = EBHelpers::get_data($attributes, 'productDescLength', 5);
 
     $isCustomCartBtn    = EBHelpers::get_data($attributes, 'isCustomCartBtn', false);
     $simpleCartText     = EBHelpers::get_data($attributes, 'simpleCartText', 'Buy Now');
@@ -187,7 +188,10 @@ function eb_woo_product_grid_callback($attributes)
                                                 } ?>
                                             </div>
                                         <?php } ?>
-                                        <p class="eb-woo-product-details"><?php echo substr(strip_tags(get_the_content()), 0, 65); ?></p>
+                                        <p class="eb-woo-product-details"><?php 
+                                        $str_arr = str_word_count(get_the_content(),1);
+                                        echo implode(" ", array_slice($str_arr,0,(int)$productDescLength));
+                                        ?></p>
                                         <div class="eb-woo-product-button-list"><?php woocommerce_template_loop_add_to_cart(); ?></div>
                                     </div>
                                 </div>
