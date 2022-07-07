@@ -148,7 +148,7 @@ if(!class_exists('EssentialBlocksPatterns')) {
         private function get_from_api()
         {
             $response = wp_remote_get(
-                $this->api_url,
+                $this->api_url
             );
 
             if(is_wp_error($response)){

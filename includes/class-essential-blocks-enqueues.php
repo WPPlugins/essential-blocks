@@ -11,7 +11,8 @@ class EssentialBlocksEnqueue
     public function __construct()
     {
         global $pagenow;
-        $this->is_gutenberg_editor = EBHelpers::eb_is_gutenberg_editor($pagenow, $_SERVER['QUERY_STRING']);
+        $parsed_url = parse_url($_SERVER['REQUEST_URI']);
+        $this->is_gutenberg_editor = EBHelpers::eb_is_gutenberg_editor($pagenow, isset($parsed_url['query']) ? $parsed_url['query'] : '');
 
         add_action('admin_init', array($this, 'enqueue_styles'));
         add_action('admin_init', array($this, 'enqueue_scripts'));
