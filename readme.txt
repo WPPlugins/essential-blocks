@@ -3,7 +3,7 @@ Contributors: wpdevteam, re_enter_rupok, asif2bd, rahat89, priyomukul, hztyfoon,
 Tags: gutenberg, blocks, editor, gutenberg blocks, block, visual editor, page builder
 Requires at least: 5.6
 Tested up to: 6.0
-Stable tag: 3.5.1
+Stable tag: 3.5.2
 License: GPLv3
 License URI: https://opensource.org/licenses/GPL-3.0
 
@@ -152,6 +152,14 @@ Yes. You will need the Gutenberg block editor installed and activated in your Wo
 If you found the recent version of Essential Blocks isn't working or conflicting with other plugins then you can use earlier versions of the plugin.
 
 == Changelog ==
+
+= 3.5.2 - 21/07/2022 =
+- Added: Add/Remove/Duplicate columns in Row/Column block
+- Added: Custom ordering in Row/Column block
+- Fixed: Responsive gap issues in Row/Column block
+- Fixed: Feature list not working since 3.5.1
+- Fixed: Image Gallery lightbox not loading external images
+- Fixed: Image Gallery Masonary design issue with Twenty Twenty Two theme
 
 = 3.5.1 - 07/07/2022 =
 - Fixed: Trailing comma from patterns api call

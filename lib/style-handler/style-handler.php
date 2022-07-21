@@ -111,9 +111,11 @@ if (!class_exists('EbStyleHandler')) {
 			}
 
 			if (is_array($parsed_content) && !empty($parsed_content)) {
+
 				$eb_blocks = [];
 				$recursive_response = EbStyleHandlerParseCss::eb_block_style_recursive($parsed_content, $eb_blocks);
-				$reusable_Blocks = $recursive_response['reusableBlocks'];
+				$reusable_Blocks = !empty($recursive_response['reusableBlocks']) ? $recursive_response['reusableBlocks'] : array();
+
 				unset($recursive_response["reusableBlocks"]);
 
 				$style = EbStyleHandlerParseCss::blocks_to_style_array($recursive_response);
