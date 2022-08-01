@@ -16,12 +16,183 @@ class EssentialBlocksEnqueue
 
         add_action('admin_init', array($this, 'enqueue_styles'));
         add_action('admin_init', array($this, 'enqueue_scripts'));
+        add_action('enqueue_block_editor_assets', array($this, 'enqueue_block_assets'));
 
         //Localize for both frontend and backend
         add_action('init', array($this, 'localize_enqueue_scripts'));
 
-        add_action('admin_init', array($this, 'fronend_backend_assets'));
+        add_action('enqueue_block_editor_assets', array($this, 'fronend_backend_assets'));
         add_action('wp_enqueue_scripts', array($this, 'fronend_backend_assets'));
+    }
+
+    public function enqueue_block_assets()
+    {
+        /**
+         * Scripts
+         */
+        wp_register_script(
+            'essential-blocks-twenty-move',
+            ESSENTIAL_BLOCKS_ADMIN_URL . 'assets/js/jquery.event.move.js',
+            array(),
+            ESSENTIAL_BLOCKS_VERSION,
+            true
+        );
+
+        wp_register_script(
+            'essential-blocks-image-loaded',
+            ESSENTIAL_BLOCKS_ADMIN_URL . 'assets/js/images-loaded.min.js',
+            array(),
+            ESSENTIAL_BLOCKS_VERSION,
+            true
+        );
+
+        wp_register_script(
+            'essential-blocks-isotope',
+            ESSENTIAL_BLOCKS_ADMIN_URL . 'assets/js/isotope.pkgd.min.js',
+            array(),
+            ESSENTIAL_BLOCKS_VERSION,
+            true
+        );
+
+        wp_register_script(
+            'essential-blocks-twenty-twenty',
+            ESSENTIAL_BLOCKS_ADMIN_URL . 'assets/js/jquery.twentytwenty.js',
+            array(),
+            ESSENTIAL_BLOCKS_VERSION,
+            true
+        );
+
+        wp_register_script(
+            'fslightbox-js',
+            ESSENTIAL_BLOCKS_ADMIN_URL . 'assets/js/fslightbox.min.js',
+            array('jquery'),
+            ESSENTIAL_BLOCKS_VERSION,
+            true
+        );
+
+        wp_register_script(
+            'essential-blocks-masonry',
+            ESSENTIAL_BLOCKS_ADMIN_URL . 'assets/js/masonry.min.js',
+            array('jquery'),
+            ESSENTIAL_BLOCKS_VERSION,
+            true
+        );
+
+        wp_register_script(
+            'essential-blocks-typedjs',
+            ESSENTIAL_BLOCKS_ADMIN_URL . 'assets/js/typed.min.js',
+            array('jquery'),
+            ESSENTIAL_BLOCKS_VERSION,
+            true
+        );
+
+        wp_register_script(
+            'essential-blocks-slickjs',
+            ESSENTIAL_BLOCKS_ADMIN_URL . 'assets/js/slick.min.js',
+            array('jquery'),
+            ESSENTIAL_BLOCKS_VERSION,
+            true
+        );
+
+        wp_register_script(
+            'essential-blocks-patterns',
+            ESSENTIAL_BLOCKS_ADMIN_URL . 'assets/js/eb-patterns.js',
+            [],
+            ESSENTIAL_BLOCKS_VERSION,
+            true
+        );
+
+        $controls_dependencies = include_once ESSENTIAL_BLOCKS_DIR_PATH . 'dist/controls.asset.php';
+        $controls_dependencies['dependencies'][] = ESSENTIAL_BLOCKS_NAME . '-blocks-localize';
+        wp_register_script(
+            "essential-blocks-controls-util",
+            ESSENTIAL_BLOCKS_ADMIN_URL . 'dist/controls.js',
+            $controls_dependencies['dependencies'],
+            $controls_dependencies['version'],
+            true
+        );
+
+        /**
+         * Combined All Block Dependencies
+         */
+        $blocks_dependencies = include_once ESSENTIAL_BLOCKS_DIR_PATH . 'dist/index.asset.php';
+        $blocks_dependencies_thirdparty = array(
+            'essential-blocks-vendor-bundle',
+            'essential-blocks-controls-util',
+            'essential-blocks-twenty-move',
+            'essential-blocks-image-loaded',
+            'essential-blocks-isotope',
+            'essential-blocks-twenty-twenty',
+            'fslightbox-js',
+            'essential-blocks-masonry',
+            'essential-blocks-typedjs',
+            'essential-blocks-slickjs',
+            'essential-blocks-patterns',
+        );
+        $blocks_dependencies_marged = array_merge(
+            $blocks_dependencies['dependencies'],
+            $blocks_dependencies_thirdparty
+        );
+
+        /**
+         * Register All Block Dependencies
+         */
+        wp_register_script(
+            'essential-blocks-editor-script',
+            ESSENTIAL_BLOCKS_ADMIN_URL . 'dist/index.js',
+            $blocks_dependencies_marged,
+            $blocks_dependencies['version'],
+            true
+        );
+
+        /**
+         * Blocks Enable Disable JS
+         */
+        $enabledisable_dependencies = include_once ESSENTIAL_BLOCKS_DIR_PATH . 'lib/enable-disable-blocks/index.asset.php';
+        $enabledisable_dependencies['dependencies'][] = ESSENTIAL_BLOCKS_NAME . '-blocks-localize';
+        $enabledisable_dependencies['dependencies'][] = 'essential-blocks-editor-script';
+        wp_enqueue_script(
+            "essential-blocks-enable-disable",
+            ESSENTIAL_BLOCKS_ADMIN_URL . 'lib/enable-disable-blocks/index.js',
+            $enabledisable_dependencies['dependencies'],
+            $enabledisable_dependencies['version'],
+            true
+        );
+
+        /**
+         * Styles
+         */
+        //If vendor files has css and extists
+        if (file_exists(plugin_dir_path(__FILE__) . 'vendor-bundle/style.css')) {
+            wp_enqueue_style(
+                ESSENTIAL_BLOCKS_NAME . '-admin-vendor-style',
+                ESSENTIAL_BLOCKS_ADMIN_URL . 'vendor-bundle/style.css',
+                array(),
+                ESSENTIAL_BLOCKS_VERSION,
+                'all'
+            );
+        }
+
+        /**
+         * Register All third party CSS here
+         */
+        wp_register_style(
+            ESSENTIAL_BLOCKS_NAME . '-editor-css',
+            ESSENTIAL_BLOCKS_ADMIN_URL . 'dist/controls.css',
+            array(
+                'slick-style',
+                'fslightbox-style',
+                'twenty-twenty-style-image-comparison',
+                'hover-effects-style',
+                'essential-blocks-hover-css',
+                'fontpicker-material-theme',
+                'fontpicker-default-theme',
+                'eb-fontawesome-admin',
+                'essential-blocks-frontend-style',
+            ),
+            ESSENTIAL_BLOCKS_VERSION,
+            'all'
+        );
     }
 
     public function enqueue_scripts()
@@ -84,134 +255,6 @@ class EssentialBlocksEnqueue
          * Only for Blocks Pages
          */
         if ($this->is_gutenberg_editor) {
-            wp_register_script(
-                'essential-blocks-twenty-move',
-                ESSENTIAL_BLOCKS_ADMIN_URL . 'assets/js/jquery.event.move.js',
-                array(),
-                ESSENTIAL_BLOCKS_VERSION,
-                true
-            );
-
-            wp_register_script(
-                'essential-blocks-image-loaded',
-                ESSENTIAL_BLOCKS_ADMIN_URL . 'assets/js/images-loaded.min.js',
-                array(),
-                ESSENTIAL_BLOCKS_VERSION,
-                true
-            );
-
-            wp_register_script(
-                'essential-blocks-isotope',
-                ESSENTIAL_BLOCKS_ADMIN_URL . 'assets/js/isotope.pkgd.min.js',
-                array(),
-                ESSENTIAL_BLOCKS_VERSION,
-                true
-            );
-
-            wp_register_script(
-                'essential-blocks-twenty-twenty',
-                ESSENTIAL_BLOCKS_ADMIN_URL . 'assets/js/jquery.twentytwenty.js',
-                array(),
-                ESSENTIAL_BLOCKS_VERSION,
-                true
-            );
-
-            wp_register_script(
-                'fslightbox-js',
-                ESSENTIAL_BLOCKS_ADMIN_URL . 'assets/js/fslightbox.min.js',
-                array('jquery'),
-                ESSENTIAL_BLOCKS_VERSION,
-                true
-            );
-
-            wp_register_script(
-                'essential-blocks-masonry',
-                ESSENTIAL_BLOCKS_ADMIN_URL . 'assets/js/masonry.min.js',
-                array('jquery'),
-                ESSENTIAL_BLOCKS_VERSION,
-                true
-            );
-
-            wp_register_script(
-                'essential-blocks-typedjs',
-                ESSENTIAL_BLOCKS_ADMIN_URL . 'assets/js/typed.min.js',
-                array('jquery'),
-                ESSENTIAL_BLOCKS_VERSION,
-                true
-            );
-
-            wp_register_script(
-                'essential-blocks-slickjs',
-                ESSENTIAL_BLOCKS_ADMIN_URL . 'assets/js/slick.min.js',
-                array('jquery'),
-                ESSENTIAL_BLOCKS_VERSION,
-                true
-            );
-
-            wp_register_script(
-                'essential-blocks-patterns',
-                ESSENTIAL_BLOCKS_ADMIN_URL . 'assets/js/eb-patterns.js',
-                [],
-                ESSENTIAL_BLOCKS_VERSION,
-                true
-            );
-
-            $controls_dependencies = include_once ESSENTIAL_BLOCKS_DIR_PATH . 'dist/controls.asset.php';
-            $controls_dependencies['dependencies'][] = ESSENTIAL_BLOCKS_NAME . '-blocks-localize';
-            wp_register_script(
-                "essential-blocks-controls-util",
-                ESSENTIAL_BLOCKS_ADMIN_URL . 'dist/controls.js',
-                $controls_dependencies['dependencies'],
-                $controls_dependencies['version'],
-                true
-            );
-
-            /**
-             * Combined All Block Dependencies
-             */
-            $blocks_dependencies = include_once ESSENTIAL_BLOCKS_DIR_PATH . 'dist/index.asset.php';
-            $blocks_dependencies_thirdparty = array(
-                'essential-blocks-vendor-bundle',
-                'essential-blocks-controls-util',
-                'essential-blocks-twenty-move',
-                'essential-blocks-image-loaded',
-                'essential-blocks-isotope',
-                'essential-blocks-twenty-twenty',
-                'fslightbox-js',
-                'essential-blocks-masonry',
-                'essential-blocks-typedjs',
-                'essential-blocks-slickjs',
-                'essential-blocks-patterns',
-            );
-            $blocks_dependencies_marged = array_merge(
-                $blocks_dependencies['dependencies'],
-                $blocks_dependencies_thirdparty
-            );
-
-            /**
-             * Register All Block Dependencies
-             */
-            wp_register_script(
-                'essential-blocks-editor-script',
-                ESSENTIAL_BLOCKS_ADMIN_URL . 'dist/index.js',
-                $blocks_dependencies_marged,
-                $blocks_dependencies['version'],
-                true
-            );
-
-            /**
-             * Blocks Enable Disable JS
-             */
-            $enabledisable_dependencies = include_once ESSENTIAL_BLOCKS_DIR_PATH . 'lib/enable-disable-blocks/index.asset.php';
-            $enabledisable_dependencies['dependencies'][] = ESSENTIAL_BLOCKS_NAME . '-blocks-localize';
-            $enabledisable_dependencies['dependencies'][] = 'essential-blocks-editor-script';
-            wp_enqueue_script(
-                "essential-blocks-enable-disable",
-                ESSENTIAL_BLOCKS_ADMIN_URL . 'lib/enable-disable-blocks/index.js',
-                $enabledisable_dependencies['dependencies'],
-                $enabledisable_dependencies['version'],
-                true
-            );
         }
     }
 
@@ -254,38 +297,6 @@ class EssentialBlocksEnqueue
 
 
         if ($this->is_gutenberg_editor) {
-
-            //If vendor files has css and extists
-            if (file_exists(plugin_dir_path(__FILE__) . 'vendor-bundle/style.css')) {
-                wp_enqueue_style(
-                    ESSENTIAL_BLOCKS_NAME . '-admin-vendor-style',
-                    ESSENTIAL_BLOCKS_ADMIN_URL . 'vendor-bundle/style.css',
-                    array(),
-                    ESSENTIAL_BLOCKS_VERSION,
-                    'all'
-                );
-            }
-
-            /**
-             * Register All third party CSS here
-             */
-            wp_register_style(
-                ESSENTIAL_BLOCKS_NAME . '-editor-css',
-                ESSENTIAL_BLOCKS_ADMIN_URL . 'dist/controls.css',
-                array(
-                    'slick-style',
-                    'fslightbox-style',
-                    'twenty-twenty-style-image-comparison',
-                    'hover-effects-style',
-                    'essential-blocks-hover-css',
-                    'fontpicker-material-theme',
-                    'fontpicker-default-theme',
-                    'eb-fontawesome-admin',
-                    'essential-blocks-frontend-style',
-                ),
-                ESSENTIAL_BLOCKS_VERSION,
-                'all'
-            );
         }
     }
 
@@ -401,6 +412,7 @@ class EssentialBlocksEnqueue
 
     public function localize_enqueue_scripts()
     {
+        
 
         wp_enqueue_script(
             ESSENTIAL_BLOCKS_NAME . '-blocks-localize',

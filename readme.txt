@@ -1,9 +1,9 @@
 === Essential Blocks for Gutenberg ===
 Contributors: wpdevteam, re_enter_rupok, asif2bd, rahat89, priyomukul, hztyfoon, fencermonir, jamilbd07
-Tags: gutenberg, blocks, editor, gutenberg blocks, block, visual editor, page builder
+Tags: block, gutenberg, blocks, editor, button, post grid, TOC, countdown, progress bar, flipbox, advanced tab, slider, gutenberg blocks, gutenberg editor, forms, woocommerce, template
 Requires at least: 5.6
 Tested up to: 6.0
-Stable tag: 3.5.2
+Stable tag: 3.5.3
 License: GPLv3
 License URI: https://opensource.org/licenses/GPL-3.0
 
@@ -152,6 +152,11 @@ Yes. You will need the Gutenberg block editor installed and activated in your Wo
 If you found the recent version of Essential Blocks isn't working or conflicting with other plugins then you can use earlier versions of the plugin.
 
 == Changelog ==
+
+= 3.5.3 - 01/08/2022 =
+- Added: Block support in Widget
+- Fixed: Row/Column block duplicate issue and alignment issue fix
+- Fixed: Reusable block in FSE style generation Issue
 
 = 3.5.2 - 21/07/2022 =
 - Added: Add/Remove/Duplicate columns in Row/Column block
