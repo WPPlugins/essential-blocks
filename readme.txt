@@ -3,7 +3,7 @@ Contributors: wpdevteam, re_enter_rupok, asif2bd, rahat89, priyomukul, hztyfoon,
 Tags: block, gutenberg, blocks, editor, button, post grid, TOC, countdown, progress bar, flipbox, advanced tab, slider, gutenberg blocks, gutenberg editor, forms, woocommerce, template
 Requires at least: 5.6
 Tested up to: 6.0
-Stable tag: 3.5.4
+Stable tag: 3.5.5
 License: GPLv3
 License URI: https://opensource.org/licenses/GPL-3.0
 
@@ -152,6 +152,11 @@ Yes. You will need the Gutenberg block editor installed and activated in your Wo
 If you found the recent version of Essential Blocks isn't working or conflicting with other plugins then you can use earlier versions of the plugin.
 
 == Changelog ==
+
+= 3.5.5 - 22/08/2022 =
+- Fixed: Featured list Connector Issue with Alignment
+- Fixed: TOC Heading issue with wrapper border radius
+- Fixed: Advanced Video attempt recovery issue
 
 = 3.5.4 - 11/08/2022 =
 - Added: Featured list Connector Option
