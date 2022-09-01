@@ -412,7 +412,7 @@ class EssentialBlocksEnqueue
 
     public function localize_enqueue_scripts()
     {
-        
+
 
         wp_enqueue_script(
             ESSENTIAL_BLOCKS_NAME . '-blocks-localize',

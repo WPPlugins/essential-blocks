@@ -1,105 +1,116 @@
 === Essential Blocks for Gutenberg ===
-Contributors: wpdevteam, re_enter_rupok, asif2bd, rahat89, priyomukul, hztyfoon, fencermonir, jamilbd07
-Tags: block, gutenberg, blocks, editor, button, post grid, TOC, countdown, progress bar, flipbox, advanced tab, slider, gutenberg blocks, gutenberg editor, forms, woocommerce, template
+Contributors: wpdevteam, re_enter_rupok, asif2bd, rahat89, priyomukul, hztyfoon, fencermonir, jamilbd07, sumaiyasiddika
+Tags: gutenberg, blocks, editor, gutenberg blocks, block, visual editor, page builder
 Requires at least: 5.6
 Tested up to: 6.0
-Stable tag: 3.5.5
+Stable tag: 3.6.0
 License: GPLv3
 License URI: https://opensource.org/licenses/GPL-3.0
 
 The Essential Blocks Library for WordPress Gutenberg Editor.
 
 == Description ==
+Bring your creative visions to life with **[Essential Blocks for Gutenberg](https://essential-blocks.com/)**, the ultimate blocks library for WordPress!
+Enhance your Gutenberg experience with **35+ unique blocks** (more coming soon). Add power to the block editor using our easy-to-use blocks which are designed to make your next WordPress page or posts design easier and prettier than ever before.
 
-[Essential Blocks](https://essential-blocks.com/) Plugin for WordPress Gutenberg editor comes from the developer of most popular elements library [Essential Addons for Elementor](https://wordpress.org/plugins/essential-addons-for-elementor-lite/).
+https://youtu.be/PnZx4ZOMyzI
 
+##DESIGN OUTSTANDING WEB PAGES WITH ADVANCED GUTENBERG BLOCKS LIBRARY!
 
-Add powers to your page and post builder using our easy-to-use blocks those were designed to make your next WordPress page and posts design easier and prettier than ever before.
+[See It In Action: check out all the interactive block demos in one place.](https://essential-blocks.com/demo/)
 
+###✨ COMPLETELY CUSTOMIZABLE
 
-Enhance your Gutenberg experience with 30+ creative blocks (More coming soon). Add powers to your WordPress editor using our easy-to-use blocks which are designed to make your next WordPress page or posts design easier and prettier than ever before.
+Each block comes with a bunch of options to control every possible aspect of your website design. You can design your page with endless customization options using this amazing Gutenberg blocks plugin.
 
-[Check out all interactive block demos from one place](https://essential-blocks.com/demo/)
+###⚡ LIGHT WEIGHT & INSTANT LOADING
 
-https://www.youtube.com/watch?v=9svZxQOIR2c&ab_channel=WPDeveloper
+No extra resources or messy codes to slow down your website. Optimized for super fast loading and instant live editing.
 
-### DESIGN OUTSTANDING WEB PAGES WITH ADVANCED GUTENBERG BLOCKS LIBRARY!
+###⚙️ BLOCKS CONTROL OPTION
+Enable and disable individual blocks to make your page loading faster and smoother. You can deactivate unnecessary blocks to keep the site lightweight.
 
+###💻 RESPONSIVE ON ALL DEVICES
+Directly from your Gutenberg block editor, you can control each block’s responsiveness individually. With flexible responsive customization options, make your website user friendly for all devices.
 
-### Completely Customizable
+###💫 ADVANCED ANIMATION FEATURE
+With our latest exclusive feature, the animation you can design every block with a stunning animated appearance. Grab users’ attention instantly with eye-catching animations, transitions, and many more.
 
-Each block comes with a bunch of options to control every possible thing. You can design your blocks with endless customization options without any single lines of code.
-
-### Light Weight & Instant Loading
-
-No extra resources or messy codes to slow down your website. Optimized for super fast loading and instant Live editing.
-
-### Blocks Control Option
-
-Enable and disable individual blocks to make your page loading faster and smoother. You can deactivate unnecessary blocks to keep the site lite.
-
-### Responsiveness customization
-
-Directly from your Gutenberg editing panel, you can control each block's responsiveness individually. With flexible responsive customization options, make your website user friendly for all devices.
-
-### Advanced Animation Feature
-
-With our latest exclusive feature, the animation you can design every block with a stunning animated appearance. Grab users' attention instantly with eye-catching animations, transitions, and many more.
-
-### Expert Support
-
-We have extra-ordinary support team ready to help you. Ask your questions in the support forum, we will get back to you immediately.
+###👨‍💻 EXPERT SUPPORT
+We have a very friendly support team ready to help you out. Ask your questions in the support forum, we will get back to you immediately.
 
 
-## 30+ FREE BLOCKS AND COUNTING
+##35+ FREE BLOCKS AND COUNTING
+Design without limits in WordPress block editor, using 35+ of the most useful Essential Blocks for Gutenberg.
 
-We have designed 30+ of the most useful blocks to improve how you use Gutenberg editor and allow you to climb the top of your design capabilities.
-
-- **[Accordion](https://essential-blocks.com/demo/accordion/)** - Add beautiful accordions in your pages, posts, and anywhere.
+- **[Accordion](https://essential-blocks.com/demo/accordion/)** - Add beautiful accordions in your pages, posts, anywhere & reduce scrolling
 - **[Button](https://essential-blocks.com/demo/button/)** - Quickly add modern buttons with hover effect in your post or page
-- **[Call To Action](https://essential-blocks.com/demo/call-to-action/)** - Design call-to-action buttons before a blink
-- **[Countdown](https://essential-blocks.com/demo/countdown/)** - Include a countdown time to boost your click-through rates
+- **[Call To Action](https://essential-blocks.com/demo/call-to-action/)** - Design call-to-action buttons quicker than a blink
+- **[Countdown](https://essential-blocks.com/demo/countdown/)** - Include a countdown timer to boost your click-through rates
 - **[Flipbox](https://essential-blocks.com/demo/flipbox/)** - Use animated Flip Boxes to highlight any content inside your page in a great way
 - **[Infobox](https://essential-blocks.com/demo/infobox/)** - Design beautiful info box from predefined styles
-- **[Notice](https://essential-blocks.com/demo/notice/)** - Inform your users with specific Notice information and let them stay well aware about what's imprtant
+- **[Notice](https://essential-blocks.com/demo/notice/)** - Inform your users with specific Notice information and let them stay well aware about what’s important
 - **[Pricing Table](https://essential-blocks.com/demo/pricing-table/)** - Create Pricing Tables within minutes that converts
-- **[Social Icons](https://essential-blocks.com/demo/social-icons/)** - Let them share your content with different social media platforms.
-- **[Team Member](https://essential-blocks.com/demo/team-member/)** - Feature your team members with few clicks
+- **[Social Icons](https://essential-blocks.com/demo/social-icons/)** - Let them share your content with different social media platforms
+- **[Team Member](https://essential-blocks.com/demo/team-member/)** - Feature your team members with stunning appearance
 - **[Testimonial](https://essential-blocks.com/demo/testimonial/)** - Showcase what others said about your brand & Increase Your Credibility
 - **[Progress Bar](https://essential-blocks.com/demo/progress-bar/)** - Display how far the specific task or still is in the process
 - **[Interactive Promo](https://essential-blocks.com/demo/interactive-promo/)** - Showcase your content heading in an amazing way
 - **[Image Comparison](https://essential-blocks.com/demo/image-comparison/)** - Let your viewers compare between two images
 - **[Wrapper](https://essential-blocks.com/demo/wrapper/)** - Place any block within the wrapper and style the wrapper
-- **[Instagram Feed](https://essential-blocks.com/demo/instagram-feed/)** - Display your Instagram Feed beautifully
+- **[Instagram Feed](https://essential-blocks.com/demo/instagram-feed/)** - Display your Instagram posts beautifully
 - **[Image Gallery](https://essential-blocks.com/demo/image-gallery/)** - Show your image gallery with beautiful grid and lightbox
 - **[Advanced Heading](https://essential-blocks.com/demo/advanced-heading/)** - Advanced Heading block with lots of customization options
-- **[Dual Button](https://essential-blocks.com/demo/dual-button/)** - Show dual button with nice text or icon separator.
-- **[Parallax Slider](https://essential-blocks.com/demo/parallax-slider/)** - Create a fancy slider to showcase your team or any image gallery.
-- **[Typing Text](https://essential-blocks.com/demo/typing-text/)** -  Design your page using Typing text with an eye-catching typing effect.
-- **[Toggle Content](https://essential-blocks.com/demo/toggle-content/)** -  Switch content or blocks with a beautiful switcher.
-- **[Number Counter](https://essential-blocks.com/demo/number-counter/)** -  Put spotlight in important statistics to attract visitors.
-- **[Row](https://essential-blocks.com/demo/row/)** - Create complex Row layouts with plenty of styling controls & responsive options.
-- **[Post grid](https://essential-blocks.com/demo/post-grid/)** - Create a stunning and interactive visualization for your blogs in a grid layout with Post Grid block.
+- **[Dual Button](https://essential-blocks.com/demo/dual-button/)** - Show dual button with nice text or icon separator
+- **[Parallax Slider](https://essential-blocks.com/demo/parallax-slider/)** - Create a fancy slider to showcase your team or any image gallery
+- **[Typing Text](https://essential-blocks.com/demo/typing-text/)** -  Design your page using Typing text with an eye-catching typing effect
+- **[Toggle Content](https://essential-blocks.com/demo/toggle-content/)** -  Switch content or blocks with a beautiful switcher
+- **[Number Counter](https://essential-blocks.com/demo/number-counter/)** -  Put spotlight in important statistics to attract visitors
+- **[Row](https://essential-blocks.com/demo/row/)** - Create complex Row layouts with plenty of styling controls & responsive options
+- **[Post grid](https://essential-blocks.com/demo/post-grid/)** - Create a stunning and interactive visualization for your blogs in a grid layout with Post Grid block
 - **[Table of Contents](https://essential-blocks.com/demo/table-of-content/)** - Insert Table of Contents on your posts/pages and enhance user experience on your WordPress website
-- **[Featured List](https://essential-blocks.com/demo/feature-list/)** - Make your website interactive with feature list
+- **[Feature List](https://essential-blocks.com/demo/feature-list/)** - Display information interactively with feature list
+- **[Slider](https://essential-blocks.com/demo/slider/)** - Display all your beautiful images in slider with motion effects and dazzle your audiences
 - **[Advanced Tab](https://essential-blocks.com/demo/advanced-tab/)** - Display nested tabs to display key information on an instance in an interactive manner
 - **[Fluent Forms](https://essential-blocks.com/demo/fluent-form/)** - Design your Forms container, fields and choose preferred form layout to style Fluent Forms
-- **[Advanced Image](https://essential-blocks.com/demo/advanced-image/)** - Customise images in Gutenberg to fit your exact needs
+- **[Advanced Image](https://essential-blocks.com/demo/advanced-image/)** - Customize images in Gutenberg to fit your exact needs
 - **[WPForms](https://essential-blocks.com/demo/wpform/)** - Design stunning WPForms in minutes with plenty of controls & styling options
-- **[Woo Product Grid](https://essential-blocks.com/demo/woo-product-grid)** - Display WooCommerce products with stunning layouts, buttons, tags, ratings, and more.
+- **[Woo Product Grid](https://essential-blocks.com/demo/woo-product-grid)** - Display WooCommerce products with stunning layouts, buttons, tags, ratings, and more
 - **[Post Carousel](https://essential-blocks.com/demo/post-carousel)** - Showcase your posts creatively with an animated, dynamic carousel
-- **[Advanced Video](https://essential-blocks.com/demo/advanced-video)** - Add extra styling and unique customization to your videos and amaze site visitors
+- **[Advanced Video](https://essential-blocks.com/demo/advanced-video)** -  Add extra styling and unique customization to your videos and amaze site visitors
+- **[Advanced Navigation](https://essential-blocks.com/demo/advanced-navigation)** -  Display pages & posts with easy navigation in your website with stunning & organised appearance
+- **[Popup](https://essential-blocks.com/demo/popup)** -  Showcase your videos, images or other content with popup & trigger actions
 
 More blocks and demos coming soon (weekly update)
 
-### SUPPORT & DOCUMENTATION
-- If you have any more questions, visit our support on the [Plugin's Forum](https://wordpress.org/support/plugin/essential-blocks/).
-- For more information about features, FAQs and documentation, check out our website at [Essential Blocks for Gutenberg](https://essential-blocks.com/).
-- Documentation is coming soon
+## 📄 SUPPORT & DOCUMENTATION
+- If you have any more questions, visit our support on the **[Plugin’s Forum](https://wordpress.org/support/plugin/essential-blocks/)**.
+- Find out how to use each Gutenberg block with our **[detailed documentation](https://essential-blocks.com/docs/)**.
+- For information about our features, FAQs and more, check out our website at **[Essential Blocks for Gutenberg](https://essential-blocks.com/)**.
 
-### LIKED ESSENTIAL BLOCKS?
-Join our [Facebook Group](https://www.facebook.com/groups/432798227512253/).
-Or rate us on [WordPress](https://wordpress.org/support/plugin/essential-blocks/reviews/?rate=5#new-post)
+##🏆 GET ACCESS TO QUICK & EASY TUTORIALS
+Learn from our video tutorials available on our **[Youtube Channel](https://www.youtube.com/c/WPDeveloperNet)**.
+
+##LIKED ESSENTIAL BLOCKS?
+Join our **[Facebook Group](https://www.facebook.com/groups/432798227512253/)**.
+Or rate us on **[WordPress](https://wordpress.org/support/plugin/essential-blocks/reviews/?rate=5#new-post)**. 😊
+
+##🔥 WHAT’S NEXT?
+If you like Essential Blocks, then consider checking out our other WordPress Plugins:
+
+🎨**[ Templately](https://wordpress.org/plugins/templately/)** – Ultimate templates cloud for WordPress and Gutenberg with hundreds of ready website designs and unique cloud collaboration features.
+
+🔔**[ NotificationX](https://wordpress.org/plugins/notificationx/)**– Best social proof & FOMO marketing solution to boost conversions & designing stunning WordPress notification bars.
+
+🗒️ **[BetterDocs](https://wordpress.org/plugins/betterdocs/)** – Best documentation & knowledge base plugin for WordPress to help you reduce support tickets
+
+⏰ **[SchedulePress](https://wordpress.org/plugins/wp-scheduled-posts/)** – Complete solution for managing WordPress content scheduling through an editorial calendar & social share
+
+⭐ **[ReviewX](https://wordpress.org/plugins/reviewx/)** – Advanced multi criteria ratings & reviews for WooCommerce
+
+📌 **[EmbedPress](https://wordpress.org/plugins/embedpress/)** – Easiest WordPress solution for embedding videos, images, posts, audio, maps and PDF, DOC, PPT & all other types of content into your website using Gutenberg.
+
+🔗 **[BetterLinks](https://wordpress.org/plugins/betterlinks/)** – Advanced WordPress link management plugin for link shortening, tracking & analyzing with Instant Redirect for Gutenberg.
 
 == Frequently Asked Questions ==
 
@@ -152,6 +163,11 @@ Yes. You will need the Gutenberg block editor installed and activated in your Wo
 If you found the recent version of Essential Blocks isn't working or conflicting with other plugins then you can use earlier versions of the plugin.
 
 == Changelog ==
+
+= 3.6.0 - 01/09/2022 =
+- Added: New block **Advanced navigation**
+- Added: New block **Popup**
+- Added: Title tag option for Accordion Block
 
 = 3.5.5 - 22/08/2022 =
 - Fixed: Featured list Connector Issue with Alignment
