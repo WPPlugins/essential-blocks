@@ -43,8 +43,10 @@ class EssentialBlocks
         new EBRestApi();
 
         // Patterns
-
         new EssentialBlocksPatterns();
+
+        // FAQ Schema
+        new FaqSchema();
     }
 
     private function load_admin_dependencies()
@@ -60,8 +62,13 @@ class EssentialBlocks
     private function load_block_dependencies()
     {
         if ($this->is_block_enabled('accordion')) {
-            require_once ESSENTIAL_BLOCKS_DIR_PATH . '/blocks/accordion.php';
+            require_once ESSENTIAL_BLOCKS_DIR_PATH . '/blocks/accordion-item.php';
         }
+        if ($this->is_block_enabled('accordion')) {
+            require_once ESSENTIAL_BLOCKS_DIR_PATH . '/blocks/accordion.php';
+            require_once ESSENTIAL_BLOCKS_DIR_PATH . '/includes/class-essential-blocks-faq-schema.php';
+        }
+
         if ($this->is_block_enabled('button')) {
             require_once ESSENTIAL_BLOCKS_DIR_PATH . '/blocks/button.php';
         }

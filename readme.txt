@@ -3,7 +3,7 @@ Contributors: wpdevteam, re_enter_rupok, asif2bd, rahat89, priyomukul, hztyfoon,
 Tags: gutenberg, blocks, editor, gutenberg blocks, block, visual editor, page builder
 Requires at least: 5.6
 Tested up to: 6.0
-Stable tag: 3.6.0
+Stable tag: 3.6.1
 License: GPLv3
 License URI: https://opensource.org/licenses/GPL-3.0
 
@@ -163,6 +163,13 @@ Yes. You will need the Gutenberg block editor installed and activated in your Wo
 If you found the recent version of Essential Blocks isn't working or conflicting with other plugins then you can use earlier versions of the plugin.
 
 == Changelog ==
+
+= 3.6.1 - 22/09/2022 =
+- Added: Schema Support in **Accordion Block**
+- Added: Inner Block support in **Accordion Block**
+- Added: Scroll to Table of Content
+- Added: Sticky button position option in **Table of Content**
+- Added: Feature Request - **[Image Height Width control and Image Size selection option in Image Gallery Block](https://wordpress.org/support/topic/how-to-adjust-the-images-in-the-gallery-that-covers)**
 
 = 3.6.0 - 01/09/2022 =
 - Added: New block **Advanced navigation**
@@ -514,4 +521,4 @@ Initial stable release
 
 == Upgrade Notice ==
 
-[Minor Update] Bugfix and stability
+[Major Update] New block, bugfix and stability
