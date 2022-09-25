@@ -44,9 +44,6 @@ class EssentialBlocks
 
         // Patterns
         new EssentialBlocksPatterns();
-
-        // FAQ Schema
-        new FaqSchema();
     }
 
     private function load_admin_dependencies()

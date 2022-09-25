@@ -17,6 +17,17 @@ class FaqSchema
     private static $instance = null;
 
     /**
+     * Init Class Func
+    */
+    public static function init()
+    {
+        if (null === self::$instance) {
+            self::$instance = new self;
+        }
+        return self::$instance;
+    }
+
+    /**
      * Instance Control
      */
     public static function get_instance()
@@ -217,3 +228,5 @@ class FaqSchema
         }
     }
 }
+
+FaqSchema::init();
