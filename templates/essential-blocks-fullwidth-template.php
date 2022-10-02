@@ -16,7 +16,7 @@ EBHelpers::eb_template_header();
 
 global $post;
     ?>
-    <main class="eb-fullwidth-container">
+    <main class="eb-fullwidth-container" style="width: 100%;">
         <div class="eb-fullwidth-content-wrapper">
             <?php
             /**

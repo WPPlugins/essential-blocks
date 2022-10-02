@@ -192,11 +192,6 @@ class EBBlocks
                 'value' => 'advanced_tabs',
                 'visibility' => 'true',
             ],
-            'advanced_navigation' => [
-                'label' => __('Advanced Navigation', 'essential-blocks'),
-                'value' => 'advanced_navigation',
-                'visibility' => 'true',
-            ],
             'woo_product_grid' => [
                 'label' => __('Woo Product Grid', 'essential-blocks'),
                 'value' => 'woo_product_grid',
@@ -222,9 +217,9 @@ class EBBlocks
                 'value' => 'advanced_video',
                 'visibility' => 'true',
             ],
-            'popup' => [
-                'label' => __('Popup', 'essential-blocks'),
-                'value' => 'popup',
+            'nft_gallery' => [
+                'label' => __('NFT Gallery', 'essential-blocks'),
+                'value' => 'nft_gallery',
                 'visibility' => 'true',
             ],
         ];

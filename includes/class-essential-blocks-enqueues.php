@@ -433,11 +433,13 @@ class EssentialBlocksEnqueue
                 'editor_type' => 'edit-site'
             ));
         }
-        wp_localize_script(ESSENTIAL_BLOCKS_NAME . '-blocks-localize', 'EssentialBlocksLocalize', array(
+
+        $localize_array = array(
             'eb_plugins_url' => ESSENTIAL_BLOCKS_URL,
             'eb_wp_version' => ESSENTIAL_BLOCKS_WP_VERSION,
             'eb_admin_url' => get_admin_url(),
             'rest_rootURL' => get_rest_url(),
+            'ajax_url' => admin_url( 'admin-ajax.php' ),
             'enabled_blocks' => EBBlocks::get_blocks(),
             'is_fluent_form_active' => defined('FLUENTFORM') ? true : false,
             'fluent_form_lists' => json_encode(EBHelpers::get_fluent_forms_list()),
@@ -445,7 +447,10 @@ class EssentialBlocksEnqueue
             'wpforms_lists' => json_encode(EBHelpers::get_wpforms_list()),
             'is_templately_installed' => file_exists(ESSENTIAL_BLOCKS_DIR_PATH . '../templately/templately.php'),
             'is_templately_active' => class_exists('Templately\Plugin'),
-            'woocommerce_active' => in_array('woocommerce/woocommerce.php', apply_filters('active_plugins', get_option('active_plugins'))) ? 'true' : 'false'
-        ));
+            'woocommerce_active' => in_array('woocommerce/woocommerce.php', apply_filters('active_plugins', get_option('active_plugins'))) ? 'true' : 'false',
+            'nft_nonce' => wp_create_nonce('eb-nft-nonce'),
+        );
+
+        wp_localize_script(ESSENTIAL_BLOCKS_NAME . '-blocks-localize', 'EssentialBlocksLocalize', $localize_array);
     }
 }

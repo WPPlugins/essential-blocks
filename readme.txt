@@ -3,7 +3,7 @@ Contributors: wpdevteam, re_enter_rupok, asif2bd, rahat89, priyomukul, hztyfoon,
 Tags: gutenberg, blocks, editor, gutenberg blocks, block, visual editor, page builder
 Requires at least: 5.6
 Tested up to: 6.0
-Stable tag: 3.6.3
+Stable tag: 3.7.0
 License: GPLv3
 License URI: https://opensource.org/licenses/GPL-3.0
 
@@ -80,6 +80,7 @@ Design without limits in WordPress block editor, using 35+ of the most useful Es
 - **[Advanced Video](https://essential-blocks.com/demo/advanced-video)** -  Add extra styling and unique customization to your videos and amaze site visitors
 - **[Advanced Navigation](https://essential-blocks.com/demo/advanced-navigation)** -  Display pages & posts with easy navigation in your website with stunning & organised appearance
 - **[Popup](https://essential-blocks.com/demo/popup)** -  Showcase your videos, images or other content with popup & trigger actions
+- **[NFT Gallery](https://essential-blocks.com/demo/nft-gallery)** -  Display your NFT items & collections in a stunning gallery view without any coding
 
 More blocks and demos coming soon (weekly update)
 
@@ -163,6 +164,10 @@ Yes. You will need the Gutenberg block editor installed and activated in your Wo
 If you found the recent version of Essential Blocks isn't working or conflicting with other plugins then you can use earlier versions of the plugin.
 
 == Changelog ==
+
+= 3.7.0 - 02/10/2022 =
+- Added: New Block **NFT Gallery**
+- Improved: Code Structure and fixed minor issues
 
 = 3.6.3 - 25/09/2022 =
 - Fixed: PHP error fix on plugin update
