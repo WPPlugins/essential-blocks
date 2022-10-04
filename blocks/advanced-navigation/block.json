@@ -7,5 +7,6 @@
   "textdomain": "essential-blocks",
   "supports": {
     "align": ["wide", "full"]
-  }
+  },
+  "editorScript": "essential-blocks-editor-script"
 }

@@ -166,6 +166,9 @@ class EssentialBlocks
             }
         }
 
+        if ($this->is_block_enabled('advanced_navigation')) {
+            require_once ESSENTIAL_BLOCKS_DIR_PATH . '/blocks/advanced-navigation.php';
+        }
         if ($this->is_block_enabled('woo_product_grid')) {
             if (in_array('woocommerce/woocommerce.php', apply_filters('active_plugins', get_option('active_plugins')))) {
                 require_once ESSENTIAL_BLOCKS_DIR_PATH . '/blocks/woo-product-grid.php';
@@ -186,6 +189,9 @@ class EssentialBlocks
         }
         if ($this->is_block_enabled('advanced_video')) {
             require_once ESSENTIAL_BLOCKS_DIR_PATH . '/blocks/advanced-video.php';
+        }
+        if ($this->is_block_enabled('popup')) {
+            require_once ESSENTIAL_BLOCKS_DIR_PATH . '/blocks/popup.php';
         }
         if ($this->is_block_enabled('nft_gallery')) {
             require_once ESSENTIAL_BLOCKS_DIR_PATH . '/blocks/nft-gallery.php';

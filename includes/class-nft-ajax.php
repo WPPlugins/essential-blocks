@@ -38,8 +38,8 @@ class EB_Nft_Ajax
 
     private static function isset_check($value, $default = '')
     {
-        if (isset($value)) {
-            return $value;
+        if (isset($_POST[$value])) {
+            return $_POST[$value];
         } else {
             return $default;
         }
@@ -101,9 +101,9 @@ class EB_Nft_Ajax
                     if ($_POST['openseaType'] === "collections") {
                         $url .= "/collections";
                         $values = array(
-                            'asset_owner' => self::isset_check($_POST['openseaCollectionmWalletId']),
-                            'offset' => self::isset_check($_POST['offset'], 0),
-                            'limit' => self::isset_check($_POST['openseaCollectionLimit'], $limit),
+                            'asset_owner' => self::isset_check('openseaCollectionmWalletId'),
+                            'offset' => self::isset_check('offset', 0),
+                            'limit' => self::isset_check('openseaCollectionLimit', $limit),
                         );
                         $param = array_merge($param, $values);
                     }
@@ -111,15 +111,15 @@ class EB_Nft_Ajax
                     elseif ($_POST['openseaType'] === "items") {
                         $url .= "/assets";
                         $values = array(
-                            'include_orders' => self::isset_check($_POST['openseaItemIncludeOrder'], true),
-                            'limit' => self::isset_check($_POST['openseaItemLimit'], $limit),
-                            'order_direction' => self::isset_check($_POST['openseaItemOrderBy'], 'desc'),
+                            'include_orders' => self::isset_check('openseaItemIncludeOrder', true),
+                            'limit' => self::isset_check('openseaItemLimit', $limit),
+                            'order_direction' => self::isset_check('openseaItemOrderBy', 'desc'),
                         );
                         if (isset($_POST['openseaItemFilterBy'])) {
                             if ($_POST['openseaItemFilterBy'] === "slug") {
-                                $values['collection_slug'] = self::isset_check($_POST['openseaCollectionSlug']);
+                                $values['collection_slug'] = self::isset_check('openseaCollectionSlug');
                             } else if ($_POST['openseaItemFilterBy'] === "wallet") {
-                                $values['owner'] = self::isset_check($_POST['openseaItemWalletId']);
+                                $values['owner'] = self::isset_check('openseaItemWalletId');
                             }
                         }
                         $param = array_merge($param, $values);
@@ -142,7 +142,7 @@ class EB_Nft_Ajax
         exit;
     }
 
-    public function opensea_api_key_callback()
+    public static function opensea_api_key_callback()
     {
         if (!wp_verify_nonce($_POST['nft_nonce'], 'eb-nft-nonce')) {
             die(__('Nonce did not match', 'essential-blocks'));
@@ -158,7 +158,7 @@ class EB_Nft_Ajax
         exit;
     }
 
-    public function opensea_api_key_save_callback()
+    public static function opensea_api_key_save_callback()
     {
         if (!wp_verify_nonce($_POST['nft_nonce'], 'eb-nft-nonce')) {
             die(__('Nonce did not match', 'essential-blocks'));

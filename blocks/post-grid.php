@@ -243,8 +243,10 @@ if (!function_exists('eb_post_grid_query')) {
 		if (isset($queryData['categories']) && strlen($queryData['categories']) > 0) {
 			$catJsonDecode = json_decode($queryData['categories']);
 			$catArray = array();
-			foreach ($catJsonDecode as $item) {
-				array_push($catArray, $item->value);
+			if (is_array($catJsonDecode)) {
+				foreach ($catJsonDecode as $item) {
+					array_push($catArray, $item->value);
+				}
 			}
 			$args['category__in'] = $catArray;
 		}
