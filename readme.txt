@@ -3,7 +3,7 @@ Contributors: wpdevteam, re_enter_rupok, asif2bd, rahat89, priyomukul, hztyfoon,
 Tags: gutenberg, blocks, editor, gutenberg blocks, block, visual editor, page builder
 Requires at least: 5.6
 Tested up to: 6.0
-Stable tag: 3.7.1
+Stable tag: 3.7.2
 License: GPLv3
 License URI: https://opensource.org/licenses/GPL-3.0
 
@@ -164,6 +164,16 @@ Yes. You will need the Gutenberg block editor installed and activated in your Wo
 If you found the recent version of Essential Blocks isn't working or conflicting with other plugins then you can use earlier versions of the plugin.
 
 == Changelog ==
+
+= 3.7.2 - 17/10/2022 =
+- Added: Add induvisual color option for **Accordion Toggle** items
+- Added: **Popup Block** cookie set option for auto loading
+- Added: **Popup Block** auto exit with delay option
+- Fixed: Margin, hover color, hover shadow conflict issue in **Row/Column Block**
+- Fixed: **Dual Button** connector alignment issue fix
+- Fixed: **Advanced Navigation** color conflict in dropdown items fixed
+- Fixed: **Slider Block** content change issue fix
+- Improved: CSS Editor improved
 
 = 3.7.1 - 04/10/2022 =
 - Fixed: Advanced Navigation block not showing issue
