@@ -2,8 +2,8 @@
 Contributors: wpdevteam, re_enter_rupok, asif2bd, rahat89, priyomukul, hztyfoon, fencermonir, jamilbd07, sumaiyasiddika
 Tags: gutenberg, blocks, editor, gutenberg blocks, block, visual editor, page builder
 Requires at least: 5.6
-Tested up to: 6.0
-Stable tag: 3.7.2
+Tested up to: 6.1
+Stable tag: 3.8.0
 License: GPLv3
 License URI: https://opensource.org/licenses/GPL-3.0
 
@@ -11,7 +11,7 @@ The Essential Blocks Library for WordPress Gutenberg Editor.
 
 == Description ==
 Bring your creative visions to life with **[Essential Blocks for Gutenberg](https://essential-blocks.com/)**, the ultimate blocks library for WordPress!
-Enhance your Gutenberg experience with **35+ unique blocks** (more coming soon). Add power to the block editor using our easy-to-use blocks which are designed to make your next WordPress page or posts design easier and prettier than ever before.
+Enhance your Gutenberg experience with **40+ unique blocks** (more coming soon). Add power to the block editor using our easy-to-use blocks which are designed to make your next WordPress page or posts design easier and prettier than ever before.
 
 https://youtu.be/PnZx4ZOMyzI
 
@@ -40,8 +40,8 @@ With our latest exclusive feature, the animation you can design every block with
 We have a very friendly support team ready to help you out. Ask your questions in the support forum, we will get back to you immediately.
 
 
-##35+ FREE BLOCKS AND COUNTING
-Design without limits in WordPress block editor, using 35+ of the most useful Essential Blocks for Gutenberg.
+##40+ FREE BLOCKS AND COUNTING
+Design without limits in WordPress block editor, using 40+ of the most useful Essential Blocks for Gutenberg.
 
 - **[Accordion](https://essential-blocks.com/demo/accordion/)** - Add beautiful accordions in your pages, posts, anywhere & reduce scrolling
 - **[Button](https://essential-blocks.com/demo/button/)** - Quickly add modern buttons with hover effect in your post or page
@@ -81,6 +81,8 @@ Design without limits in WordPress block editor, using 35+ of the most useful Es
 - **[Advanced Navigation](https://essential-blocks.com/demo/advanced-navigation)** -  Display pages & posts with easy navigation in your website with stunning & organised appearance
 - **[Popup](https://essential-blocks.com/demo/popup)** -  Showcase your videos, images or other content with popup & trigger actions
 - **[NFT Gallery](https://essential-blocks.com/demo/nft-gallery)** -  Display your NFT items & collections in a stunning gallery view without any coding
+- **[Social Share](https://essential-blocks.com/demo/social-share)** -  Share your posts & pages instantly in popular social platforms in one click from your website
+- **[Openverse](https://essential-blocks.com/demo/openverse)** -  Easily search & use royalty free images, stock photos, etc CC-licensed images from Openverse for your website
 
 More blocks and demos coming soon (weekly update)
 
@@ -164,6 +166,14 @@ Yes. You will need the Gutenberg block editor installed and activated in your Wo
 If you found the recent version of Essential Blocks isn't working or conflicting with other plugins then you can use earlier versions of the plugin.
 
 == Changelog ==
+
+= 3.8.0 - 01/11/2022 =
+- Added: New Block **Openverse**
+- Added: New Block **Social Shar**
+- Added: Auto repeater feature in **Countdown Block**
+- Added: Text formatting option in **Flipbox**
+- Fixed: Duplicate issue in **Featured List**
+- Fixed: compatibility issue with WordPress 6.1
 
 = 3.7.2 - 17/10/2022 =
 - Added: Add induvisual color option for **Accordion Toggle** items

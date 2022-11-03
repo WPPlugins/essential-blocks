@@ -132,6 +132,11 @@ class EBBlocks
                 'value' => 'social',
                 'visibility' => 'true',
             ],
+            'social_share' => [
+                'label' => __('Social Share', 'essential-blocks'),
+                'value' => 'social_share',
+                'visibility' => 'true',
+            ],
             'team_member' => [
                 'label' => __('Team Member', 'essential-blocks'),
                 'value' => 'team_member',
@@ -225,6 +230,11 @@ class EBBlocks
             'popup' => [
                 'label' => __('Popup', 'essential-blocks'),
                 'value' => 'popup',
+                'visibility' => 'true',
+            ],
+            'openverse' => [
+                'label' => __('Openverse', 'essential-blocks'),
+                'value' => 'openverse',
                 'visibility' => 'true',
             ],
             'nft_gallery' => [

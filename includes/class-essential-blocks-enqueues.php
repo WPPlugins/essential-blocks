@@ -449,6 +449,10 @@ class EssentialBlocksEnqueue
             'is_templately_active' => class_exists('Templately\Plugin'),
             'woocommerce_active' => in_array('woocommerce/woocommerce.php', apply_filters('active_plugins', get_option('active_plugins'))) ? 'true' : 'false',
             'nft_nonce' => wp_create_nonce('eb-nft-nonce'),
+            'openverse_nonce' => wp_create_nonce('eb-openverse-nonce'),
+            'openverse_item_nonce' => wp_create_nonce('eb-openverse-item-nonce'),
+            'openverse_reg_nonce' => wp_create_nonce('eb-openverse-reg-nonce'),
+            'openverse_auth_nonce' => wp_create_nonce('eb-openverse-auth-nonce'),
         );
 
         wp_localize_script(ESSENTIAL_BLOCKS_NAME . '-blocks-localize', 'EssentialBlocksLocalize', $localize_array);

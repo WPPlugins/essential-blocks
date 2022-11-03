@@ -7,7 +7,7 @@
  *
  * @class    EB_Nft_Ajax
  * @version  3.6.0
- * @package  admin/frontend 
+ * @package  admin/frontend
  * @category Class
  * @author   Jamil Uddin
  */
@@ -49,15 +49,15 @@ class EB_Nft_Ajax
     {
         $ajax_events = array(
             'opensea_nft_collections'   => array(
-                'callback' => 'opensea_nft_collections_callback', 
+                'callback' => 'opensea_nft_collections_callback',
                 'nopriv' => true
             ),
             'opensea_api_key'   => array(
-                'callback' => 'opensea_api_key_callback', 
+                'callback' => 'opensea_api_key_callback',
                 'nopriv' => true
             ),
             'opensea_api_key_save'   => array(
-                'callback' => 'opensea_api_key_save_callback', 
+                'callback' => 'opensea_api_key_save_callback',
                 'nopriv' => false
             ),
         );

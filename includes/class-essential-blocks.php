@@ -55,6 +55,7 @@ class EssentialBlocks
         require_once ESSENTIAL_BLOCKS_DIR_PATH . '/includes/class-essential-blocks-page-template.php';
         require_once ESSENTIAL_BLOCKS_DIR_PATH . '/includes/class-essential-blocks-patterns.php';
         require_once ESSENTIAL_BLOCKS_DIR_PATH . '/includes/rest-api.php';
+
         require_once ESSENTIAL_BLOCKS_DIR_PATH . '/includes/api-class.php';
         //Include NFT AJAX Class
         require_once ESSENTIAL_BLOCKS_DIR_PATH . '/includes/class-nft-ajax.php';
@@ -133,6 +134,9 @@ class EssentialBlocks
         if ($this->is_block_enabled('social')) {
             require_once ESSENTIAL_BLOCKS_DIR_PATH . '/blocks/social.php';
         }
+        if ($this->is_block_enabled('social_share')) {
+            require_once ESSENTIAL_BLOCKS_DIR_PATH . '/blocks/social-share.php';
+        }
         if ($this->is_block_enabled('table_of_contents')) {
             require_once ESSENTIAL_BLOCKS_DIR_PATH . '/blocks/table-of-contents.php';
         }
@@ -192,6 +196,9 @@ class EssentialBlocks
         }
         if ($this->is_block_enabled('popup')) {
             require_once ESSENTIAL_BLOCKS_DIR_PATH . '/blocks/popup.php';
+        }
+        if ($this->is_block_enabled('openverse')) {
+            require_once ESSENTIAL_BLOCKS_DIR_PATH . '/blocks/openverse.php';
         }
         if ($this->is_block_enabled('nft_gallery')) {
             require_once ESSENTIAL_BLOCKS_DIR_PATH . '/blocks/nft-gallery.php';
