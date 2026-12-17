@@ -1,33 +1,29 @@
 <?php
+
 /**
  * Plugin Name: Essential Blocks
  * Plugin URI: https://essential-blocks.com
- * Description: The Ultimate Blocks Library for WordPress Gutenberg editor.
+ * Description: The Ultimate Gutenberg blocks library to create WordPress sites in the Gutenberg Block Editor with 70+ essential blocks, patterns, templates for WooCommerce, posts, & more.
  * Author: WPDeveloper
  * Author URI: https://wpdeveloper.com
- * Version: 3.8.0
+ * Version: 6.6.0
  * License: GPL3+
  * License URI: http://www.gnu.org/licenses/gpl-3.0.txt
  * Text Domain: essential-blocks
  *
  * @package Essential_Blocks
  */
-if (!defined('ABSPATH')) {
+if ( ! defined( 'ABSPATH' ) ) {
     exit;
 }
 
 // Define things
-define('ESSENTIAL_BLOCKS_VERSION', '3.8.0');
-define('ESSENTIAL_BLOCKS_NAME', 'essensial-blocks');
-define('ESSENTIAL_BLOCKS_DIR_PATH', plugin_dir_path(__FILE__));
-define('ESSENTIAL_BLOCKS_ADMIN_URL', plugin_dir_url(__FILE__));
-define('ESSENTIAL_BLOCKS_FILE', __FILE__);
-define('ESSENTIAL_BLOCKS_URL', plugin_dir_url(__FILE__));
-define('ESSENTIAL_BLOCKS_WP_VERSION', (float) get_bloginfo('version'));
+define( 'ESSENTIAL_BLOCKS_FILE', __FILE__ );
 
-if (!class_exists('EssentialBlocks')) {
-    require_once ESSENTIAL_BLOCKS_DIR_PATH . '/includes/class-essential-blocks.php';
-    require_once ESSENTIAL_BLOCKS_DIR_PATH . '/lib/style-handler/style-handler.php';
+require_once __DIR__ . '/autoload.php';
 
-    EssentialBlocks::get_instance();
+function wpdev_essential_blocks() {
+    return EssentialBlocks\Plugin::get_instance();
 }
+
+wpdev_essential_blocks();
